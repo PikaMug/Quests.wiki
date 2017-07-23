@@ -9,11 +9,9 @@ allow-command-quests-with-npcs: false
 show-requirements: true
 allow-quitting: true
 ignore-locked-quests: false
-debug-mode: false
 generate-files-on-join: true
 kill-delay: 600
 accept-timeout: 20
-snoop: true
 show-npc-effects: true
 npc-effect: portal
 max-quests: 0
@@ -33,7 +31,6 @@ quester-blacklist:
 | show-requirements | true/false | Allow players to see requirements for quests. |
 | allow-quitting | true/false | If players are permitted to quit quests after taking them. |
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
-| debug-mode | true/false | Whether to print debug information if an error occurs while loading. |
 | generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
 | kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
 | accept-timeout | number | How long (in seconds) a player should be able to accept/deny a quest before the prompt cancels automatically. |
