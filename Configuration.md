@@ -250,8 +250,6 @@ quests:
 | quest-points | number | Quest Points given as a reward to the player. |
 | commands | list | List of commands to be executed by the server (You may use "\<player\>" to refer to the player who completed the Quest; e.g. "money give \<player\> 20") |
 | permissions | list | List of permissions to be given to the player. The server must have a permissions plugin installed - SuperPerms will NOT work. |
-| rpg-item-ids | list | Requires [RPGItems](http://dev.bukkit.org/bukkit-plugins/rpg-items/). IDs of RPG Items that the quester will receive. |
-| rpg-item-amounts | list | Requires [RPGItems](http://dev.bukkit.org/bukkit-plugins/rpg-items/). Amount of each RPG Item to give to the player. |
 | phat-loots | list | Requires [PhatLoots](http://dev.bukkit.org/bukkit-plugins/phatloots/). Names of PhatLoots that the quester must loot. |
 | mcmmo-skills | list | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to level up. For example, "Acrobatics", "Mining", or "All" to level all skills. |
 | mcmmo-levels | number | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). Amount of levels to level up. |
