@@ -1,5 +1,3 @@
-**The API is currently untested as of 7/6/16. Proceed with caution!** Source - http://web.archive.org/web/20140908183254/http://blackvein.net/api.html
-
 The API for Quests is simple and lightweight. In order to use it, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 libraries available for **download**:
 
 * [Custom Requirements](https://www.dropbox.com/s/ilxsdchsznsj4iq/CustomRequirement.jar?dl=0)
@@ -250,3 +248,5 @@ public class DropItemObjective extends CustomObjective {
 The data Map contains the data that the person who created the Quest gave to it. In this example, the data Map contains two values: One for the ID of the item that the player needs to drop, and one for the name.
 
 Note: Although the data Map values are Objects, they are in effect Strings and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans and whatnot.
+
+**Source** - http://web.archive.org/web/20140908183254/http://blackvein.net/api.html
