@@ -2,6 +2,8 @@ When Quests is first run, configuration files will be created in the /plugins/Qu
 
 ### config.yml
 
+This file contains all settings relating to how Quests should perform once loaded. As such, these settings need to be manually configured before the plugin loads. An exception to this is the `quester-blacklist`, which can be added to in-game with the _/questadmin purge [player]_ command.
+
 ````
 language: en
 allow-command-questing: true
@@ -42,9 +44,12 @@ quester-blacklist:
 
 ### data.yml
 
-This configuration file is used to store which NPCs are to display GUIs to players and will be empty if no GUIs have been set. Don't edit this file unless you know what you're doing.
+This file is stores which NPCs are to display GUIs to players and will be empty if no GUIs have been set. Don't edit this file unless you know what you're doing.
 
 ### events.yml
+
+This file holds custom events which execute certain tasks and effects. Except for the included examples, events are created prior to use in a Quest. This is best accomplished with the _/quests events_ command.
+
 ````
 events:
   ExampleEvent:
@@ -71,6 +76,8 @@ events:
 ````
 
 ### quests.yml
+
+This file consists of every single quest available. Although this file can be edited manually, it is recommended to use the _/quests editor_ command. Regardless, changes will not appear on the server until a _/questadmin reload_ is input.
 
 ````
 quests:
