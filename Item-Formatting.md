@@ -1,4 +1,4 @@
-When you create and save a quest, Quests remembers this in one of two ways.
+When you create and save a quest, Quests remembers this in one of two ways. Although it is not recommended to edit quests.yml manually, this may prove helpful for some situation such as [updating from older versions of Quests](https://github.com/FlyingPikachu/Quests/wiki/Updating-from-2.0.0).
 
 ### List
 
