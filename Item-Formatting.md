@@ -13,11 +13,9 @@ break-block-durability:
   - 1
 ````
 
-The name can be nearly any Material name from [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), except for a select few. For example, WOOD_DOOR will not work as it refers to the item, not the block (use WOOD**EN**_DOOR for this).
+The name can be nearly any Material name from [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), except for a select few. For example, WOOD_DOOR will not work as it refers to the item, not the block (use WOOD**EN**_DOOR for this). The amount simply refers to the number of blocks and the durability determines which variation of the block is affected (in this case, a data value of '1' indicates Granite rather than Stone, which would be '0').
 
-The amount simply refers to the number of blocks and the durability determines which variation of the block is affected (in this case, a data value of '1' indicates Granite rather than Stone, which would be '0').
-
-In this method of saving, there is no further configuration available.
+Such lists are also used for mob and location among other things.
 
 ### ItemStack
 
