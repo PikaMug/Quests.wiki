@@ -9,6 +9,7 @@ language: en
 allow-command-questing: true
 allow-command-quests-with-npcs: false
 show-requirements: true
+show-titles: true
 allow-quitting: true
 ignore-locked-quests: false
 generate-files-on-join: true
@@ -31,6 +32,7 @@ quester-blacklist:
 | allow-command-questing | true/false | Whether or not players are allowed to accept and manage quests via command (e.g. /quests take SomeQuest). |
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command (e.g. /quests take SomeQuest). |
 | show-requirements | true/false | Allow players to see requirements for quests. |
+| show-titles | true/false | Display titles to players when accepting and completing quests. |
 | allow-quitting | true/false | If players are permitted to quit quests after taking them. |
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
 | generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
