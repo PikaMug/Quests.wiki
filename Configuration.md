@@ -34,6 +34,7 @@ quester-blacklist:
 | show-requirements | true/false | Allow players to see requirements for quests. |
 | show-titles | true/false | Display titles to players when accepting and completing quests. |
 | allow-quitting | true/false | If players are permitted to quit quests after taking them. |
+| use-compass | true/false | Let compass to point to stage objectives like NPC location.
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
 | generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
 | kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
