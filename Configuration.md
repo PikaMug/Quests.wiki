@@ -39,7 +39,7 @@ quester-blacklist:
 | generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
 | kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
 | accept-timeout | number | How long (in seconds) a player should be able to accept/deny a quest before the prompt cancels automatically. |
-| show-npc-effects | true/false | Play a particle effect near NPCs that have an available quest for a player within 32 blocks? |
+| show-npc-effects | true/false | Play a particle effect near NPCs that have an available quest for a player within 32 blocks |
 | npc-effect | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
 | max-quests | number | Maximum number of quests a given player can have at any time. |
 | convert-data-on-startup | true/false | Replace username references in player data files with UUIDs from Mojang's account database. |
