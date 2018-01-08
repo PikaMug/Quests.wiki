@@ -1,0 +1,55 @@
+Quests has many language files which are located at /plugins/Quests/lang/**ISO**/strings.yml by default, where "**ISO**" represents your preferred [language code](https://support.crowdin.com/api/language-codes/). Translations are provided [via Crowdin](https://crowdin.com/project/translate-quests), with English(en-US) being the source language. You may select the language of choice for your server by changing the [language code](https://support.crowdin.com/api/language-codes/) value of `language` in [config.yml](https://github.com/FlyingPikachu/Quests/wiki/Configuration). If a particular string/sentence has not been localized, it will default to English. To avoid this, you may edit the strings.yml file directly or [contribute a translation on Crowdin](https://crowdin.com/project/translate-quests).
+
+Note that certain menu options may be difficult to use as a result of crowdsourced localization. Setting the value of `ask-confirmation` to `false` in [config.yml](https://github.com/FlyingPikachu/Quests/wiki/Configuration) may help minimize these issues.
+
+### Updates
+
+New language strings will sometimes be added to a separate file in the same folder as your chosen language file whenever you update Quests. This file will be named similarly to your current file, but with "_new" appended at the end of the name (for example, "en-US_new.yml" or "fr-FR_new.yml"). Simply copy the strings from this new file into your current one.
+
+If you haven't edited the default language file, you could also simply delete the file and allow Quests to create a new one with the updated strings next time the server is started.
+
+### Guidelines
+
+Here are some tips to follow when editing a language file:
+
+* Keep the double quotation marks on the ends of each translation string
+* Do not use double quotation marks in any of your translation strings or you will likely break them. You can use single quotes however.
+* Do not change anything in < >'s. This is special data that later gets replaced by something else when the translation is accessed. You are welcome to move it around, but it cannot be translated. For example, "`<player>` has forcibly started the Quest `<quest>`." could be modified to something like, "The Quest `<quest>` has been given to player `<player>`" but translating the `<player>` and `<quest>` tags to another language won't work.
+* Feel free to use regular brackets and parentheses in your translations.
+* All of the Quests command translations are prefixed with COMMAND_ and are in all caps. You can change the specific Quests commands like list, take and quit, but you cannot change the /quests, /quest and /questadmin commands to anything else. Make sure to change the help displays for each of them if you change them.
+* If you change the 'cmdCancel', 'cmdClear' etc. translations, make sure to change the translations that have things like "or enter 'cancel' to return" to match your new cancel command.
+* Things that are lowercase are meant to be that way for formatting purposes. You can change it to uppercase if you want but it won't look pretty afterwards.
+
+### Formatting
+
+You may put any of the following formatting tokens into your language files.
+
+* %br% - Line break
+* %tab% - Tab character
+* %rtr% - Return carriage character
+* %bold% - Bold chat color
+* %italic% - Italic chat color
+* %underline% - Underline chat color
+* %strikethrough% - Strike-through chat color
+* %magic% - Magic (end text) chat color
+* %reset% - Reset formatting
+* %white% - White chat color
+* %black% - Black chat color
+* %aqua% - Aqua chat color
+* %darkaqua% - Dark aqua chat color
+* %blue% - Blue chat color
+* %darkblue% - Dark blue chat color
+* %gold% - Gold chat color
+* %gray% - Gray chat color
+* %darkgray% - Dark gray chat color
+* %pink% - Pink (light purple) chat color
+* %purple% - Purple (dark purple) chat color
+* %green% - Green chat color
+* %darkgreen% - Dark green chat color
+* %red% - Red chat color
+* %darkred% - Dark red chat color
+* %yellow% - Yellow chat color
+
+### Parsing
+
+If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
