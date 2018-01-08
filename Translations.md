@@ -4,7 +4,7 @@ Note that certain menu options may be difficult to use as a result of crowdsourc
 
 ### Updates
 
-New language strings will sometimes be added to a separate file in the same folder as your chosen language file whenever you update Quests. This file will be named similarly to your current file, but with "_new" appended at the end of the name (for example, "en-US_new.yml" or "fr-FR_new.yml"). Simply copy the strings from this new file into your current one.
+New language strings will sometimes be added to a separate file in the same folder as your chosen language file whenever you update Quests. This file will be named similarly to your current file, but with "_new" appended at the end of the name (for example, "en-US/strings_new.yml" or "fr-FR/strings_new.yml"). Simply copy the strings from this new file into your current one.
 
 If you haven't edited the default language file, you could also simply delete the file and allow Quests to create a new one with the updated strings next time the server is started.
 
