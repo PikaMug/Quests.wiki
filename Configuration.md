@@ -5,20 +5,24 @@ When Quests is first run, configuration files will be created in the /plugins/Qu
 This file contains all settings relating to how Quests should perform once loaded. As such, these settings need to be manually configured before the plugin loads. An exception to this is the `quester-blacklist`, which can be added to in-game with the _/questadmin purge [player]_ command.
 
 ````
-language: en
+accept-timeout: 20
 allow-command-questing: true
 allow-command-quests-with-npcs: false
+allow-quitting: true
+ask-confirmation: false
+convert-data-on-startup: false
+generate-files-on-join: true
+ignore-locked-quests: false
+kill-delay: 600
+language: en-US
+max-quests: 0
+npc-effects:
+  enabled: true
+  new-quest: note
+  redo-quest: angry_villager
 show-requirements: true
 show-titles: true
-allow-quitting: true
-ignore-locked-quests: false
-generate-files-on-join: true
-kill-delay: 600
-accept-timeout: 20
-show-npc-effects: true
-npc-effect: portal
-max-quests: 0
-convert-data-on-startup: false
+use-compass: true
 quester-blacklist:
   - UUID
   - UUID
@@ -28,21 +32,21 @@ quester-blacklist:
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
-| language | string | Which language file ending in ".yml" will be used. For example, a value of "fr" will result in "fr.yml" being loaded. |
+| accept-timeout | number | How long (in seconds) a player should be able to accept/deny a quest before the prompt cancels automatically. |
 | allow-command-questing | true/false | Whether or not players are allowed to accept and manage quests via command (e.g. /quests take SomeQuest). |
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command (e.g. /quests take SomeQuest). |
+| allow-quitting | true/false | If players are permitted to quit quests after taking them. |
+| ask-confirmation | true/false | Whether or not players must type Yes/No to accept/deny a quest. | 
+| convert-data-on-startup | true/false | Replace username references in player data files with UUIDs from Mojang's account database. |
+| generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
+| ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
+| kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
+| language | string | Which file from the /lang/ folder will be used. For example, a value of "FR-fr" will result in "/lang/FR-fr/strings.yml" being loaded. |
+| max-quests | number | Maximum number of quests a given player can have at any time. |
+| npc-effect | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
 | show-requirements | true/false | Allow players to see requirements for quests. |
 | show-titles | true/false | Display titles to players when accepting and completing quests. |
-| allow-quitting | true/false | If players are permitted to quit quests after taking them. |
 | use-compass | true/false | Let compass to point to stage objectives like NPC location.
-| ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
-| generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
-| kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
-| accept-timeout | number | How long (in seconds) a player should be able to accept/deny a quest before the prompt cancels automatically. |
-| show-npc-effects | true/false | Play a particle effect near NPCs that have an available quest for a player within 32 blocks. |
-| npc-effect | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
-| max-quests | number | Maximum number of quests a given player can have at any time. |
-| convert-data-on-startup | true/false | Replace username references in player data files with UUIDs from Mojang's account database. |
 | quester-blacklist| list | An unlimited list of unique user IDs (UUIDs) for players that are to be completely ignored by Quests. |
 
 ### data.yml
