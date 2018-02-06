@@ -58,7 +58,7 @@ Starting with Quests 3.2.4, [PlaceholderAPI](https://www.spigotmc.org/wiki/place
 
 `journalPutAway: "You put away your Quest Journal."` --> `journalPutAway: "You put away %player_name%'s Quest Journal."`
 
-Be advised that the "journalTitle" string will not accept placeholders, as allowing tokens would break the book's metadata.
+Be advised that the "journalTitle" string will not accept placeholders, as allowing tokens would break the book's metadata. If you're unsure whether a string will accept a placeholder, best practice is to just try it!
 
 ### Parsing
 
