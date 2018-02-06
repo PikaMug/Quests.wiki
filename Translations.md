@@ -54,6 +54,12 @@ You may put any of the following formatting tokens into your language files.
 * %darkred% - Dark red chat color
 * %yellow% - Yellow chat color
 
+Starting with Quests 3.2.4, [PlaceholderAPI](https://www.spigotmc.org/wiki/placeholderapi/) tokens (called "[placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)") can be used in strings which your players typically encounter. Admin strings, like those for the Quests and Event editors will not accept placeholders. The following is an example of how to customize a string with a player's name.
+
+`journalPutAway: "You put away your Quest Journal."` --> `journalPutAway: "You put away %player_name%'s Quest Journal."`
+
+Be advised that the "journalTitle" string will not accept placeholders, as allowing tokens would break the book's metadata.
+
 ### Parsing
 
 If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
