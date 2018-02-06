@@ -12,7 +12,7 @@ New language strings will sometimes be added to a separate file in the same fold
 
 If you haven't edited the default language file, you could also simply delete the file and allow Quests to create a new one with the updated strings next time the server is started.
 
-### Guidelines
+### Editing
 
 Here are some tips to follow when editing a language file:
 
@@ -23,6 +23,8 @@ Here are some tips to follow when editing a language file:
 * All of the Quests command translations are prefixed with COMMAND_ and are in all caps. You can change the specific Quests commands like list, take and quit, but you cannot change the /quests, /quest and /questadmin commands to anything else. Make sure to change the help displays for each of them if you change them.
 * If you change the 'cmdCancel', 'cmdClear' etc. translations, make sure to change the translations that have things like "or enter 'cancel' to return" to match your new cancel command.
 * Things that are lowercase are meant to be that way for formatting purposes. You can change it to uppercase if you want but it won't look pretty afterwards.
+
+If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
 
 ### Formatting
 
@@ -59,7 +61,3 @@ Starting with Quests 3.2.4, [PlaceholderAPI](https://www.spigotmc.org/wiki/place
 `journalPutAway: "You put away your Quest Journal."` --> `journalPutAway: "You put away %player_name%'s Quest Journal."`
 
 Be advised that the "journalTitle" string will not accept placeholders, as allowing tokens would break the book's metadata. If you're unsure whether a string will accept a placeholder, best practice is to just try it!
-
-### Parsing
-
-If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
