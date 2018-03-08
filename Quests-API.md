@@ -1,8 +1,10 @@
 The API for Quests is simple and lightweight. In order to use it, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 libraries available for **download**:
 
-* [Custom Requirements](https://www.dropbox.com/s/ilxsdchsznsj4iq/CustomRequirement.jar?dl=0)
-* [Custom Rewards](https://www.dropbox.com/s/q7b0cuxqix7erzs/CustomReward.jar?dl=0)
-* [Custom Objectives](https://www.dropbox.com/s/kfpa11ogz8rsajw/CustomObjective.jar?dl=0)
+* [Custom Requirements](https://www.dropbox.com/s/ilxsdchsznsj4iq/CustomRequirement.jar?dl=0) [all versions]
+* [Custom Rewards](https://www.dropbox.com/s/q7b0cuxqix7erzs/CustomReward.jar?dl=0) [all versions]
+* [Custom Objectives 3](https://www.dropbox.com/s/aeuugb9ajpfqv84/CustomObjective3.jar?dl=0) [Quests 3.2.7 and above]
+  * [Custom Objectives 2](https://www.dropbox.com/s/m08kwsoh1wu9hqs/CustomObjective2.jar?dl=0) [Quests 2.0.0 to 3.2.6]
+  * [Custom Objectives](https://www.dropbox.com/s/kfpa11ogz8rsajw/CustomObjective.jar?dl=0) [Quests 1.9.0 and below]
 
 After following the directions for your selection, the module you create should then be placed in the Quests/modules folder.
 
