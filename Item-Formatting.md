@@ -26,7 +26,7 @@ items:
   - name-DIAMOND_SWORD:amount-1:enchantment-Sharpness 3:enchantment-Looting 2:displayname-Eviscerator:lore-It is said that this sword is:lore-so sharp that it can cut through:lore-obsidian.
 ````
 
-While this may look daunting, it is easier to read when broken down. Each part is made of a _key_ and a _value_, all of which are separated by colons (':'). Note that as of Quests 3.2.5, you may use colons in your item lore. However, you _cannot_ use the value of the charSemi string in your language file, which is a semicolon (';') by default. If you wish to use semicolons in lore, you must change the charSemi value to something that you do not intend to ever use, or risk breaking your quests.yml file.
+While this may look daunting, it is easier to read when broken down. Each part is made of a _key_ and a _value_, all of which are separated by colons (':'). Note that as of Quests 3.2.5, you may use colons in your item lore. However, you _cannot_ use the value of the `charSemi` string in your language file, which is a semicolon (';') by default. If you wish to use semicolons in lore, you must change the `charSemi` value to something that you do not intend to ever use, or risk breaking your quests.yml file.
 
 The first key/value pair describes the item name, designated by the leading "name-" key. The value is "DIAMOND_SWORD", which, as you might have guessed, informs Quests that this item is a Diamond Sword. Next we have the "amount-" of items involved in this ItemStack, followed by any enchantments placed on the it. The "displayname-" is the same as what you would get if you renamed an item with a Name Tag - just a custom name for the item. Finally, any lore associated with the item is saved with each "lore-" key representing a new line of lore.
 
