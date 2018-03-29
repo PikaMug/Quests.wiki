@@ -1,4 +1,4 @@
-When you create and save a quest, Quests remembers this in one of two ways. Although it is not recommended to edit quests.yml manually, this may be useful for rare situations fixing a broken file or [updating from older versions of Quests](https://github.com/FlyingPikachu/Quests/wiki/Updating-from-2.0.0).
+When you create and save a quest, Quests remembers this in one of two ways: as a List or as an ItemStack. Although it is not recommended to edit quests.yml manually, this information may be useful for rare situations fixing a broken file or [updating from older versions of Quests](https://github.com/FlyingPikachu/Quests/wiki/Updating-from-2.0.0).
 
 ### List
 
