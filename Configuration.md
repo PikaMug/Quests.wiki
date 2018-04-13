@@ -10,7 +10,6 @@ allow-command-questing: true
 allow-command-quests-with-npcs: false
 allow-quitting: true
 ask-confirmation: false
-convert-data-on-startup: false
 generate-files-on-join: true
 ignore-locked-quests: false
 kill-delay: 600
@@ -37,7 +36,6 @@ quester-blacklist:
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command (e.g. /quests take SomeQuest). |
 | allow-quitting | true/false | If players are permitted to quit quests after taking them. |
 | ask-confirmation | true/false | Whether or not players must type Yes/No to accept/deny a quest. | 
-| convert-data-on-startup | true/false | Replace username references in player data files with UUIDs from Mojang's account database. |
 | generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
 | kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
