@@ -4,4 +4,4 @@
 
 **Reviews are also appreciated back on the [Spigot page](https://www.spigotmc.org/resources/quests.3711/).**
 
-This page is for users whom have just contributed to Quests via PayPal.
+This landing page is for users whom have just contributed to Quests via PayPal.
