@@ -9,7 +9,7 @@ accept-timeout: 20
 allow-command-questing: true
 allow-command-quests-with-npcs: false
 allow-quitting: true
-ask-confirmation: false
+ask-confirmation: true
 generate-files-on-join: true
 ignore-locked-quests: false
 kill-delay: 600
@@ -21,12 +21,9 @@ npc-effects:
   redo-quest: angry_villager
 show-requirements: true
 show-titles: true
+translate-items: false
+translate-subcommands: false
 use-compass: true
-quester-blacklist:
-  - UUID
-  - UUID
-  - UUID
-  - UUID
 ````
 
 | Key | Data Type | Description |
@@ -44,8 +41,9 @@ quester-blacklist:
 | npc-effect | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
 | show-requirements | true/false | Allow players to see requirements for quests. |
 | show-titles | true/false | Display titles to players when accepting and completing quests. |
+| translate-items | true/false | Translate item name to client's game language. |
+| translate-subcommands | true/false | Translate subcommands to server's plugin language. |
 | use-compass | true/false | Let compass to point to stage objectives like NPC location.
-| quester-blacklist| list | An unlimited list of unique user IDs (UUIDs) for players that are to be completely ignored by Quests. |
 
 ### data.yml
 
