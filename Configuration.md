@@ -2,7 +2,7 @@ When Quests is first run, configuration files will be created in the /plugins/Qu
 
 ### config.yml
 
-This file contains all settings relating to how Quests should perform once loaded. As such, these settings need to be manually configured before the plugin loads. An exception to this is the `quester-blacklist`, which can be added to in-game with the _/questadmin purge [player]_ command.
+This file contains all settings relating to how Quests should perform once loaded. As such, these settings need to be manually configured before the plugin loads.
 
 ````
 accept-timeout: 20
