@@ -4,27 +4,7 @@ When Quests is first run, configuration files will be created in the /plugins/Qu
 
 This file contains all settings relating to how Quests should perform once loaded. As such, these settings need to be manually configured before the plugin loads.
 
-````
-accept-timeout: 20
-allow-command-questing: true
-allow-command-quests-with-npcs: false
-allow-quitting: true
-ask-confirmation: true
-generate-files-on-join: true
-ignore-locked-quests: false
-kill-delay: 600
-language: en-US
-max-quests: 0
-npc-effects:
-  enabled: true
-  new-quest: note
-  redo-quest: angry_villager
-show-requirements: true
-show-titles: true
-translate-items: false
-translate-subcommands: false
-use-compass: true
-````
+[Click here to view the default config.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/config.yml)
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
@@ -52,6 +32,8 @@ This file stores which NPCs are to display GUIs to players and will be empty if 
 ### events.yml
 
 This file holds custom events which execute certain tasks and effects. Except for the included examples, events are created prior to use in a Quest. This is best accomplished with the _/quests events_ command.
+
+[Click here to view the default events.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/events.yml)
 
 ````
 events:
@@ -86,107 +68,9 @@ events:
 
 This file consists of every single quest available. Although this file can be edited manually, it is recommended to use the _/quests editor_ command. Regardless, changes will not appear on the server until a _/questadmin reload_ is input.
 
-````
-# For non-English characters, this file MUST stay encoded in UTF-8
-quests:
-  Miner:
-    name: 'Iron Miner'
-    ask-message: '<yellow>Mine <pink>2<yellow> blocks of <pink>Iron Ore<yellow> and gather the <pink>2 pieces of <pink>Iron Ore<yellow>.'
-    finish-message: '<yellow>Well done. Here is your reward.'
-    redo-delay: 1800
-    requirements:
-      items:
-        - name-stone_pickaxe:amount-1
-      remove-items:
-        - false
-      fail-requirement-message: '<red>You must have a <pink>Stone Pickaxe<red> first.'
-    stages:
-      ordered:
-        1:
-          break-block-names:
-            - IRON_ORE
-          break-block-amounts:
-            - 2
-          break-block-durability:
-            - 0
-    rewards:
-      money: 1000
-      quest-points: 1
-  Hunter:
-    name: 'Mob Hunter'
-    ask-message: '<yellow>Kill an assortment of Mobs.'
-    finish-message: '<yellow>Excellent. Here is a <pink>Diamond Sword<yellow>.'
-    requirements:
-      quests:
-        - Iron Miner
-      fail-requirement-message: '<red>Complete <pink>Stone Miner<red> first.'
-    stages:
-      ordered:
-        1:
-          death-event: DeathFail
-          mobs-to-kill:
-            - Pig
-          mob-amounts:
-            - 3
-          finish-event: NiceFinish
-        2:
-          death-event: DeathFail
-          mobs-to-kill:
-            - Zombie
-          mob-amounts:
-            - 2
-          finish-event: NiceFinish
-        3:
-          death-event: DeathFail
-          mobs-to-kill:
-            - Skeleton
-          mob-amounts:
-            - 1
-    rewards:
-      items:
-        - name-DIAMOND_SWORD:amount-1
-      exp: 100
-      quest-points: 1
-  CatchFish:
-    name: 'Catch Fish'
-    ask-message: '<yellow>Catch some fish!'
-    finish-message: '<yellow>Good job. Here is some <green>experience<yellow>.'
-    requirements:
-      quests:
-        - Iron Miner
-      fail-requirement-message: '<red>Complete <pink>Stone Miner<red> first.'
-    stages:
-      ordered:
-        1:
-          start-event: RodStart
-          death-event: DeathFail
-          chat-events:
-            - "GiveRod"
-          chat-event-triggers:
-            - "rod"
-          fish-to-catch: 5
-    rewards:
-      exp: 250
-  TimedQuest:
-    name: 'Timed Quest'
-    ask-message: '<yellow>Dig up <pink>10<yellow> blocks of <pink>Dirt<yellow> before time runs out!'
-    finish-message: '<yellow>You did it in time! Have an <pink>Iron Shovel<yellow> and some <green>experience<yellow>.'
-    stages:
-      ordered:
-        '1':
-          break-block-names:
-          - DIRT
-          break-block-amounts:
-          - 10
-          break-block-durability:
-          - 0
-          start-event: TimerStart
-          finish-event: CancelTimer
-    rewards:
-      items:
-        - name-GOLD_INGOT:amount-1
-      exp: 150
-````
+**Pro-tip:** For non-English characters, this file MUST stay encoded in UTF-8. On Windows, you can force this in Notepad by selecting File -> Save As... and making sure Encoding is set to "UTF-8" before saving.
+
+[Click here to view the default quests.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/quests.yml)
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
