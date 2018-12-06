@@ -70,7 +70,7 @@ events:
 
 This file consists of every single quest available. Although this file can be edited manually, it is recommended to use the _/quests editor_ command. Regardless, changes will not appear on the server until a _/questadmin reload_ is input.
 
-**Pro-tip:** For non-English characters, this file MUST stay encoded in UTF-8. On Windows, you can force this in Notepad by selecting File -> Save As... and making sure Encoding is set to "UTF-8" before saving.
+**Pro-tip:** Opening a quests.yml file that contains non-English characters on an English computer may not display those characters correctly. In the case of Windows, this is because Windows in English uses the ANSI character set, while the preferred format is UTF-8. Unfortunately, Windows makes this difficult to change, so we recommend an editing program that supports UTF-8. [Notepad++](https://notepad-plus-plus.org/) is a popular choice.
 
 [Click here to view the default quests.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/quests.yml)
 
