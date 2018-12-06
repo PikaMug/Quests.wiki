@@ -45,6 +45,6 @@ Administrator commands, which should only be granted to those you trust not to m
 | N/A | quests.events.edit | Ability to edit existing events |
 | N/A | quests.events.delete | Ability to delete existing events |
 
-**Pro-tip:** The _quests.admin.*_ and _quests.editor.*_ can be used to encompass all admin and editor permissions, respectively!
+**Pro-tip:** The _quests.admin.*_, _quests.editor.*_ and _quests.events.* can be used to encompass all admin, Quests Editor, and Event Editor permissions, respectively!
 
 Lastly, those using Quests 3.4.7 or older must instead use the old permissions for the Events Editor, [as shown here](https://pastebin.com/tcYBebK5).
