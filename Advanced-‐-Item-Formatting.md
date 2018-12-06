@@ -1,4 +1,4 @@
-**Notice:** This information is intended for advanced users. Proceed with caution!
+**Warning:** This information is intended for advanced users. Proceed with caution!
 
 When you create and save a quest, Quests remembers this in one of two ways: as a List or as an ItemStack. Although it is not recommended to edit quests.yml manually, this information may be useful for rare situations fixing a broken file or [updating from older versions of Quests](https://github.com/FlyingPikachu/Quests/wiki/Updating-from-2.0.0).
 
