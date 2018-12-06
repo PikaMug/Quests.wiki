@@ -1,11 +1,15 @@
 Quests's three main commands are **/quests**, **/quest**, and **/questadmin**. The first two are enabled for all users by default, while the last one is reserved for server ops. To change this behavior, such as giving **/questadmin** to non-op administrators, you must set up [permissions](https://bukkit.gamepedia.com/Understanding_Permissions).
 
+
+### Player Commands
+
 Below is a chart which describes each command and its associated permission. Please note that the subcommands can change if you [select another plugin language](https://github.com/FlyingPikachu/Quests/wiki/Translations), but permissions will remain the same.
 
 | Command | Permission | Description |
 |--------------|-------------|-------------|
 | /quest | quests.quest | View current quest objectives |
 | /quest [quest] | quests.questinfo | View information about a quest |
+| | | |
 | /quests | quests.quests | Display plugin help |
 | /quests list | quests.list | List available quests |
 | /quests take [quest] | quests.take | Accept a quest via command |
@@ -15,7 +19,14 @@ Below is a chart which describes each command and its associated permission. Ple
 | /quests info | quests.info | View plugin information |
 | /quests journal | quests.journal | Toggle the Quest Journal |
 
-**Pro-tip:** If you start your server and discover that no-one can use Quests commands, try granting the _quests.*_ permission to all users.
+<details>
+ <summary>Click here to see what happens when you run /quests</summary>
+
+![quests](https://i.imgur.com/90t9p16.png)
+</details>
+
+
+### Administrator Commands
 
 Administrator commands, which should only be granted to those you trust not to misuse them, are outlined below.
 
@@ -47,5 +58,11 @@ Administrator commands, which should only be granted to those you trust not to m
 | N/A | quests.events.delete | Ability to delete existing events |
 
 **Pro-tip:** The _quests.admin.*_, _quests.editor.*_ and _quests.events.* can be used to encompass all admin, Quests Editor, and Event Editor permissions, respectively!
+
+<details>
+ <summary>Click here to see what happens when you run /questadmin</summary>
+
+![questadmin](https://i.imgur.com/qxP03y9.png)
+</details>
 
 Lastly, those using Quests 3.4.7 or older must instead use the old permissions for the Events Editor, [as shown here](https://pastebin.com/tcYBebK5).
