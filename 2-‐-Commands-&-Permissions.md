@@ -28,18 +28,18 @@ Administrator commands, which should only be granted to those you trust not to m
 | /questadmin points [player] | quests.admin.points | Set a player's Quest Points |
 | /questadmin takepoints [player] | quests.admin.takepoints | Take away a player's Quest Points |
 | /questadmin givepoints | quests.admin.givepoints | Add to a player's Quest Points |
-| /questadmin pointsall | quests.admin.pointsall | View plugin leaderboards |
-| /questadmin finish | quests.admin,finish | View plugin information |
-| /questadmin nextstage | quests.admin.nextstage | Toggle the Quest Journal |
-| /questadmin reset | quests.admin.reset | Ability to drop the Quests Journal |
-| /questadmin remove | quests.admin.remove | Ability to open Quests Editor |
-| /questadmin togglegui | quests.admin.togglegui | Ability to create new quests |
-| /questadmin reload | quests.admin.reload | Ability to edit existing quests |
-| N/A | quests.admin.drop | Ability to delete existing quests |
-| N/A | quests.editor.editor | Ability to open Events Editor |
-| N/A | quests.editor.create | Ability to create new events |
-| N/A | quests.editor.edit | Ability to edit existing events |
-| N/A | quests.editor.delete | Ability to delete existing events |
+| /questadmin pointsall | quests.admin.pointsall | Set all players' Quest Points |
+| /questadmin finish | quests.admin.finish | Force a player to complete a quest |
+| /questadmin nextstage | quests.admin.nextstage | Force a player to complete a stage |
+| /questadmin reset | quests.admin.reset | Clear all Quests data of a player |
+| /questadmin remove | quests.admin.remove | Remove a completed quest from a player |
+| /questadmin togglegui | quests.admin.togglegui | Toggle GUI Quest Display on NPCs |
+| /questadmin reload | quests.admin.reload | Safely reload the plugin |
+| N/A | quests.admin.drop | Ability to drop the Quests Journal |
+| N/A | quests.editor.editor | Ability to open Quests Editor |
+| N/A | quests.editor.create | Ability to create new quests |
+| N/A | quests.editor.edit | Ability to edit existing quests |
+| N/A | quests.editor.delete | Ability to delete existing quests |
 | N/A | quests.events.editor | Ability to open Events Editor |
 | N/A | quests.events.create | Ability to create new events |
 | N/A | quests.events.edit | Ability to edit existing events |
