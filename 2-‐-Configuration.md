@@ -1,8 +1,10 @@
 When Quests is first run, configuration files will be created in the /plugins/Quests directory. Each YAML configuration may vary depending on the version of Quests. However, examples of default configs and their values are provided below.
 
+**Pro-tip:** If this is your first time using Quests, just make sure the settings in config.yml are to your liking. Don't worry about any of the other files for the time being.
+
 ### config.yml
 
-This file contains all settings relating to how Quests should perform once loaded. As such, these settings need to be manually configured before the plugin loads.
+This file contains all settings relating to how Quests should perform once loaded. As such, changes made to this file must be configured and saved _before_ the server is started.
 
 [Click here to view the default config.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/config.yml)
 
