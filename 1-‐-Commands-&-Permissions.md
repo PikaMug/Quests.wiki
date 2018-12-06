@@ -25,7 +25,6 @@ Below is a chart which describes each command and its associated permission. Ple
 ![quests](https://i.imgur.com/90t9p16.png)
 </details>
 
-
 ### Administrator Commands
 
 Administrator commands, which should only be granted to those you trust not to misuse them, are outlined below.
@@ -65,4 +64,6 @@ Administrator commands, which should only be granted to those you trust not to m
 ![questadmin](https://i.imgur.com/qxP03y9.png)
 </details>
 
-Lastly, those using Quests 3.4.7 or older must instead use the old permissions for the Events Editor, [as shown here](https://pastebin.com/tcYBebK5).
+### Legacy Permissions
+
+Those using Quests 3.4.7 or older must instead use the old permissions for the Events Editor, [as shown here](https://pastebin.com/tcYBebK5).
