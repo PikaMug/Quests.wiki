@@ -1,6 +1,6 @@
-The 3 main commands are **/quests**, **/quest**, and **/questadmin**. The first two are enabled for all users by default, while the last one is reserved for server ops. To change this behavior, such as giving **/questadmin** to your administrators, you must set up [permissions](https://bukkit.gamepedia.com/Understanding_Permissions).
+The 3 main commands are **/quests**, **/quest**, and **/questadmin**. The first two are enabled for all users by default, while the last one is reserved for server ops. To change this behavior, such as giving **/questadmin** to non-op administrators, you must set up [permissions](https://bukkit.gamepedia.com/Understanding_Permissions).
 
-Below is a chart which describes each command and their associated permission. Note that the subcommands can change if you [select another plugin language](https://github.com/FlyingPikachu/Quests/wiki/Translations), but the permissions will remain the same.
+Below is a chart which describes each command and its associated permission. Please note that the subcommands can change if you [select another plugin language](https://github.com/FlyingPikachu/Quests/wiki/Translations), but permissions will remain the same.
 
 | Command | Permission | Description |
 |--------------|-------------|-------------|
@@ -15,7 +15,7 @@ Below is a chart which describes each command and their associated permission. N
 | /quests info | quests.info | View plugin information |
 | /quests journal | quests.journal | Toggle the Quest Journal |
 
-If you start your server and discover that no-one can use Quests commands, try granting the _quests.*_ permission to all users.
+**Pro-tip:** If you start your server and discover that no-one can use Quests commands, try granting the _quests.*_ permission to all users.
 
 Administrator commands, which should only be granted to those you trust not to misuse them, are outlined below.
 
@@ -31,20 +31,20 @@ Administrator commands, which should only be granted to those you trust not to m
 | /questadmin pointsall | quests.admin.pointsall | View plugin leaderboards |
 | /questadmin finish | quests.admin,finish | View plugin information |
 | /questadmin nextstage | quests.admin.nextstage | Toggle the Quest Journal |
-| /questadmin reset | quests.admin.reset | Toggle the Quest Journal |
-| /questadmin remove | quests.admin.remove | Toggle the Quest Journal |
-| /questadmin togglegui | quests.admin.togglegui | Toggle the Quest Journal |
-| /questadmin reload | quests.admin.reload | Toggle the Quest Journal |
-| N/A | quests.admin.drop | Toggle the Quest Journal |
-| N/A | quests.editor.editor | Toggle the Quest Journal |
-| N/A | quests.editor.editor | Toggle the Quest Journal |
-| N/A | quests.editor.editor | Toggle the Quest Journal |
-| N/A | quests.editor.editor | Toggle the Quest Journal |
-| N/A | quests.editor.editor | Toggle the Quest Journal |
-| N/A | quests.editor.editor | Toggle the Quest Journal |
-| N/A | quests.editor.editor | Toggle the Quest Journal |
+| /questadmin reset | quests.admin.reset | Ability to drop the Quests Journal |
+| /questadmin remove | quests.admin.remove | Ability to open Quests Editor |
+| /questadmin togglegui | quests.admin.togglegui | Ability to create new quests |
+| /questadmin reload | quests.admin.reload | Ability to edit existing quests |
+| N/A | quests.admin.drop | Ability to delete existing quests |
+| N/A | quests.editor.editor | Ability to open Events Editor |
+| N/A | quests.editor.create | Ability to create new events |
+| N/A | quests.editor.edit | Ability to edit existing events |
+| N/A | quests.editor.delete | Ability to delete existing events |
+| N/A | quests.events.editor | Ability to open Events Editor |
+| N/A | quests.events.create | Ability to create new events |
+| N/A | quests.events.edit | Ability to edit existing events |
+| N/A | quests.events.delete | Ability to delete existing events |
 
+**Pro-tip:** The _quests.admin.*_ and _quests.editor.*_ can be used to encompass all admin and editor permissions, respectively!
 
-Note that _quests.admin.*_ and _quests.editor.*_ can be used to encompass all admin and editor permissions, respectively!
-
-For an advanced look at Quests commands and permissions, [visit the plugin.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/plugin.yml)
+Lastly, those using Quests 3.4.7 or older must instead use the old permissions for the Events Editor, [as shown here](https://pastebin.com/tcYBebK5).
