@@ -2,11 +2,13 @@ Should you wish to change the plugin's language, Quests has many localization fi
 
 You may select the language of choice for your server by changing the [language code](https://support.crowdin.com/api/language-codes/) value of `language` in [config.yml](https://github.com/FlyingPikachu/Quests/wiki/2-%E2%80%90-Configuration). If a particular string/sentence has not been localized, it will default to English. To avoid this, you may edit the strings.yml file directly or [contribute a translation on Crowdin](https://crowdin.com/project/translate-quests).
 
+**Pro-tip:** Certain menu options may be difficult to use as a result of crowdsourced localization. Setting the value of `ask-confirmation` to `false` in [config.yml](https://github.com/FlyingPikachu/Quests/wiki/2-%E2%80%90-Configuration) may help minimize these issues.
+
 ### Viewing
 
 Opening a strings.yml file that contains non-English characters on an English computer may not display those characters correctly. In the case of Windows, this is because Windows in English uses the ANSI character set, while the preferred format is UTF-8. Unfortunately, Windows makes this difficult to change, so we recommend an editing program that supports UTF-8. [Notepad++](https://notepad-plus-plus.org/) is a popular choice.
 
-Pro-tip: If you find that certain files are gone, or the entire /lang folder is missing, make sure your folder permissions are not restricting the plugin. If you're on Windows, right-click on your /plugins folder, select Properties, and go to the Security tab. Click "Advanced" and then, in the Permissions tab, select "Change Permissions". Choose "Add" and in the Select User or Group window, type "everyone" in the text box. Click "Check Names" and then choose "OK". Continue clicking "OK" until all windows are closed.
+**Pro-tip:** If you find that certain files are gone, or the entire /lang folder is missing, make sure your folder permissions are not restricting their creation. If you're on Windows, right-click on your /plugins folder, select Properties, and go to the Security tab. Click "Advanced" and then, in the Permissions tab, select "Change Permissions". Choose "Add" and in the Select User or Group window, type "everyone" in the text box. Click "Check Names" and then choose "OK". Continue clicking "OK" until all windows are closed.
 
 ### Updates
 
@@ -16,14 +18,20 @@ If you haven't edited the default language file, you could also simply delete th
 
 ### Editing
 
-Here are some tips to follow when editing a language file:
+First, know that each string is made of a "key" and a "value". The "key" helps the plugin know what to use the string for and is shown below in **BOLD**. The "value" is the part inside quotes that your users will see and can usually be translated. It is shown in _ITALIC_.
 
-* Keep the double quotation marks on the ends of each translation string
-* Do not use double quotation marks in any of your translation strings or you will likely break them. You can use single quotes however.
-* Do not change anything in < >'s. This is special data that later gets replaced by something else when the translation is accessed. You are welcome to move it around, but it cannot be translated. For example, "`<player>` has forcibly started the Quest `<quest>`." could be modified to something like, "The Quest `<quest>` has been given to player `<player>`" but translating the `<player>` and `<quest>` tags to another language won't work.
-* Feel free to use regular brackets and parentheses in your translations.
-* All of the Quests command translations are prefixed with COMMAND_ and are in all caps. You can change the specific Quests commands like list, take and quit, but you cannot change the /quests, /quest and /questadmin commands to anything else. Make sure to change the help displays for each of them if you change them.
-* Strings that start lowercase are meant to be that way for formatting purposes. You can change it to uppercase if you want but it won't look pretty afterwards.
+> **COMMAND_LIST_HELP:** "`<command>` _[page] - List available Quests_"
+
+Notice that `<command>` is neither **BOLD** nor _ITALIC_. This is because even though it's part of the value, it generally should not be edited. Quests replaces this part of the value with something important, in this case, a player command.
+
+To solidify, here are some tips to follow when editing a language file:
+
+* **DO** keep the double quotation marks on the ends of each value.
+* **DO** feel free to use regular brackets [] and parentheses () in your translations.
+* Do **NOT** edit the key. Only edit the value.
+* Do **NOT** add double quotation marks " in any of your values or you will likely break them. Single quotes ' are OK.
+* Do **NOT** change anything inside angle brackets <>. You're welcome to move it around or delete it entirely, but it cannot be translated.
+* It is not possible to change the /quests, /quest and /questadmin commands via the language files.
 
 If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
 
@@ -64,17 +72,3 @@ Starting with Quests 3.2.4, [PlaceholderAPI](https://www.spigotmc.org/wiki/place
 `journalPutAway: "You put away your Quest Journal."` --> `journalPutAway: "You put away %player_name%'s Quest Journal."`
 
 Be advised that the "journalTitle" string will not accept placeholders, as allowing tokens there would break the book's metadata. If you're skeptical as to whether a string will accept a placeholder, best practice is to just try it!
-
-### Troubleshooting
-
-#### Some menu options aren't working!
-
-Certain menu options may be difficult to use as a result of crowdsourced localization. Setting the value of `ask-confirmation` to `false` in [config.yml](https://github.com/FlyingPikachu/Quests/wiki/Configuration) may help minimize these issues.
-
-#### There are no language files or folders!
-
-Chances are Quests does not have permissions to generate the files. You may try running your server as an Administrator, or granting comprehensive folder permissions.
-
-If you're on Windows, right-click on your /plugins folder, select Properties, and go to the Security tab. Click "Advanced" and then, in the Permissions tab, select "Change Permissions". Choose "Add" and in the Select User or Group window, type "everyone" in the text box. Click "Check Names" and then choose "OK". Continue clicking "OK" until all windows are closed.
-
-Now, backup your Quests folder and delete the original (you can copy over any data from the backup later). Try running the server, allowing Quests to generate new files, and see if the issue is resolved.
