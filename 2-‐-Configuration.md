@@ -284,7 +284,7 @@ quests:
 | money | number | Economy currency given as a reward to the player. |
 | exp | number | Experience given as a reward to the player. |
 | quest-points | number | Quest Points given as a reward to the player. |
-| commands | list | List of commands to be executed by the server (You may use "\<player\>" to refer to the player who completed the Quest; e.g. "money give \<player\> 20") |
+| commands | list | List of commands to be executed by the server (You may use "\<player\>" to refer to the player who completed the quest; e.g. "money give \<player\> 20") |
 | permissions | list | List of permissions to be given to the player. The server must have a permissions plugin installed - SuperPerms will NOT work. |
 | phat-loots | list | Requires [PhatLoots](http://dev.bukkit.org/bukkit-plugins/phatloots/). Names of PhatLoots that the quester must loot. |
 | mcmmo-skills | list | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to level up. For example, "Acrobatics", "Mining", or "All" to level all skills. |
