@@ -37,34 +37,16 @@ This file holds custom events which execute certain tasks and effects. Except fo
 
 [Click here to view the default events.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/events.yml)
 
-````
-events:
-  ExampleEvent:
-    message: '<red>Event happened!'
-    potion-effect-types:
-      - Speed
-      - Jump
-    potion-effect-durations:
-      - 100
-      - 25
-    potion-effect-amplifiers:
-      - 3
-      - 2
-  GoodJob:
-    message: "<green>Good job!"
-  DeathFail:
-    fail-quest: true
-  FishingStart:
-    message: "<yellow>Type 'rod' in chat to get a fishing rod!"
-  RodEvent:
-    message: "<green>Here you go!"
-    items:
-      - name-fishing_rod:amount-1
-  TimerEvent:
-    timer: 40
-  CancelTimer:
-    cancel-timer: true
-````
+| Key | Data Type | Description |
+|--------------|-------------|-------------|
+| message | string | Chat message that a player will receive during the event. |
+| potion-effect-types | list | Type of Potion that will be applied. |
+| potion-effect-durations | list | How long each potion will last in seconds. |
+| potion-effect-amplifiers | list | Level at which each potion will be amplified. |
+| fail-quest | true/false | Whether this event forces the player to quit the quest. |
+| items | list | Items which the event will give to the player. |
+| timer | number | Number of seconds until the event expires. |
+| cancel-timer | true/false| Whether completing the event cancels the timer.
 
 ### quests.yml
 
