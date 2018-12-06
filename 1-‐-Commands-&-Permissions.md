@@ -28,7 +28,7 @@ Administrator commands, which should only be granted to those you trust not to m
 | /questadmin points [player] | quests.admin.points | Set a player's Quest Points |
 | /questadmin takepoints [player] | quests.admin.takepoints | Take away a player's Quest Points |
 | /questadmin givepoints | quests.admin.givepoints | Add to a player's Quest Points |
-| /questadmin pointsall | quests.admin.pointsall | Set all players' Quest Points |
+| /questadmin pointsall | quests.admin.pointsall | Set ALL players' Quest Points |
 | /questadmin finish | quests.admin.finish | Force a player to complete a quest |
 | /questadmin nextstage | quests.admin.nextstage | Force a player to complete a stage |
 | /questadmin reset | quests.admin.reset | Clear all Quests data of a player |
