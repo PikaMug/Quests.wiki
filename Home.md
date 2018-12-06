@@ -1,4 +1,4 @@
-Welcome to the Quests wiki!
+Welcome to the Quests wiki! All pages are in English.
 
 ![](http://i.imgur.com/mhrsT0d.png)
 
