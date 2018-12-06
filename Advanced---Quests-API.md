@@ -1,3 +1,5 @@
+Warning: This information is intended for advanced users. Proceed with caution!
+
 The API for Quests is simple and lightweight. In order to use it, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 libraries available for **download**:
 
 * [Custom Requirements](https://www.dropbox.com/s/ilxsdchsznsj4iq/CustomRequirement.jar?dl=0) [all versions]
