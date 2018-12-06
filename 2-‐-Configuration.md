@@ -1,6 +1,6 @@
-When Quests is first run, configuration files will be created in the /plugins/Quests directory. Each YAML configuration may vary depending on the version of Quests. However, examples of default configs and their values are provided below.
+When Quests is first run, configuration files will be created in the /plugins/Quests directory. If this is your first time using Quests, just make sure the settings in config.yml are to your liking. Don't worry about any of the other files or folders for the time being.
 
-**Pro-tip:** If this is your first time using Quests, just make sure the settings in config.yml are to your liking. Don't worry about any of the other files for the time being.
+**Pro-tip:** Opening a .yml file that contains non-English characters on an English computer may not display those characters correctly. In the case of Windows, this is because Windows in English uses the ANSI character set, while the preferred format is UTF-8. Unfortunately, Windows makes this difficult to change, so we recommend an editing program that supports UTF-8. [Notepad++](https://notepad-plus-plus.org/) is a popular choice.
 
 ### config.yml
 
@@ -37,6 +37,9 @@ This file holds custom events which execute certain tasks and effects. Except fo
 
 [Click here to view the default events.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/events.yml)
 
+<details>
+ <summary>Click here to see the advanced breakdown.</summary>
+
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
 | message | string | Chat message that a player will receive during the event. |
@@ -47,14 +50,16 @@ This file holds custom events which execute certain tasks and effects. Except fo
 | items | list | Items which the event will give to the player. |
 | timer | number | Number of seconds until the event expires. |
 | cancel-timer | true/false| Whether completing the event cancels the timer.
+</details>
 
 ### quests.yml
 
 This file consists of every single quest available. Although this file can be edited manually, it is recommended to use the _/quests editor_ command. Regardless, changes will not appear on the server until a _/questadmin reload_ is input.
 
-**Pro-tip:** Opening a quests.yml file that contains non-English characters on an English computer may not display those characters correctly. In the case of Windows, this is because Windows in English uses the ANSI character set, while the preferred format is UTF-8. Unfortunately, Windows makes this difficult to change, so we recommend an editing program that supports UTF-8. [Notepad++](https://notepad-plus-plus.org/) is a popular choice.
-
 [Click here to view the default quests.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/quests.yml)
+
+<details>
+ <summary>Click here to see the advanced breakdown.</summary>
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
@@ -158,3 +163,5 @@ This file consists of every single quest available. Although this file can be ed
 | phat-loots | list | Requires [PhatLoots](http://dev.bukkit.org/bukkit-plugins/phatloots/). Names of PhatLoots that the quester must loot. |
 | mcmmo-skills | list | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to level up. For example, "Acrobatics", "Mining", or "All" to level all skills. |
 | mcmmo-levels | number | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). Amount of levels to level up. |
+</details>
+
