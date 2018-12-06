@@ -7,9 +7,6 @@ Below is a chart which describes each command and its associated permission. Ple
 
 | Command | Permission | Description |
 |--------------|-------------|-------------|
-| /quest | quests.quest | View current quest objectives |
-| /quest [quest] | quests.questinfo | View information about a quest |
-| | | |
 | /quests | quests.quests | Display plugin help |
 | /quests list | quests.list | List available quests |
 | /quests take [quest] | quests.take | Accept a quest via command |
@@ -18,6 +15,9 @@ Below is a chart which describes each command and its associated permission. Ple
 | /quests top | quests.top | View plugin leaderboards |
 | /quests info | quests.info | View plugin information |
 | /quests journal | quests.journal | Toggle the Quest Journal |
+| | | |
+| /quest | quests.quest | View current quest objectives |
+| /quest [quest] | quests.questinfo | View information about a quest |
 
 <details>
  <summary>Click here to see what happens when you run /quests</summary>
