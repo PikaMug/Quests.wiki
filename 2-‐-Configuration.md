@@ -87,25 +87,26 @@ events:
 This file consists of every single quest available. Although this file can be edited manually, it is recommended to use the _/quests editor_ command. Regardless, changes will not appear on the server until a _/questadmin reload_ is input.
 
 ````
+# For non-English characters, this file MUST stay encoded in UTF-8
 quests:
   Miner:
-    name: 'Stone Miner'
-    ask-message: '<yellow>Mine <purple>10<yellow> blocks of <purple>Stone<yellow> and gather the <purple>10 pieces of <purple>Cobblestone<yellow>.'
+    name: 'Iron Miner'
+    ask-message: '<yellow>Mine <pink>2<yellow> blocks of <pink>Iron Ore<yellow> and gather the <pink>2 pieces of <pink>Iron Ore<yellow>.'
     finish-message: '<yellow>Well done. Here is your reward.'
     redo-delay: 1800
     requirements:
       items:
-        - name-wood_pickaxe:amount-1
+        - name-stone_pickaxe:amount-1
       remove-items:
         - false
-      fail-requirement-message: '<red>You must have a <purple>Wooden Pickaxe<red> first.'
+      fail-requirement-message: '<red>You must have a <pink>Stone Pickaxe<red> first.'
     stages:
       ordered:
         1:
           break-block-names:
-            - STONE
+            - IRON_ORE
           break-block-amounts:
-            - 10
+            - 2
           break-block-durability:
             - 0
     rewards:
@@ -114,11 +115,11 @@ quests:
   Hunter:
     name: 'Mob Hunter'
     ask-message: '<yellow>Kill an assortment of Mobs.'
-    finish-message: '<yellow>Excellent. Here is a <purple>Diamond Sword<yellow>.'
+    finish-message: '<yellow>Excellent. Here is a <pink>Diamond Sword<yellow>.'
     requirements:
       quests:
-        - Stone Miner
-      fail-requirement-message: '<red>Complete <purple>Stone Miner<red> first.'
+        - Iron Miner
+      fail-requirement-message: '<red>Complete <pink>Stone Miner<red> first.'
     stages:
       ordered:
         1:
@@ -127,14 +128,14 @@ quests:
             - Pig
           mob-amounts:
             - 3
-          finish-event: GoodJob
+          finish-event: NiceFinish
         2:
           death-event: DeathFail
           mobs-to-kill:
             - Zombie
           mob-amounts:
             - 2
-          finish-event: GoodJob
+          finish-event: NiceFinish
         3:
           death-event: DeathFail
           mobs-to-kill:
@@ -152,15 +153,15 @@ quests:
     finish-message: '<yellow>Good job. Here is some <green>experience<yellow>.'
     requirements:
       quests:
-        - Stone Miner
-      fail-requirement-message: '<red>Complete <purple>Stone Miner<red> first.'
+        - Iron Miner
+      fail-requirement-message: '<red>Complete <pink>Stone Miner<red> first.'
     stages:
       ordered:
         1:
-          start-event: FishingStart
+          start-event: RodStart
           death-event: DeathFail
           chat-events:
-            - "RodEvent"
+            - "GiveRod"
           chat-event-triggers:
             - "rod"
           fish-to-catch: 5
@@ -168,8 +169,8 @@ quests:
       exp: 250
   TimedQuest:
     name: 'Timed Quest'
-    ask-message: '<yellow>Dig up <purple>10<yellow> blocks of <purple>Dirt<yellow> before time runs out!'
-    finish-message: '<yellow>You did it in time! Have an <purple>Iron Shovel<yellow> and some <green>experience<yellow>.'
+    ask-message: '<yellow>Dig up <pink>10<yellow> blocks of <pink>Dirt<yellow> before time runs out!'
+    finish-message: '<yellow>You did it in time! Have an <pink>Iron Shovel<yellow> and some <green>experience<yellow>.'
     stages:
       ordered:
         '1':
@@ -179,11 +180,11 @@ quests:
           - 10
           break-block-durability:
           - 0
-          start-event: TimerEvent
+          start-event: TimerStart
           finish-event: CancelTimer
     rewards:
       items:
-        - name-IRON_SPADE:amount-1
+        - name-GOLD_INGOT:amount-1
       exp: 150
 ````
 
