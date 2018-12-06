@@ -7,9 +7,9 @@ Below is a chart which describes each command and its associated permission. Ple
 | /quest | quests.quest | View current quest objectives |
 | /quest [quest] | quests.questinfo | View information about a quest |
 | /quests | quests.quests | Display plugin help |
-| /quests list | quests.list | List all quests |
+| /quests list | quests.list | List available quests |
 | /quests take [quest] | quests.take | Accept a quest via command |
-| /quests quit [quest] | quests.quit | Quit current quest |
+| /quests quit [quest] | quests.quit | Quit a current quest |
 | /quests stats | quests.stats | View quest statistics |
 | /quests top | quests.top | View plugin leaderboards |
 | /quests info | quests.info | View plugin information |
@@ -30,10 +30,11 @@ Administrator commands, which should only be granted to those you trust not to m
 | /questadmin givepoints | quests.admin.givepoints | Add to a player's Quest Points |
 | /questadmin pointsall | quests.admin.pointsall | Set ALL players' Quest Points |
 | /questadmin finish | quests.admin.finish | Force a player to complete a quest |
-| /questadmin nextstage | quests.admin.nextstage | Force a player to complete a stage |
+| /questadmin nextstage | quests.admin.nextstage | Force a player to complete current stage |
+| /questadmin setstage | quests.admin.setstage | Set the current stage for a player |
 | /questadmin reset | quests.admin.reset | Clear all Quests data of a player |
 | /questadmin remove | quests.admin.remove | Remove a completed quest from a player |
-| /questadmin togglegui | quests.admin.togglegui | Toggle GUI Quest Display on NPCs |
+| /questadmin togglegui | quests.admin.togglegui | Toggle GUI Quest Display on an NPC |
 | /questadmin reload | quests.admin.reload | Safely reload the plugin |
 | N/A | quests.admin.drop | Ability to drop the Quests Journal |
 | N/A | quests.editor.editor | Ability to open Quests Editor |
