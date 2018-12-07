@@ -1,4 +1,4 @@
-Welcome to the Quests wiki! All pages are in English.
+Welcome to the Quests wiki! Setup is easy as 1, 2, 3!
 
 ![](http://i.imgur.com/mhrsT0d.png)
 
