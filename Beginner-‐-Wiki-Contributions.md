@@ -1,3 +1,3 @@
-If you have written an article which you believe should be included in this Wiki, enter the information into [Pastebin](https://pastebin.com/) and set the Paste Exposure to `Unlisted`. Then, [open an issue](https://github.com/FlyingPikachu/Quests/issues/new) that includes a link to the Pastebin and a few reasons why it should be included.
+If you have written an article which you believe should be included in this Wiki, enter the information into [Pastebin](https://pastebin.com/) and set the Paste Exposure to `Unlisted`. Then, [open an issue](https://github.com/FlyingPikachu/Quests/issues/new) that includes a link to the Pastebin and a few reasons why it should be included. For formatted text (bold, italic, et al.), Markdown language is preferred.
 
 Please note that requests for the plugin author(s) to write an article themselves will be ignored.
