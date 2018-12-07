@@ -12,7 +12,7 @@ After you've chosen a valid name, this screen will appear:
 
 That's a lot of options! For now, let's address those in RED. These are required for each and every quest you make. Enter '2' and the input the first thing you'd like the play to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
 
-**Pro-tip:** If you have [Citizens](https://www.spigotmc.org/resources/citizens.13811/) installed for NPCs, enter '4' to select an NPC that you'd like to hand out the quest.
+**Pro-tip:** If you have [Citizens](https://www.spigotmc.org/resources/citizens.13811/) installed for NPCs, you may enter '4' to select an NPC that you'd like to hand out the quest.
 
 Great job! Now, if you go to save your quest, you'll get the following error:
 
@@ -36,4 +36,4 @@ Enter all the appropriate prompt numbers for 'Done' until you're back at the ask
 
 ![Save](https://i.imgur.com/eTgjTLB.png)
 
-Great work! You've completed making a quest. To give it a try either run **/questadmin reload** or restart the server (do _not_ use /reload). Once you make a few more, you should share your most interesting quest lines on [our Discord](https://discordapp.com/invite/d56CQ6e). Have fun!
+Great work! You've completed making a quest. To give it a try either run **/questadmin reload** or restart the server (do _not_ use /reload) and then **/quests take [yourQuestName]**. Once you make a few more, you should share your most interesting quest lines on [our Discord](https://discordapp.com/invite/d56CQ6e). Have fun!
