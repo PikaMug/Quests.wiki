@@ -28,6 +28,8 @@ This screen will show all stages for you quest. Enter '1' to proceed.
 
 Behold the glory of Quests! There are so many customizable objectives that you may need to scroll the chat up in-game to see them all! Although the possibilities seem endless, let's try a basic quest to break some blocks. Enter '1' to continue.
 
+**Pro-tip:** Custom objectives come from special add-ons which often link with other plugins, such as [MythicMobsQuestsModule](https://www.spigotmc.org/resources/mythicmobs-%E2%9A%94-quests-add-on-%E2%9A%94.7261/). To use one, it must be installed in your /Quests/modules folder at startup.
+
 ![BreakBlock](https://i.imgur.com/zWx5X9c.png)
 
 Here, you can enter whichever block you would like the player to break. Dirt makes for an easy challenge, so let's have the player break five of them. If you're a Minecraft version _older_ than 1.13, you can also set durability to use block variants (for example, a value of '3' would equate to Podzol rather than Dirt).
