@@ -30,7 +30,7 @@ Behold the glory of Quests! There are so many customizable options that you may 
 
 ![BreakBlock](https://i.imgur.com/zWx5X9c.png)
 
-Here, you can enter whatever block you would like the player to break. Dirt makes for an easy challenge, so let's have the player break five of them. If you're a Minecraft version _older_ than 1.13, you can also set durability to use block variants (for example, a value of '3' would equate to Podzol rather than Dirt).
+Here, you can enter whichever block you would like the player to break. Dirt makes for an easy challenge, so let's have the player break five of them. If you're a Minecraft version _older_ than 1.13, you can also set durability to use block variants (for example, a value of '3' would equate to Podzol rather than Dirt).
 
 Enter all the appropriate prompt numbers for 'Done' until you're back at the ask/finish message screen. You're nearly finished! Enter '13' and then '1' to save your quest! You should be greeted with this message:
 
