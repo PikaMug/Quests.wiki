@@ -2,7 +2,7 @@ Let's make a quest! By default, the Quests Editor is available only to server op
 
 ![QuestsEditor](https://i.imgur.com/LQfOyDq.png)
 
-Enter '1' in chat so the plugin may prompt you to enter a name for your quest. This can be any alphanumeric sequence, which means letters and numbers are OK, but no special characters symbols. 
+Enter '1' in chat so the plugin may prompt you to enter a name for your quest. This can be any alphanumeric sequence, which means letters and numbers are OK, but no special characters or symbols!
 
 ![NameQuest](https://i.imgur.com/i7WCbtv.png)
 
