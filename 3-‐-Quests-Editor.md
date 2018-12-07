@@ -26,7 +26,7 @@ This screen will show all stages for you quest. Enter '1' to proceed.
 
 ![StageEditor](https://i.imgur.com/wr2X4gf.png)
 
-Behold the glory of Quests! There are so many customizable options that you may need to scroll the chat up in-game to see them all! Although the possibilities seem endless, let's try a basic quest to break some blocks. Enter '1' to continue.
+Behold the glory of Quests! There are so many customizable objectives that you may need to scroll the chat up in-game to see them all! Although the possibilities seem endless, let's try a basic quest to break some blocks. Enter '1' to continue.
 
 ![BreakBlock](https://i.imgur.com/zWx5X9c.png)
 
