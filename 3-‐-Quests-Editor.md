@@ -28,7 +28,7 @@ This screen will show all stages for you quest. Enter '1' to proceed.
 
 Behold the glory of Quests! There are so many customizable options that you may need to scroll the chat up in-game to see them all! Although the possibilities seem endless, let's try a basic quest to break some blocks. Enter '1' to continue.
 
-![BreakBlock](https://imgur.com/a/h5HPLQl)
+![BreakBlock](https://i.imgur.com/zWx5X9c.png)
 
 Here, you can enter whatever block you would like the player to break. Dirt makes for an easy challenge, so let's have the player break five of them. If you're a Minecraft version _older_ than 1.13, you can also set durability to use block variants (for example, a value of '3' would equate to Podzol rather than Dirt).
 
