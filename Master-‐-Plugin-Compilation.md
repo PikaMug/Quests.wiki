@@ -18,7 +18,7 @@ Lastly, there's one more thing you'll need. In order to download the Quests sour
 
 ### Download the source code
 
-With your machine raring to go, let's download the Quests source. Copy this link:
+With your machine raring to go, let's download the Quests source. If you intend on submitting a Pull request, we recommend [forking the Quests repository](guides.github.com) so that you have your own copy to edit, which you can then request to be merged into the original. Otherwise, if you only want to compile a copy with your own edits, copy this link:
 
 `git@github.com:FlyingPikachu/Quests.git`
 
@@ -36,8 +36,25 @@ If you copied the link from earlier, all the necessary fields should populate. O
 
 Great! You've got everything you need - you just can't see it yet. Right-click in the Package Explorer perspective, then select `New -> Java Project`. In the `Project name:` field, call it something appropriate like "Quests" and then **un-check** the box labeled `Use default location`. Click 'Browse' and (on most installations) select `YourAccountName -> git -> Quests`. 
 
-Last step! Right-click on the project name in the Package Explorer perspective, then go down to `Configure >`. If you see an option called `Convert to Maven Project`, click it! Otherwise, you're all set!
+Now, right-click on the project name in the Package Explorer perspective, then go down to `Configure >`. If you see an option called `Convert to Maven Project`, click it! Otherwise, you're all set!
 
-### Making edits
+The last step is to resolve errors by linking to required libraries. For the most part, these are other plugins that link with Quests. Right-click the project name in the Package Explorer perspective and click `Properties`. In the left pane, select `Java Build Path` and then the `Libraries` tab. Select `Add External JARs` and find all the appropriate plugin JARs that Quests needs, which you must download if needed. This includes (but is not limited to) the latest versions of:
 
-WIP 12/07/18
+* CraftBukkit
+* CitizensBooks
+* mcMMO
+* PhatLoots
+
+### Sharing edits
+
+Once you've made the changes you desire, you're ready to either package it or upload it to your forked repository.
+
+**To compile Quests into a jar** for use in a server, right-click the Quests project in the Package Explorer perspective and select `Run as -> Run Configurations`. In the Run Configurations window, select the `New launch configuration` button as shown below:
+
+![config](https://i.imgur.com/dRsLU9g.png)
+
+Name the configuration something familiar like "compile quests" and click `Browse Workspace...` to select the base directory for Quests. For `Goals:` simply type "clean package" _without_ the quotes. Finally, click `Run`. Any remaining dependencies will be downloaded and you will end up with a finished JAR file in `C:\Users\YourAccountName\git\Quests\target`.
+
+**To upload the changes** for future use in a Pull request, right-click the project in the Git Repositories perspective, and select `Commit...`. Drag any items in the Unstaged Changes window down into the Staged Changes window, then enter a brief description of the changes you made in the Commit Message window. Once you're completely sure you're ready to share your changes with the world, select the `Commit and Push...` button. No turning back now!
+
+Visit your forked repository on Github and select the `New pull request` button to ask that the be merged into the original Quests repository. Follow the directions on-screen. Thank you for contributing to Quests!
