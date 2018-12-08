@@ -38,7 +38,11 @@ Great! You've got everything you need - you just can't see it yet. Right-click i
 
 Now, right-click on the project name in the Package Explorer perspective, then go down to `Configure >`. If you see an option called `Convert to Maven Project`, click it! Otherwise, you're all set!
 
-The last step is to resolve errors by linking to required libraries. For the most part, these are other plugins that link with Quests. Right-click the project name in the Package Explorer perspective and click `Properties`. In the left pane, select `Java Build Path` and then the `Libraries` tab. Select `Add External JARs` and find all the appropriate plugin JARs that Quests needs, which you must download if needed. This includes (but is not limited to) the latest versions of:
+Almost there! Right-click the project name in the Package Explorer perspective and click `Properties`. In the left pane, select `Resource` and select the `Other` bubble under `Text file encoding`. Set the drop-down option to "UTF-8".
+
+In the left pane, select `Java Build Path` and then the `Libraries` tab. Highlight `JRE System Library` and click the `Edit...` button. Ensure that the `Execution environment` using JavaSE-1.8. If you don't see that option, you will need to [download JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and restart Eclipse. Older versions of Java will not suffice. Select `Finish` once done.
+
+The last step is to resolve errors by linking to required libraries. For the most part, these are other plugins that link with Quests.  Select `Add External JARs` and find all the appropriate plugin JARs that Quests needs, which you must download if needed. This includes (but is not limited to) the latest versions of:
 
 * CraftBukkit
 * CitizensBooks
