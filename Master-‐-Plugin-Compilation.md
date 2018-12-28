@@ -8,7 +8,7 @@ Although this can be accomplished in several programs, this guide will proceed u
 
 
 
-Once you've got Eclipse up and running, you're also **required** to integrate Maven by Apache. This is another popular piece of software for project management. The easiest way to integrate maven is through M2Eclipse, which can be added directly to Eclipse. Open Eclipse then [go here for installation instructions!](http://help.eclipse.org/2018-09/index.jsp?topic=/org.eclipse.platform.doc.user/tasks/tasks-127.htm) The "preference page" it tells you to go to should look something like this:
+Once you've got Eclipse up and running, you're also **required** to integrate Maven _by Apache_. This is another popular piece of software for project management. The easiest way to integrate Maven is through M2Eclipse, which can be added directly to Eclipse. Open Eclipse then [go here for installation instructions!](http://help.eclipse.org/2018-09/index.jsp?topic=/org.eclipse.platform.doc.user/tasks/tasks-127.htm) The "preference page" that the instructions tell you to go to should look something like this:
 
 ![SoftwarePic](http://download.eclipse.org/errors/content/eclipse-software-install-win10-v1.png)
 
