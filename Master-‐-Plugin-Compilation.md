@@ -38,9 +38,9 @@ Great! You've got everything you need - you just can't see it yet. Right-click i
 
 Now, right-click on the project name in the Package Explorer perspective, then go down to `Configure >`. If you see an option called `Convert to Maven Project`, click it! Otherwise, you're all set!
 
-Almost there! Right-click the project name in the Package Explorer perspective and click `Properties`. In the left pane, select `Resource` and select the `Other` bubble under `Text file encoding`. Set the drop-down option to "UTF-8".
+Right-click the project name in the Package Explorer perspective and click `Properties`. In the left pane, select `Resource` and select the `Other` bubble under `Text file encoding`. Set the drop-down option to "UTF-8".
 
-In the left pane, select `Java Build Path` and then the `Libraries` tab. Highlight `JRE System Library` and click the `Edit...` button. Ensure that the `Execution environment` using JavaSE-1.8. If you don't see that option, you will need to [download JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and restart Eclipse. Older versions of Java will not suffice. Select `Finish` once done.
+In the left pane, select `Java Build Path` and then the `Libraries` tab. Highlight `JRE System Library` and click the `Edit...` button. Ensure that the `Execution environment` is using JavaSE-1.8. If you don't see that option, you will need to [download JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and restart Eclipse. Older versions of Java will not suffice. Select `Finish` once done.
 
 The last step is to resolve errors by linking to required libraries. For the most part, these are other plugins that link with Quests.  Select `Add External JARs` and find all the appropriate plugin JARs that Quests needs, which you must download if needed. This includes (but is not limited to) the latest versions of:
 
@@ -55,7 +55,7 @@ As of Quests 3.5.8, you will need the GPSAPI library jar for compiling against t
 
 Once you've made the changes you desire, you're ready to either package it or upload it to your forked repository.
 
-**To compile Quests into a jar** for use in a server, right-click the Quests project in the Package Explorer perspective and select `Run as -> Run Configurations`. In the Run Configurations window, select the `New launch configuration` button as shown below:
+**To compile Quests into a jar** for use in a CraftBukkit/Spigot server, right-click the Quests project in the Package Explorer perspective and select `Run as -> Run Configurations`. In the Run Configurations window, select the `New launch configuration` button as shown below:
 
 ![config](https://i.imgur.com/dRsLU9g.png)
 
@@ -63,4 +63,4 @@ Name the configuration something familiar like "compile quests" and click `Brows
 
 **To upload the changes** for future use in a Pull request, right-click the project in the Git Repositories perspective, and select `Commit...`. Drag any items in the Unstaged Changes window down into the Staged Changes window, then enter a brief description of the changes you made in the Commit Message window. Once you're completely sure you're ready to share your changes with the world, select the `Commit and Push...` button. No turning back now!
 
-Visit your forked repository on Github and select the `New pull request` button to ask that the be merged into the original Quests repository. Follow the directions on-screen. Thank you for contributing to Quests!
+Visit your forked repository on Github and select the `New pull request` button to ask that the new commit(s) be merged into the original Quests repository. Follow the directions on-screen. Thank you for contributing to Quests!
