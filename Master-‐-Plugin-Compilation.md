@@ -49,6 +49,8 @@ The last step is to resolve errors by linking to required libraries. For the mos
 * mcMMO
 * PhatLoots
 
+As of Quests 3.5.8, you will need the custom-made GPSAPI jar for compiling against the premium [GPS](https://www.google.com/search?q=spigot+gps&oq=spigot+gps&aqs=chrome.0.69i59j69i60l3j0.1271j0j7&sourceid=chrome&ie=UTF-8) plugin. Download it [here](https://github.com/FlyingPikachu/Quests/blob/master/lib/GPSAPI.jar).
+
 ### Sharing edits
 
 Once you've made the changes you desire, you're ready to either package it or upload it to your forked repository.
