@@ -4,7 +4,8 @@ Quests can link with many other plugins available on [Spigot](https://www.spigot
 |--------------|-------------|
 | [Citizens](https://www.spigotmc.org/resources/citizens.13811/) | Version 2.0.10 or higher for NPCs |
 | [Vault](https://www.spigotmc.org/resources/vault.34315/) | Economy rewards when used with a plugin like [Fé](https://www.spigotmc.org/resources/fe.723/) |
-| [Depenizen](http://ci.citizensnpcs.co/job/Depenizen/426/) | Run scripts when used with [Denizen](https://www.spigotmc.org/resources/denizen.21039/) |
+| [Denizen](https://www.spigotmc.org/resources/denizen.21039/) | Run scripts during quests |
+| [Depenizen](http://ci.citizensnpcs.co/job/Depenizen/426/) | Allows Denizen to perform Quests tasks |
 | [Heroes](https://www.spigotmc.org/resources/%E2%9A%94-heroes-the-most-powerful-class-race-and-skill-rpg-plugin.24734/) | Give experience rewards or require class |
 | [mcMMO](https://www.spigotmc.org/resources/official-mcmmo-classic.2445/) | Reward or require skill levels |
 | [PhatLoots](http://codisimus.com/phatloots) | Loot chest rewards |
