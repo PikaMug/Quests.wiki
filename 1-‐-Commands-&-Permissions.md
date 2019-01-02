@@ -8,11 +8,11 @@ Below is a chart which describes each command and its associated permission. Ple
 | Command | Permission | Description |
 |--------------|-------------|-------------|
 | /quests | quests.quests | Display plugin help |
-| /quests list | quests.list | List available quests |
+| /quests list [page] | quests.list | List available quests |
 | /quests take [quest] | quests.take | Accept a quest via command |
 | /quests quit [quest] | quests.quit | Quit a current quest |
 | /quests stats | quests.stats | View quest statistics |
-| /quests top | quests.top | View plugin leaderboards |
+| /quests top [number] | quests.top | View plugin leaderboards |
 | /quests info | quests.info | View plugin information |
 | /quests journal | quests.journal | Toggle the Quest Journal |
 | | | |
