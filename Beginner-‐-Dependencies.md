@@ -11,3 +11,4 @@ Quests can link with many other plugins available on [Spigot](https://www.spigot
 | [PhatLoots](http://codisimus.com/phatloots) | Loot chest rewards |
 | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Replace string variables via language files |
 | [CitizensBooks](https://www.spigotmc.org/resources/citizensbooks.37465/) | Open books from NPCs |
+| [GPS](https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/ | Version 2.3.6 or higher for arrow guides |
