@@ -236,14 +236,16 @@ public class DropItemObjective extends CustomObjective {
     @EventHandler
     public void onPlayerDropItem(PlayerDropItemEvent evt){
         
-        Map<String, Object> map = getDatamap(evt.getPlayer(), this);
-        ItemStack stack = evt.getItemDrop().getItemStack();
-
-        int id = Integer.parseInt((String) map.get("Item ID"));
-        
-        if(stack.getTypeId() == id)
-            incrementObjective(evt.getPlayer(), this, stack.getAmount());
-        
+        for (Quest q : qp.getCurrentQuests().keySet())
+            
+            Map<String, Object> map = getDatamap(evt.getPlayer(), this, q);
+            ItemStack stack = evt.getItemDrop().getItemStack();
+            
+            int id = Integer.parseInt((String) map.get("Item ID"));
+            
+            if(stack.getTypeId() == id)
+                incrementObjective(evt.getPlayer(), this, stack.getAmount());
+            
     }
     
 }
