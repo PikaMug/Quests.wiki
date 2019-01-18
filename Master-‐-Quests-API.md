@@ -39,10 +39,10 @@ public class NameRequirement extends CustomRequirement {
 		
 	// Check whether the name must be case-sensitive
 	if (caseSensitive.equalsIgnoreCase("true")) {
-	    // Mark the requirement as satisfied if player's is the specified one
+	    // Mark the requirement as satisfied if name matches
 	    return player.getName().contains((String)data.get("Name"));
 	} else {
-	    // Mark the requirement as satisfied if player's is the specified one, ignoring case
+	    // Mark the requirement as satisfied if name matches, ignoring case
 	    return player.getName().toLowerCase().contains(((String)data.get("Name")).toLowerCase());
 	}
     }
