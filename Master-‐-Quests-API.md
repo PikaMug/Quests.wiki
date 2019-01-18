@@ -248,12 +248,11 @@ public class DropItemObjective extends CustomObjective {
     }
 
     // Catch the Bukkit event for a player dropping an item
-    @SuppressWarnings("deprecation")
     @EventHandler
     public void onPlayerDropItem(PlayerDropItemEvent evt){
     	// Make sure to evaluate for all of the player's current quests
     	for (Quest quest : qp.getQuester(evt.getPlayer().getUniqueId()).getCurrentQuests().keySet()) {
-    	    Map<String, Object> map = getDataForPlayer(evt.getPlayer(), this, q); // Legacy = getDatamap()
+    	    Map<String, Object> map = getDataForPlayer(evt.getPlayer(), this, quest); // Legacy = getDatamap()
             ItemStack stack = evt.getItemDrop().getItemStack();
             String userInput = (String) map.get("Item Name");
             EntityType type = EntityType.fromName(userInput);
