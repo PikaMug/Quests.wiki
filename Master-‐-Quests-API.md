@@ -159,39 +159,48 @@ Note: Although the data Map values are Objects, they are in effect Strings and c
 
 ### Objectives API
 
-Building a Quest Objective is a bit more complicated than Requirements/Rewards. To get started, create a Java class that extends the CustomObjective class found in the Custom Objective library. It must also implement the Bukkit Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
+Building a Quest Objective is a bit more complicated than Requirements or Rewards. To get started, create a Java class that extends the CustomObjective class found in the Custom Objective library. If you want to catch one of Bukkit's Events, you'll need to implement the Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
 
-````
-package me.blackvein;
+```java
+package xyz.janedoe;
 
 import me.blackvein.quests.CustomObjective;
+import me.blackvein.quests.Quest;
+import me.blackvein.quests.Quests;
+
+import org.bukkit.Bukkit;
 import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerExpChangeEvent;
 
-public class ExperienceObjective extends CustomObjective {
-
+public class ExperienceObjective extends CustomObjective implements Listener {
+	// Get the Quests plugin
+	Quests qp = (Quests)Bukkit.getServer().getPluginManager().getPlugin("Quests");
+	
+	// Construct the objective
     public ExperienceObjective() {
         this.setName("Experience Objective");
-        this.setAuthor("Blackvein");
+        this.setAuthor("Jane Doe");
         this.setEnableCount(true);
         this.setShowCount(true);
         this.setCountPrompt("Enter the experience points that the player must acquire:");
         this.setDisplay("Acquire experience points: %count%");
     }
 
+    // Catch the Bukkit event for a player gaining/losing exp
     @EventHandler
     public void onPlayerExpChange(PlayerExpChangeEvent evt){
-        
-        if(evt.getAmount() > 0){
-            
-            incrementObjective(evt.getPlayer(), this, evt.getAmount());
-            
-        }
-        
+    	// Make sure to evaluate for all of the player's current quests
+    	for (Quest q : qp.getQuester(evt.getPlayer().getUniqueId()).getCurrentQuests().keySet()) {
+    		// Check if the player gained exp, rather than lost
+    		if (evt.getAmount() > 0) {
+    			// Add to the objective's progress, completing it if requirements were met
+                	incrementObjective(evt.getPlayer(), this, evt.getAmount(), q);
+            }
+    	}
     }
-    
 }
-````
+```
 
 In the constructor of your class, you may use any of the following methods:
 
