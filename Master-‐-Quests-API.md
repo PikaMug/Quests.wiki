@@ -8,7 +8,7 @@ The API for Quests is simple and lightweight. **For Quests 3.6.0 and above, just
   * [Custom Objectives 2](https://www.dropbox.com/s/m08kwsoh1wu9hqs/CustomObjective2.jar?dl=0) [Quests 2.0.0 to 3.2.6]
   * [Custom Objectives](https://www.dropbox.com/s/kfpa11ogz8rsajw/CustomObjective.jar?dl=0) [Quests 1.9.0 and below]
 
-After making your selection, follow the directions below for help creating your first module, which you should then place in your server's _Quests/modules_ folder once its finished and compiled.
+After making your selection, look to this guide for direction in creating your first module, which you should then place in your server's _Quests/modules_ folder once its finished and compiled. If you're building against one the legacy libraries, proceed to view the legacy documentation [here](http://web.archive.org/web/20140908183254/http://blackvein.net/api.html).
 
 ### Requirements API
 
@@ -52,7 +52,7 @@ public class NameRequirement extends CustomRequirement {
 In the constructor of your class, you may use any of the following methods:
 
 * setName() - Sets the name of the Custom Requirement
-* setAuthor() - Sets the author of the Custom Requirement
+* setAuthor() - Sets the author of the Custom Requirement (you!)
 * addData() - Add a piece of data that the user must give input for when they add the Custom Requirement to their Quest.
 * addDescription() - Add a description for a piece of data. Note: The first argument must match a valid data name that has been added.
 Inside testRequirement() is where you perform your logic to determine whether the player passes the requirement, returning true if they do, and false if they do not. 
@@ -84,14 +84,10 @@ public class LootReward extends CustomReward {
         this.setName("Loot Reward");
         this.setAuthor("Blackvein");
         this.setRewardName("Loot Chest");
-        this.addData("Title");
-        this.addData("NumIron");
-        this.addData("NumGold");
-        this.addData("NumDiamond");
-        this.addDescription("Title", "Title of the loot inventory interface.");
-        this.addDescription("NumIron", "Enter the number of iron ingots to give in the loot chest.");
-        this.addDescription("NumGold", "Enter the number of gold ingots to give in the loot chest.");
-        this.addDescription("NumDiamond", "Enter the number of diamonds to give in the loot chest.");
+        this.addPrompt("Title", "Title of the loot inventory interface.");
+        this.addPrompt("NumIron", "Enter the number of iron ingots to give in the loot chest.");
+        this.addPrompt("NumGold", "Enter the number of gold ingots to give in the loot chest.");
+        this.addPrompt("NumDiamond", "Enter the number of diamonds to give in the loot chest.");
     }
     
     // Give loot reward to a player
@@ -147,7 +143,7 @@ public class LootReward extends CustomReward {
 In the constructor of your class, you may use any of the following methods:
 
 * setName() - Sets the name of the Custom Reward
-* setAuthor() - Sets the author of the Custom Reward
+* setAuthor() - Sets the author of the Custom Reward (you!)
 * setRewardName() - Sets the reward name (text that will appear when the player completes the Quest) of the Custom Reward.
 * addData() - Add a piece of data that the user must give input for when they add the Custom Reward to their Quest.
 * addDescription() - Add a description for a piece of data. Note: The first argument must match a valid data name that has been added.
@@ -159,7 +155,7 @@ Note: Although the data Map values are Objects, they are in effect Strings and c
 
 ### Objectives API
 
-Building a Quests Objective is a bit more complicated than Requirements or Rewards. To get started, create a Java class that extends the CustomObjective class. If you want to catch one of Bukkit's Events, you'll need to implement the Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
+Building a Quests Objective is a bit more complicated than Requirements or Rewards. To get started, create a Java class that extends the CustomObjective class. If you want to catch one of Bukkit's Events, you'll need to implement the Listener class (Quests will take care of registering it for you). After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
 
 ```java
 package xyz.janedoe;
@@ -203,17 +199,14 @@ public class ExperienceObjective extends CustomObjective implements Listener {
 
 In the constructor of your class, you may use any of the following methods:
 
-* setName() - Sets the name of the Custom Objective
-* setAuthor() - Sets the author of the Custom Objective
-* setEnableCount() - Sets whether the Custom Objective 'counts' (the player needs to repeat a task multiple times)
-* setShowCount() - Sets whether the player is shown their progress in achieving the Custom Objective (set this to false if you disable the count)
-* setCountPrompt() - Sets the prompt for the user when they set the count for the objective. It should be something that tells the user what the count is. In the case above, it explains that the count is the number of experience that the player must acquire.
-* setDisplay() - Sets the display for the objective (The text that is shown to the player in their objectives list). Note: Place %count% where you want the objective count to appear. You may also put %data%, where data is the name of a piece of data you have added. It will replace that with the value entered by the user.
-* addData() - Add a piece of data that the user must give input for when they add the Custom Objective to their Quest.
-* addDescription() - Add a description for a piece of data. Note: The first argument must match a valid data name that has been added.
-Your class must implement Listener. Create EventHandlers for the events related to your objective. Quests will automatically register the class as a listener. Inside your EventHandlers, determine whether the player has completed part or all of the objective, and then use incrementObjective() to advance the player.
-The first and the second argument of incrementObjective() should always be the player and 'this' respectively. The third argument is how much to increment the objective by. Note: If your objective does not have a count, still use the incrementObjective() method but just increment it by 1 to signal that the objective has been completed.
+* setName() - Sets the name of the Custom Objective.
+* setAuthor() - Sets the author of the Custom Objective (you!).
+* setShowCount() - Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true".
+* setCountPrompt() - Sets the prompt description for the user to enter the count for the objective. Default is "Enter number".
+* setDisplay() - Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount() and %data% to get the title from addPrompt(). Default is "%data%: %count%".
+* addPrompt() - Adds a new editor prompt with the specified title and description for your Custom Objective. Useful for accepting data other than numbers (otherwise use setCountPrompt()).
 
+Inside your EventHandlers (if applicable), determine whether the player has completed part or all of the objective, and then use incrementObjective() to advance the player. The first and the second argument of incrementObjective() should always be the player and 'this' respectively. The third argument is how much to increment the objective by, while the last is the quest for which to apply the increment to. Even if your objective does not have a count, you must still use incrementObjective() - use an increment of 1 to signal that the objective has been completed.
 
 Here is another example of a Custom Objective using data. This objective requires the player to drop a certain number of a certain type of item:
 
@@ -238,12 +231,10 @@ public class DropItemObjective extends CustomObjective {
 	public DropItemObjective() {
         this.setName("Drop Item Objective");
         this.setAuthor("Jane Doe");
-        this.setEnableCount(true); // Only needed for legacy APIs
         this.setShowCount(true);
         this.setCountPrompt("Enter the amount that the player must drop:");
-        this.addDatum("Item Name"); // Legacy = addData()
-        this.addDescription("Item Name", "Enter the name of the item that the player must drop");
         this.setDisplay("Drop %Item Name%: %count%");
+        this.addPrompt("Item Name", "Enter the name of the item that the player must drop");
     }
 
     // Catch the Bukkit event for a player dropping an item
@@ -251,7 +242,7 @@ public class DropItemObjective extends CustomObjective {
     public void onPlayerDropItem(PlayerDropItemEvent evt){
     	// Make sure to evaluate for all of the player's current quests
     	for (Quest quest : qp.getQuester(evt.getPlayer().getUniqueId()).getCurrentQuests().keySet()) {
-    	    Map<String, Object> map = getDataForPlayer(evt.getPlayer(), this, quest); // Legacy = getDatamap()
+    	    Map<String, Object> map = getDataForPlayer(evt.getPlayer(), this, quest);
             ItemStack stack = evt.getItemDrop().getItemStack();
             String userInput = (String) map.get("Item Name");
             EntityType type = EntityType.fromName(userInput);
@@ -273,5 +264,3 @@ public class DropItemObjective extends CustomObjective {
 The `Map<String, Object>` contains the data that the person who created the Quest gave to it. In this example, the data map contains two values: One for the ID of the item that the player needs to drop, and one for the name.
 
 Note: Although the data map values are of type Object, they are stored internally as type String and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
-
-**Legacy page source** - http://web.archive.org/web/20140908183254/http://blackvein.net/api.html
