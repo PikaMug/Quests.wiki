@@ -1,18 +1,18 @@
 **Alert:** This information is intended for developers. Learn how to use Java first!
 
-The API for Quests is simple and lightweight. In order to use it, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 libraries available for **download**:
+The API for Quests is simple and lightweight. **For Quests 3.6.0 and above, just build against the plugin itself!** For older builds, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 **legacy** libraries available for download:
 
-* [Custom Requirements](https://www.dropbox.com/s/ilxsdchsznsj4iq/CustomRequirement.jar?dl=0) [all versions]
-* [Custom Rewards](https://www.dropbox.com/s/q7b0cuxqix7erzs/CustomReward.jar?dl=0) [all versions]
-* [Custom Objectives 3](https://www.dropbox.com/s/aeuugb9ajpfqv84/CustomObjective3.jar?dl=0) [Quests 3.2.7 and above]
+* [Custom Requirements](https://www.dropbox.com/s/ilxsdchsznsj4iq/CustomRequirement.jar?dl=0) [3.5.9 and below]
+* [Custom Rewards](https://www.dropbox.com/s/q7b0cuxqix7erzs/CustomReward.jar?dl=0) [3.5.9 and below]
+* [Custom Objectives 3](https://www.dropbox.com/s/aeuugb9ajpfqv84/CustomObjective3.jar?dl=0) [Quests 3.2.7 to 3.5.9]
   * [Custom Objectives 2](https://www.dropbox.com/s/m08kwsoh1wu9hqs/CustomObjective2.jar?dl=0) [Quests 2.0.0 to 3.2.6]
   * [Custom Objectives](https://www.dropbox.com/s/kfpa11ogz8rsajw/CustomObjective.jar?dl=0) [Quests 1.9.0 and below]
 
-After following the directions for your selection, the module you create should then be placed in the Quests/modules folder.
+After making your selection, follow the directions below for help creating your first module, which you should then place in your server's _Quests/modules_ folder once its finished and compiled.
 
 ### Requirements API
 
-Building a Quest Requirement is very simple. To get started, create a Java class that extends the CustomRequirement class found in the Custom Requirement library. After that, check out this example of a Custom Requirement where the player must have a particular name in order to take the Quest:
+Building a Quests Requirement is very simple. To get started, create a Java class that extends the CustomRequirement class found in the Custom Requirement library. After that, check out this example of a Custom Requirement where the player must have a particular name in order to take the Quest:
 
 ````
 package me.blackvein;
@@ -61,7 +61,7 @@ Note: Although the data Map values are Objects, they are in effect Strings and c
 
 ### Rewards API
 
-Building a Quest Reward is very simple. To get started, create a Java class that extends the CustomReward class found in the Custom Reward library. After that, check out this example of a Custom Reward where a player gets a GUI Inventory that pops up containing iron, gold and diamonds:
+Building a Quests Reward is very simple. To get started, create a Java class that extends the CustomReward class found in the Custom Reward library. After that, check out this example of a Custom Reward where a player gets a GUI Inventory that pops up containing iron, gold and diamonds:
 
 ````
 package me.blackvein;
@@ -159,7 +159,7 @@ Note: Although the data Map values are Objects, they are in effect Strings and c
 
 ### Objectives API
 
-Building a Quest Objective is a bit more complicated than Requirements or Rewards. To get started, create a Java class that extends the CustomObjective class found in the Custom Objective library. If you want to catch one of Bukkit's Events, you'll need to implement the Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
+Building a Quests Objective is a bit more complicated than Requirements or Rewards. To get started, create a Java class that extends the CustomObjective class found in the Custom Objective library. If you want to catch one of Bukkit's Events, you'll need to implement the Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
 
 ```java
 package xyz.janedoe;
@@ -174,10 +174,10 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerExpChangeEvent;
 
 public class ExperienceObjective extends CustomObjective implements Listener {
-	// Get the Quests plugin
-	Quests qp = (Quests)Bukkit.getServer().getPluginManager().getPlugin("Quests");
+    // Get the Quests plugin
+    Quests qp = (Quests)Bukkit.getServer().getPluginManager().getPlugin("Quests");
 	
-	// Construct the objective
+    // Construct the objective
     public ExperienceObjective() {
         this.setName("Experience Objective");
         this.setAuthor("Jane Doe");
@@ -191,11 +191,11 @@ public class ExperienceObjective extends CustomObjective implements Listener {
     @EventHandler
     public void onPlayerExpChange(PlayerExpChangeEvent evt){
     	// Make sure to evaluate for all of the player's current quests
-    	for (Quest q : qp.getQuester(evt.getPlayer().getUniqueId()).getCurrentQuests().keySet()) {
-    		// Check if the player gained exp, rather than lost
-    		if (evt.getAmount() > 0) {
-    			// Add to the objective's progress, completing it if requirements were met
-                	incrementObjective(evt.getPlayer(), this, evt.getAmount(), q);
+    	for (Quest quest : qp.getQuester(evt.getPlayer().getUniqueId()).getCurrentQuests().keySet()) {
+    	     // Check if the player gained exp, rather than lost
+    	     if (evt.getAmount() > 0) {
+    		// Add to the objective's progress, completing it if requirements were met
+                incrementObjective(evt.getPlayer(), this, evt.getAmount(), quest);
             }
     	}
     }
@@ -218,50 +218,62 @@ The first and the second argument of incrementObjective() should always be the p
 
 Here is another example of a Custom Objective using data. This objective requires the player to drop a certain number of a certain type of item:
 
-````
-package me.blackvein;
+```java
+package xyz.janedoe;
 
-import java.util.Map;
 import me.blackvein.quests.CustomObjective;
+import me.blackvein.quests.Quest;
+import me.blackvein.quests.Quests;
+
+import org.bukkit.Bukkit;
+import org.bukkit.entity.EntityType;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.player.PlayerDropItemEvent;
 import org.bukkit.inventory.ItemStack;
 
 public class DropItemObjective extends CustomObjective {
+    // Get the Quests plugin
+    Quests qp = (Quests)Bukkit.getServer().getPluginManager().getPlugin("Quests");
 
-    public DropItemObjective() {
+    // Construct the objective
+	public DropItemObjective() {
         this.setName("Drop Item Objective");
-        this.setAuthor("Blackvein");
+        this.setAuthor("Jane Doe");
         this.setEnableCount(true);
         this.setShowCount(true);
         this.setCountPrompt("Enter the amount that the player must drop:");
-        this.addData("Item ID");
-        this.addData("Item Name");
-        this.addDescription("Item ID", "Enter the ID of the item that the player must drop");
+        this.addDatum("Item Name"); // Legacy = addData()
         this.addDescription("Item Name", "Enter the name of the item that the player must drop");
         this.setDisplay("Drop %Item Name%: %count%");
     }
 
+    // Catch the Bukkit event for a player dropping an item
+    @SuppressWarnings("deprecation")
     @EventHandler
     public void onPlayerDropItem(PlayerDropItemEvent evt){
-        
-        for (Quest q : qp.getCurrentQuests().keySet())
-            
-            Map<String, Object> map = getDatamap(evt.getPlayer(), this, q);
+    	// Make sure to evaluate for all of the player's current quests
+    	for (Quest quest : qp.getQuester(evt.getPlayer().getUniqueId()).getCurrentQuests().keySet()) {
+    	    Map<String, Object> map = getDataForPlayer(evt.getPlayer(), this, q); // Legacy = getDatamap()
             ItemStack stack = evt.getItemDrop().getItemStack();
-            
-            int id = Integer.parseInt((String) map.get("Item ID"));
-            
-            if(stack.getTypeId() == id)
-                incrementObjective(evt.getPlayer(), this, stack.getAmount());
-            
+            String userInput = (String) map.get("Item Name");
+            EntityType type = EntityType.fromName(userInput);
+            // Return error if user-specified item name is invalid
+            if (type == null) {
+            	Bukkit.getLogger().severe("Drop Item Objective has invalid item name: " + userInput);
+            	return;
+            }
+            // Check if the item the player dropped is the one user specified
+            if (evt.getItemDrop().getItemStack().getType().equals(type)) {
+    		// Add to the objective's progress, completing it if requirements were met
+            	incrementObjective(evt.getPlayer(), this, stack.getAmount(), quest);
+            }
+    	}
     }
-    
 }
-````
+```
 
-The data Map contains the data that the person who created the Quest gave to it. In this example, the data Map contains two values: One for the ID of the item that the player needs to drop, and one for the name.
+The `Map<String, Object>` contains the data that the person who created the Quest gave to it. In this example, the data map contains two values: One for the ID of the item that the player needs to drop, and one for the name.
 
-Note: Although the data Map values are Objects, they are in effect Strings and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans and whatnot.
+Note: Although the data map values are of type Object, they are stored internally as type String and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
 
-**Page source** - http://web.archive.org/web/20140908183254/http://blackvein.net/api.html
+**Legacy page source** - http://web.archive.org/web/20140908183254/http://blackvein.net/api.html
