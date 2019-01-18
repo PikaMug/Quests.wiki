@@ -238,7 +238,7 @@ public class DropItemObjective extends CustomObjective {
 	public DropItemObjective() {
         this.setName("Drop Item Objective");
         this.setAuthor("Jane Doe");
-        this.setEnableCount(true);
+        this.setEnableCount(true); // Only needed for legacy APIs
         this.setShowCount(true);
         this.setCountPrompt("Enter the amount that the player must drop:");
         this.addDatum("Item Name"); // Legacy = addData()
