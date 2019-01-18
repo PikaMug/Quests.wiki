@@ -255,10 +255,10 @@ public class DropItemObjective extends CustomObjective {
             ItemStack stack = evt.getItemDrop().getItemStack();
             String userInput = (String) map.get("Item Name");
             EntityType type = EntityType.fromName(userInput);
-            // Return error if user-specified item name is invalid
+            // Display error if user-specified item name is invalid
             if (type == null) {
             	Bukkit.getLogger().severe("Drop Item Objective has invalid item name: " + userInput);
-            	return;
+            	continue;
             }
             // Check if the item the player dropped is the one user specified
             if (evt.getItemDrop().getItemStack().getType().equals(type)) {
