@@ -8,7 +8,7 @@ The API for Quests is simple and lightweight. **For Quests 3.6.0 and above, just
   * [Custom Objectives 2](https://www.dropbox.com/s/m08kwsoh1wu9hqs/CustomObjective2.jar?dl=0) [Quests 2.0.0 to 3.2.6]
   * [Custom Objectives](https://www.dropbox.com/s/kfpa11ogz8rsajw/CustomObjective.jar?dl=0) [Quests 1.9.0 and below]
 
-After making your selection, look to this guide for direction in creating your first module, which you should then place in your server's _Quests/modules_ folder once its finished and compiled. If you're building against one the legacy libraries, proceed to view the legacy documentation [here](http://web.archive.org/web/20140908183254/http://blackvein.net/api.html).
+After making your selection, look to this guide for direction in creating your first module, which you should then place in your server's /Quests/modules folder once it's finished and compiled. If you're building against one the legacy libraries, proceed to view the legacy documentation [here](http://web.archive.org/web/20140908183254/http://blackvein.net/api.html).
 
 ### Requirements API
 
@@ -26,10 +26,8 @@ public class NameRequirement extends CustomRequirement {
     public NameRequirement() {
 	this.setName("Name Requirement");
 	this.setAuthor("Jane Doe");
-	this.addData("Name");
-	this.addData("Case-Sensitive");
-	this.addDescription("Name", "The player's name must contain this value in order to take the Quest.");
-	this.addDescription("Case-Sensitive", "Should the name check be case-sensitive or not? (Enter \'true\' or \'false\'");
+	this.addStringPrompt("Name", "Enter value that player's name must contain in order to take the Quest", null);
+	this.addStringPrompt("Case-Sensitive", "Should the check be case-sensitive or not? (Enter \'true\' or \'false\'", null);
 	}
     
     // Test whether a player has met the requirement
@@ -51,15 +49,15 @@ public class NameRequirement extends CustomRequirement {
 
 In the constructor of your class, you may use any of the following methods:
 
-* setName() - Sets the name of the Custom Requirement
-* setAuthor() - Sets the author of the Custom Requirement (you!)
-* addData() - Add a piece of data that the user must give input for when they add the Custom Requirement to their Quest.
-* addDescription() - Add a description for a piece of data. Note: The first argument must match a valid data name that has been added.
+| Method | Description |
+|--------------|-------------|
+| setName() | Sets the name of the Custom Objective. |
+| setAuthor() | Sets the author of the Custom Objective (you!). |
+| addStringPrompt() | Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse. |
+
 Inside testRequirement() is where you perform your logic to determine whether the player passes the requirement, returning true if they do, and false if they do not. 
 
-The data Map contains the data that the person who created the Quest gave to it. In this example, the data Map contains the two values for 'Name' and 'Case-Sensitive'. 
-
-Note: Although the data Map values are Objects, they are in effect Strings and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans and whatnot.
+The data Map contains the data that the person who created the Quest gave to it. In this example, the data Map contains the two values for 'Name' and 'Case-Sensitive'. Also, note that while the values are of type Object, they were cast to type String internally. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
 
 ### Rewards API
 
@@ -84,10 +82,10 @@ public class LootReward extends CustomReward {
         this.setName("Loot Reward");
         this.setAuthor("Blackvein");
         this.setRewardName("Loot Chest");
-        this.addPrompt("Title", "Title of the loot inventory interface.");
-        this.addPrompt("NumIron", "Enter the number of iron ingots to give in the loot chest.");
-        this.addPrompt("NumGold", "Enter the number of gold ingots to give in the loot chest.");
-        this.addPrompt("NumDiamond", "Enter the number of diamonds to give in the loot chest.");
+        this.addStringPrompt("Title", "Title of the loot inventory interface.", null);
+        this.addStringPrompt("NumIron", "Enter the number of iron ingots to give in the loot chest.", null);
+        this.addStringPrompt("NumGold", "Enter the number of gold ingots to give in the loot chest.", null);
+        this.addStringPrompt("NumDiamond", "Enter the number of diamonds to give in the loot chest.", null);
     }
     
     // Give loot reward to a player
@@ -119,18 +117,17 @@ public class LootReward extends CustomReward {
         Inventory inv = Bukkit.getServer().createInventory(player, 3, title);
         int slot = 0;
 
+        // Check if amount is greater than default value
         if (numIron > 0) {
             // Add item to current slot in temporary inventory, then get next slot ready
             inv.setItem(slot, new ItemStack(Material.IRON_INGOT, numIron > 64 ? 64 : numIron));
             slot++;
         }
         if (numGold > 0) {
-            // Add item to current slot in temporary inventory, then get next slot ready
             inv.setItem(slot, new ItemStack(Material.GOLD_INGOT, numGold > 64 ? 64 : numGold));
             slot++;
         }
         if (numDiamond > 0) {
-            // Add item to current slot in temporary inventory
             inv.setItem(slot, new ItemStack(Material.DIAMOND, numDiamond > 64 ? 64 : numDiamond));
         }
         
@@ -142,16 +139,17 @@ public class LootReward extends CustomReward {
 
 In the constructor of your class, you may use any of the following methods:
 
-* setName() - Sets the name of the Custom Reward
-* setAuthor() - Sets the author of the Custom Reward (you!)
-* setRewardName() - Sets the reward name (text that will appear when the player completes the Quest) of the Custom Reward.
-* addData() - Add a piece of data that the user must give input for when they add the Custom Reward to their Quest.
-* addDescription() - Add a description for a piece of data. Note: The first argument must match a valid data name that has been added.
+| Method | Description |
+|--------------|-------------|
+| setName() | Sets the name of the Custom Objective. |
+| setAuthor() | Sets the author of the Custom Objective (you!). |
+| setRewardName() | Sets the reward name (text that will appear when the player completes the Quest) of the Custom Reward. |
+| setCountPrompt() | Sets the prompt description for the user to enter the count for the objective. Default is "Enter number". |
+| setDisplay() | Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount() and %data% to get the title from addPrompt(). Default is "%data%: %count%". |
+| addStringPrompt() | Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse. |
 
 Inside giveReward() is where you perform your logic to give the player whatever it is your Custom Reward gives. 
-The data Map contains the data that the person who created the Quest gave to it. In this example, the data Map contains four values: One for the title of the GUI, and three for the amount of iron/gold/diamonds. 
-
-Note: Although the data Map values are Objects, they will be cast to Strings internally. You must perform manual type-conversion if you want to obtain integers, booleans and et al.
+The data Map contains the data that the person who created the Quest gave to it. In this example, the data Map contains four values: One for the title of the GUI, and three for the amount of iron/gold/diamonds. Also, note that while the values are of type Object, they were cast to type String internally. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
 
 ### Objectives API
 
@@ -201,16 +199,12 @@ In the constructor of your class, you may use any of the following methods:
 
 | Method | Description |
 |--------------|-------------|
-| setName() | quests.quests |
-| setName() | quests.quests |
-| setName() | quests.quests |
-
-* setName() - Sets the name of the Custom Objective.
-* setAuthor() - Sets the author of the Custom Objective (you!).
-* setShowCount() - Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true". _This will apply to all prompts added with addStringPrompt() unless disabled._
-* setCountPrompt() - Sets the prompt description for the user to enter the count for the objective. Default is "Enter number".
-* setDisplay() - Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount() and %data% to get the title from addPrompt(). Default is "%data%: %count%".
-* addStringPrompt() - Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse.
+| setName() | Sets the name of the Custom Objective. |
+| setAuthor() | Sets the author of the Custom Objective (you!). |
+| setShowCount() | Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true". _This will apply to all prompts added with addStringPrompt() unless disabled._ |
+| setCountPrompt() | Sets the prompt description for the user to enter the count for the objective. Default is "Enter number". |
+| setDisplay() | Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount() and %data% to get the title from addPrompt(). Default is "%data%: %count%". |
+| addStringPrompt() | Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse. |
 
 Inside your EventHandlers (if applicable), determine whether the player has completed part or all of the objective, and then use incrementObjective() to advance the player. The first and the second argument of incrementObjective() should always be the player and 'this' respectively. The third argument is how much to increment the objective by, while the last is the quest for which to apply the increment to. Even if your objective does not have a count, you must still use incrementObjective() - use an increment of 1 to signal that the objective has been completed.
 
@@ -267,6 +261,4 @@ public class DropItemObjective extends CustomObjective {
 }
 ```
 
-The `Map<String, Object>` contains the data that the person who created the Quest gave to it. In this example, the data map contains two values: One for the ID of the item that the player needs to drop, and one for the name.
-
-Note: Although the data map values are of type Object, they will be cast to type String internally. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
+The `Map<String, Object>` contains the data that the quest editor gave to it. In this example, the data keys are the item names, whereas the values are the user's input for your prompt (which _can_ be null). Also, note that while the values are of type Object, they were cast to type String internally. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
