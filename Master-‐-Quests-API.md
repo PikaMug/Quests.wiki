@@ -199,6 +199,12 @@ public class ExperienceObjective extends CustomObjective implements Listener {
 
 In the constructor of your class, you may use any of the following methods:
 
+| Method | Description |
+|--------------|-------------|
+| setName() | quests.quests |
+| setName() | quests.quests |
+| setName() | quests.quests |
+
 * setName() - Sets the name of the Custom Objective.
 * setAuthor() - Sets the author of the Custom Objective (you!).
 * setShowCount() - Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true". _This will apply to all prompts added with addStringPrompt() unless disabled._
