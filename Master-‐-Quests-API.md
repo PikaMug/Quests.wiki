@@ -12,7 +12,7 @@ After making your selection, follow the directions below for help creating your 
 
 ### Requirements API
 
-Building a Quests Requirement is very simple. To get started, create a Java class that extends the CustomRequirement class found in the Custom Requirement library. After that, check out this example of a Custom Requirement where the player must have a particular name in order to take the Quest:
+Building a Quests Requirement is very simple. To get started, create a Java class that extends the CustomRequirement class. After that, check out this example of a Custom Requirement where the player must have a particular name in order to take the Quest:
 
 ```java
 package xyz.janedoe;
@@ -63,7 +63,7 @@ Note: Although the data Map values are Objects, they are in effect Strings and c
 
 ### Rewards API
 
-Building a Quests Reward is very simple. To get started, create a Java class that extends the CustomReward class found in the Custom Reward library. After that, check out this example of a Custom Reward where a player gets a GUI Inventory that pops up containing iron, gold and diamonds:
+Building a Quests Reward is very simple. To get started, create a Java class that extends the CustomReward class. After that, check out this example of a Custom Reward where a player gets a GUI Inventory that pops up containing iron, gold and diamonds:
 
 ```java
 package xyz.janedoe;
@@ -159,7 +159,7 @@ Note: Although the data Map values are Objects, they are in effect Strings and c
 
 ### Objectives API
 
-Building a Quests Objective is a bit more complicated than Requirements or Rewards. To get started, create a Java class that extends the CustomObjective class found in the Custom Objective library. If you want to catch one of Bukkit's Events, you'll need to implement the Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
+Building a Quests Objective is a bit more complicated than Requirements or Rewards. To get started, create a Java class that extends the CustomObjective class. If you want to catch one of Bukkit's Events, you'll need to implement the Listener class. After that, check out this example of a Custom Objective where a player must gain a certain amount of experience to advance:
 
 ```java
 package xyz.janedoe;
