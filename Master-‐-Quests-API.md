@@ -151,7 +151,7 @@ In the constructor of your class, you may use any of the following methods:
 Inside giveReward() is where you perform your logic to give the player whatever it is your Custom Reward gives. 
 The data Map contains the data that the person who created the Quest gave to it. In this example, the data Map contains four values: One for the title of the GUI, and three for the amount of iron/gold/diamonds. 
 
-Note: Although the data Map values are Objects, they are in effect Strings and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans and whatnot.
+Note: Although the data Map values are Objects, they will be cast to Strings internally. You must perform manual type-conversion if you want to obtain integers, booleans and et al.
 
 ### Objectives API
 
@@ -201,10 +201,10 @@ In the constructor of your class, you may use any of the following methods:
 
 * setName() - Sets the name of the Custom Objective.
 * setAuthor() - Sets the author of the Custom Objective (you!).
-* setShowCount() - Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true".
+* setShowCount() - Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true". _This will apply to all prompts added with addStringPrompt() unless disabled._
 * setCountPrompt() - Sets the prompt description for the user to enter the count for the objective. Default is "Enter number".
 * setDisplay() - Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount() and %data% to get the title from addPrompt(). Default is "%data%: %count%".
-* addPrompt() - Adds a new editor prompt with the specified title and description for your Custom Objective. Useful for accepting data other than numbers (otherwise use setCountPrompt()).
+* addStringPrompt() - Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse.
 
 Inside your EventHandlers (if applicable), determine whether the player has completed part or all of the objective, and then use incrementObjective() to advance the player. The first and the second argument of incrementObjective() should always be the player and 'this' respectively. The third argument is how much to increment the objective by, while the last is the quest for which to apply the increment to. Even if your objective does not have a count, you must still use incrementObjective() - use an increment of 1 to signal that the objective has been completed.
 
@@ -234,7 +234,7 @@ public class DropItemObjective extends CustomObjective {
         this.setShowCount(true);
         this.setCountPrompt("Enter the amount that the player must drop:");
         this.setDisplay("Drop %Item Name%: %count%");
-        this.addPrompt("Item Name", "Enter the name of the item that the player must drop");
+        this.addStringPrompt("Item Name", "Enter the name of the item that the player must drop", "DIRT");
     }
 
     // Catch the Bukkit event for a player dropping an item
@@ -263,4 +263,4 @@ public class DropItemObjective extends CustomObjective {
 
 The `Map<String, Object>` contains the data that the person who created the Quest gave to it. In this example, the data map contains two values: One for the ID of the item that the player needs to drop, and one for the name.
 
-Note: Although the data map values are of type Object, they are stored internally as type String and cannot be cast to anything else. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
+Note: Although the data map values are of type Object, they will be cast to type String internally. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
