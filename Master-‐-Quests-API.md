@@ -14,38 +14,40 @@ After making your selection, follow the directions below for help creating your 
 
 Building a Quests Requirement is very simple. To get started, create a Java class that extends the CustomRequirement class found in the Custom Requirement library. After that, check out this example of a Custom Requirement where the player must have a particular name in order to take the Quest:
 
-````
-package me.blackvein;
+```java
+package xyz.janedoe;
 
-import java.util.Map;
-import me.blackvein.quests.CustomRequirement;
-import org.bukkit.entity.Player;
+import java.util.Map;
+import org.bukkit.entity.Player;
+import me.blackvein.quests.CustomRequirement;
 
-public class NameRequirement extends CustomRequirement {
-
-    public NameRequirement() {
-        this.setName("Name Requirement");
-        this.setAuthor("Blackvein");
-        this.addData("Name");
-        this.addData("Case-Sensitive");
-        this.addDescription("Name", "The player's name must contain this value in order to take the Quest.");
-        this.addDescription("Case-Sensitive", "Should the name check be case-sensitive or not? (Enter \'true\' or \'false\'");
-    }
-    
-    @Override
-    public boolean testRequirement(Player player, Map<String, Object> data) {
-        
-        String caseSensitive = (String) data.get("Case-Sensitive");
-        
-        if(caseSensitive.equalsIgnoreCase("true"))
-            return player.getName().contains((String)data.get("Name"));
-        else
-            return player.getName().toLowerCase().contains(((String)data.get("Name")).toLowerCase());
-        
-    }
-    
+public class NameRequirement extends CustomRequirement {
+    // Construct the requirement
+    public NameRequirement() {
+	this.setName("Name Requirement");
+	this.setAuthor("Jane Doe");
+	this.addData("Name");
+	this.addData("Case-Sensitive");
+	this.addDescription("Name", "The player's name must contain this value in order to take the Quest.");
+	this.addDescription("Case-Sensitive", "Should the name check be case-sensitive or not? (Enter \'true\' or \'false\'");
+	}
+    
+    // Test whether a player has met the requirement
+    @Override
+    public boolean testRequirement(Player player, Map<String, Object> data) {
+	String caseSensitive = (String) data.get("Case-Sensitive");
+		
+	// Check whether the name must be case-sensitive
+	if (caseSensitive.equalsIgnoreCase("true")) {
+	    // Mark the requirement as satisfied if player's is the specified one
+	    return player.getName().contains((String)data.get("Name"));
+	} else {
+	    // Mark the requirement as satisfied if player's is the specified one, ignoring case
+	    return player.getName().toLowerCase().contains(((String)data.get("Name")).toLowerCase());
+	}
+    }
 }
-````
+```
 
 In the constructor of your class, you may use any of the following methods:
 
@@ -63,7 +65,7 @@ Note: Although the data Map values are Objects, they are in effect Strings and c
 
 Building a Quests Reward is very simple. To get started, create a Java class that extends the CustomReward class found in the Custom Reward library. After that, check out this example of a Custom Reward where a player gets a GUI Inventory that pops up containing iron, gold and diamonds:
 
-````
+```java
 package me.blackvein;
 
 import java.util.Map;
@@ -142,7 +144,7 @@ public class LootReward extends CustomReward {
     }
     
 }
-````
+```
 
 In the constructor of your class, you may use any of the following methods:
 
@@ -167,7 +169,6 @@ package xyz.janedoe;
 import me.blackvein.quests.CustomObjective;
 import me.blackvein.quests.Quest;
 import me.blackvein.quests.Quests;
-
 import org.bukkit.Bukkit;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
