@@ -66,83 +66,81 @@ Note: Although the data Map values are Objects, they are in effect Strings and c
 Building a Quests Reward is very simple. To get started, create a Java class that extends the CustomReward class found in the Custom Reward library. After that, check out this example of a Custom Reward where a player gets a GUI Inventory that pops up containing iron, gold and diamonds:
 
 ```java
-package me.blackvein;
+package xyz.janedoe;
 
 import java.util.Map;
-import me.blackvein.quests.CustomReward;
+
 import org.bukkit.Bukkit;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
 
-public class LootReward extends CustomReward {
+import me.blackvein.quests.CustomReward;
 
+public class LootReward extends CustomReward {
+    // Construct the reward
     public LootReward() {
         this.setName("Loot Reward");
         this.setAuthor("Blackvein");
         this.setRewardName("Loot Chest");
         this.addData("Title");
-        this.addData("Iron");
-        this.addData("Gold");
-        this.addData("Diamonds");
+        this.addData("NumIron");
+        this.addData("NumGold");
+        this.addData("NumDiamond");
         this.addDescription("Title", "Title of the loot inventory interface.");
-        this.addDescription("Iron", "Enter the number of iron ingots to give to the player in the loot chest.");
-        this.addDescription("Gold", "Enter the number of gold ingots to give to the player in the loot chest.");
-        this.addDescription("Diamonds", "Enter the number of diamonds to give to the player in the loot chest.");
+        this.addDescription("NumIron", "Enter the number of iron ingots to give in the loot chest.");
+        this.addDescription("NumGold", "Enter the number of gold ingots to give in the loot chest.");
+        this.addDescription("NumDiamond", "Enter the number of diamonds to give in the loot chest.");
     }
     
+    // Give loot reward to a player
     @Override
     public void giveReward(Player player, Map<String, Object> data) {
-        
         String title = (String) data.get("Title");
-        String iron = (String) data.get("Iron");
-        String gold = (String) data.get("Gold");
-        String diamonds = (String) data.get("Diamonds");
-        
         int numIron = 0;
         int numGold = 0;
-        int numDiamonds = 0;
+        int numDiamond = 0;
         
-        try{
-            numIron = Integer.parseInt(iron);
-        }catch(NumberFormatException nfe){
-            //Do nothing, invalid data = 0 amount
+        // Attempt to load user input as integers
+        try {
+            numIron = Integer.parseInt((String) data.get("NumIron"));
+        } catch (NumberFormatException nfe) {
+        	Bukkit.getLogger().severe("Loot Reward has invalid Iron number: " + numIron);
+        }
+        try {
+            numGold = Integer.parseInt((String) data.get("NumGold"));
+        } catch (NumberFormatException nfe) {
+        	Bukkit.getLogger().severe("Loot Reward has invalid Gold number: " + numGold);
+        }
+        try {
+            numDiamond = Integer.parseInt((String) data.get("NumDiamond"));
+        } catch (NumberFormatException nfe) {
+        	Bukkit.getLogger().severe("Loot Reward has invalid Diamond number: " + numDiamond);
         }
         
-        try{
-            numGold = Integer.parseInt(gold);
-        }catch(NumberFormatException nfe){
-            //Do nothing, invalid data = 0 amount
-        }
-        
-        try{
-            numDiamonds = Integer.parseInt(diamonds);
-        }catch(NumberFormatException nfe){
-            //Do nothing, invalid data = 0 amount
-        }
-        
+        // Create a temporary inventory to add items to
         Inventory inv = Bukkit.getServer().createInventory(player, 3, title);
-        int index = 0;
-        
-        if(numIron > 0){
-            inv.setItem(index, new ItemStack(Material.IRON_INGOT, numIron > 64 ? 64 : numIron));
-            index++;
+        int slot = 0;
+
+        if (numIron > 0) {
+            // Add item to current slot in temporary inventory, then get next slot ready
+            inv.setItem(slot, new ItemStack(Material.IRON_INGOT, numIron > 64 ? 64 : numIron));
+            slot++;
+        }
+        if (numGold > 0) {
+            // Add item to current slot in temporary inventory, then get next slot ready
+            inv.setItem(slot, new ItemStack(Material.GOLD_INGOT, numGold > 64 ? 64 : numGold));
+            slot++;
+        }
+        if (numDiamond > 0) {
+            // Add item to current slot in temporary inventory
+            inv.setItem(slot, new ItemStack(Material.DIAMOND, numDiamond > 64 ? 64 : numDiamond));
         }
         
-        if(numGold > 0){
-            inv.setItem(index, new ItemStack(Material.GOLD_INGOT, numGold > 64 ? 64 : numGold));
-            index++;
-        }
-        
-        if(numDiamonds > 0){
-            inv.setItem(index, new ItemStack(Material.DIAMOND, numDiamonds > 64 ? 64 : numDiamonds));
-        }
-        
+        // Open temporary inventory for player to accept items
         player.openInventory(inv);
-        
     }
-    
 }
 ```
 
