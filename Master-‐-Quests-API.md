@@ -144,8 +144,6 @@ In the constructor of your class, you may use any of the following methods:
 | setName() | Sets the name of the Custom Objective. |
 | setAuthor() | Sets the author of the Custom Objective (you!). |
 | setRewardName() | Sets the reward name (text that will appear when the player completes the Quest) of the Custom Reward. |
-| setCountPrompt() | Sets the prompt description for the user to enter the count for the objective. Default is "Enter number". |
-| setDisplay() | Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount() and %data% to get the title from addPrompt(). Default is "%data%: %count%". |
 | addStringPrompt() | Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse. |
 
 Inside giveReward() is where you perform your logic to give the player whatever it is your Custom Reward gives. 
