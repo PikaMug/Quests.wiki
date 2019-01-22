@@ -193,20 +193,7 @@ public class ExperienceObjective extends CustomObjective implements Listener {
 }
 ```
 
-In the constructor of your class, you may use any of the following methods:
-
-| Method | Description |
-|--------------|-------------|
-| setName() | Sets the name of the Custom Objective. |
-| setAuthor() | Sets the author of the Custom Objective (you!). |
-| setShowCount() | Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true". _This will apply to all prompts added with addStringPrompt() unless disabled._ |
-| setCountPrompt() | Sets the prompt description for the user to enter the count for the objective. Default is "Enter number". |
-| setDisplay() | Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount() and %data% to get the title from addPrompt(). Default is "%data%: %count%". |
-| addStringPrompt() | Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse. |
-
-Inside your EventHandlers (if applicable), determine whether the player has completed part or all of the objective, and then use incrementObjective() to advance the player. The first and the second argument of incrementObjective() should always be the player and 'this' respectively. The third argument is how much to increment the objective by, while the last is the quest for which to apply the increment to. Even if your objective does not have a count, you must still use incrementObjective() - use an increment of 1 to signal that the objective has been completed.
-
-Here is another example of a Custom Objective using data. This objective requires the player to drop a certain number of a certain type of item:
+Here is a second example which requires the player to drop a certain number of a certain type of item:
 
 ```java
 package xyz.janedoe;
@@ -259,4 +246,17 @@ public class DropItemObjective extends CustomObjective {
 }
 ```
 
-The `Map<String, Object>` contains the data that the quest editor gave to it. In this example, the data keys are the item names, whereas the values are the user's input for your prompt (which _can_ be null). Also, note that while the values are of type Object, they were cast to type String internally. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
+In the constructor of your class, you may use any of the following methods:
+
+| Method | Description |
+|--------------|-------------|
+| setName() | Sets the name of the Custom Objective. |
+| setAuthor() | Sets the author of the Custom Objective (you!). |
+| setShowCount() | Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true". _This will apply to all prompts added with addStringPrompt() unless disabled._ |
+| setCountPrompt() | Sets the prompt description for the user to enter the count for the objective. Default is "Enter number". |
+| setDisplay() | Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount() and (in the second example) `%Item Name%` to get the title from addPrompt(). Default is "Progress: %count%". |
+| addStringPrompt() | Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse. |
+
+Inside your EventHandlers (if applicable), determine whether the player has completed part or all of the objective, and then use incrementObjective() to advance the player. The first and the second argument of incrementObjective() should always be the player and 'this' respectively. The third argument is how much to increment the objective by, while the last is the quest for which to apply the increment to. Even if your objective does not have a count, you must still use incrementObjective() - use an increment of 1 to signal that the objective has been completed.
+
+The `Map<String, Object>` contains the data that the quest editor provided. In this example, the data keys are the item names, whereas the values are the user's input for your prompt (which _can_ be null). Also, note that while the values are of type Object, they were cast to type String internally. You must perform manual type-conversion if you want to obtain integers, booleans, et al.
