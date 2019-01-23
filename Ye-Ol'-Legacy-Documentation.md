@@ -16,6 +16,6 @@ As of Quests 2.2.2, new language strings will sometimes be added to a new file i
 
 **Pro-tip:** For more information on editing your language file, [view the guide](https://github.com/FlyingPikachu/Quests/wiki/Casual-%E2%80%90-Translations).
 
-## Updating to Quests 3.5.9
+## Updating to Quests 3.2.4
 
 Updating requires that you regenerate your preferred language file in _/lang/****/strings.yml_ after backing up your old one. Failing to do so will, at the very least, break the Quests Editor for that locale.
