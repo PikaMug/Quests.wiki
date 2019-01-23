@@ -1,14 +1,58 @@
-Quests can link with many other plugins available on [Spigot](https://www.spigotmc.org/). Below is a list of every plugin that can be used, along with a description of how it links. Note that each plugin is entirely optional and can be removed at any time.
+Quests can link with many other plugins available on [Spigot](https://www.spigotmc.org/). Below is a list of every plugin that can be used, along with a description of how it links. Note that each plugin is entirely optional and may be added or removed at any time.
 
-| Plugin | Description |
-|--------------|-------------|
-| [Citizens](https://www.spigotmc.org/resources/citizens.13811/) | Version 2.0.10 or higher for NPCs |
-| [Vault](https://www.spigotmc.org/resources/vault.34315/) | Economy rewards when used with a plugin like [Fé](https://www.spigotmc.org/resources/fe.723/) |
-| [Denizen](https://www.spigotmc.org/resources/denizen.21039/) | Run scripts during quests |
-| [Depenizen](http://ci.citizensnpcs.co/job/Depenizen/426/) | Allows Denizen to perform Quests tasks |
-| [Heroes](https://www.spigotmc.org/resources/%E2%9A%94-heroes-the-most-powerful-class-race-and-skill-rpg-plugin.24734/) | Give experience rewards or require class |
-| [mcMMO](https://www.spigotmc.org/resources/official-mcmmo-classic.2445/) | Reward or require skill levels |
-| [PhatLoots](http://codisimus.com/phatloots) | Loot chest rewards |
-| [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | Replace string variables via language files |
-| [CitizensBooks](https://www.spigotmc.org/resources/citizensbooks.37465/) | Open books from NPCs |
-| [GPS](https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/) | Version 2.3.6 or higher for arrow guides |
+## Citizens
+
+![Citizens](https://proxy.spigotmc.org/cd43924aef16d886bcb2341738d3f9b3e6388d41?url=http%3A%2F%2Fwiki.citizensnpcs.co%2Fimages%2F1%2F1b%2FWordmark.png)
+
+
+Version 2.0.10 or higher for NPCs: [Click here](https://www.spigotmc.org/resources/citizens.13811/)
+
+## CitizensBooks
+
+Open books from NPCs: [Click here](https://www.spigotmc.org/resources/citizensbooks.37465/)
+
+## Denizen
+
+![Denizen](https://proxy.spigotmc.org/7d8aa87ed02bef63b36bc22a189dd6ddc120f544?url=https%3A%2F%2Fi.alexgoodwin.media%2Fi%2Fmisc%2Fe539a9.png)
+
+Run scripts during quests: [Click here](https://www.spigotmc.org/resources/denizen.21039/)
+
+## Depenizen
+
+Allows Denizen to perform Quests tasks: [Click here](http://ci.citizensnpcs.co/job/Depenizen/426/)
+
+## GPS (Premium)
+
+![GPS](https://proxy.spigotmc.org/cdd7d1e500d946a7036a40a5fcbabfc3458b2442?url=https%3A%2F%2Fi.imgur.com%2FHJYyHzM.png)
+
+Version 2.3.6 or higher for arrow guides: [Click here](https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/)
+
+## Heroes
+
+![Heroes](https://proxy.spigotmc.org/179bc1e95ba3ae8bd03958485e5f14b67ab9e349?url=http%3A%2F%2Fi.imgur.com%2F8jFcFVY.png)
+
+Give experience rewards or require class: [Click here](https://www.spigotmc.org/resources/%E2%9A%94-heroes-the-most-powerful-class-race-and-skill-rpg-plugin.24734/)
+
+## mcMMO
+
+![mcMMO](https://proxy.spigotmc.org/b8a68c1883bd3f07623693634c2ef6837ebfac5e?url=http%3A%2F%2Fi.imgur.com%2F1tX0i.png)
+
+Reward or require skill levels: [Click here](https://www.spigotmc.org/resources/official-mcmmo-classic.2445/)
+
+## PhatLoots
+
+![PhatLoots](http://codisimus.com/images/plugin-banner-phatloots.jpg)
+
+Loot chest rewards: [Click here](http://codisimus.com/phatloots)
+
+## PlaceholderAPI
+
+![PAPI](https://www.spigotmc.org/attachments/logo2-png.323867/)
+
+Replace string variables via language files: [Click here](https://www.spigotmc.org/resources/placeholderapi.6245/)
+
+## Vault
+
+![Vault](https://proxy.spigotmc.org/a6eb08946db6994b10ec583919fef2143def1a79?url=https%3A%2F%2Fmedia-elerium.cursecdn.com%2Favatars%2F72%2F593%2F636163410991638825.png)
+
+Economy rewards when used with a plugin like [Fé](https://www.spigotmc.org/resources/fe.723/): [Click here](https://www.spigotmc.org/resources/vault.34315/)
