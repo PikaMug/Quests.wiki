@@ -11,7 +11,7 @@ Module jars must be placed in the _Quests/modules_ folder, while the target plug
 Adds a "Kill MythicMobs" objective, "MythicItem" reward, "MythicItem" requirement, and "MythicItem NPC Deliver" objective.
 
 * Quests 3.6.0 and above: Link coming soon
-* Quests 3.5.9 and below: [Link](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/a346d24545e874587c0895b30b369492978f6f81/MythicMobsQuests.jar)
+* Quests 3.5.9 and below: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/a346d24545e874587c0895b30b369492978f6f81/MythicMobsQuests.jar)
 
 ## CustomMobs
 
