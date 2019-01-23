@@ -40,3 +40,7 @@ You may also see a "data-" key on some items. This is also known as the damage o
 items:
   - name-DIRT:amount-3:data-2:displayname-Spectacular Dirt:lore-Top notch topsoil!
 ````
+
+### Parsing
+
+If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your quests file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
