@@ -1,4 +1,4 @@
-### Updating from 2.0.0
+## Updating from 2.0.0
 
 If you are updating from Quests 2.0.0 ALPHA, you will need to adjust some files manually.
 
@@ -10,17 +10,17 @@ Third, if any of your player files located in the Quests/data/ folder are named 
 
 Finally, you may also wish to update Quests/lang/en.yml with the new phrases which will generate in en_new.yml (or just delete en.yml), and your player blacklist with UUIDs in config.yml. In the most recent builds of Quests, the player blacklist is removed entirely.
 
-### Translations prior to 3.2.0
+## Translations prior to 3.2.0
 
 Quests has a language file which is located at /plugins/Quests/lang/en.yml by default. This YAML document can be edited at your discretion, whether it remain English-language or translated to something of your choice. However, it is recommended that you copy/paste a new file if you plan on editing the entire file. You can then rename the file (e.g. from "en.yml" to "fr.yml") and change the 'language' setting in config.yml to the name of your new language file.
 
-#### Updates
+### Updates
 
 As of Quests 2.2.2, new language strings will sometimes be added to a new file in the same folder as your language file when you update Quests. This file will be named similarly to your current file, but with "_new" appended at the end of the name (for example, "en_new.yml" or "fr_new.yml"). Simply copy the strings from this new file into your current one.
 
 If you are using the default "en.yml" language file, you may also simply delete the file and allow Quests to create a new one with the updated strings next time the server is started.
 
-#### Guidelines
+### Guidelines
 
 Here are some tips to follow when editing the language file:
 
@@ -32,7 +32,7 @@ Here are some tips to follow when editing the language file:
 * If you change the 'cmdCancel', 'cmdClear' etc. translations, make sure to change the translations that have things like "or enter 'cancel' to return" to match your new cancel command.
 * Things that are lowercase are meant to be that way for formatting purposes. You can change it to uppercase if you want but it won't look pretty afterwards.
 
-#### Formatting
+### Formatting
 
 You may put any of the following formatting tokens into your language files.
 
