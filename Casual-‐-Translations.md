@@ -6,19 +6,19 @@ You may select the language of choice for your server by changing the [language 
 
 **Pro-tip:** Certain menu options may be difficult to use as a result of crowdsourced localization. Setting the value of `ask-confirmation` to `false` in [config.yml](https://github.com/FlyingPikachu/Quests/wiki/2-%E2%80%90-Configuration) may help minimize these issues.
 
-### Viewing
+## Viewing
 
 Opening a strings.yml file that contains non-English characters on an English computer may not display those characters correctly. In the case of Windows, this is because Windows in English uses the ANSI character set, while the preferred format is UTF-8. Unfortunately, Windows makes this difficult to change, so we recommend an editing program that supports UTF-8. [Notepad++](https://notepad-plus-plus.org/) is a popular choice.
 
 **Pro-tip:** If you find that certain files are gone, or the entire /lang folder is missing, make sure your folder permissions are not restricting their creation. If you're on Windows, right-click on your /plugins folder, select Properties, and go to the Security tab. Click "Advanced" and then, in the Permissions tab, select "Change Permissions". Choose "Add" and in the Select User or Group window, type "everyone" in the text box. Click "Check Names" and then choose "OK". Continue clicking "OK" until all windows are closed.
 
-### Updates
+## Updates
 
 New language strings will sometimes be added to a separate file in the same folder as your chosen language file whenever you update Quests. This file will be named similarly to your current file, but with "_new" appended at the end of the name (for example, "en-US/strings_new.yml" or "fr-FR/strings_new.yml"). Simply copy the strings from this new file into your current one.
 
 If you haven't edited the default language file, you could also simply delete the file and allow Quests to create a new one with the updated strings next time the server is started.
 
-### Editing
+## Editing
 
 First, know that each string is made of a "key" and a "value". The "key" helps the plugin know what to use the string for and is shown below in **BOLD**. The "value" is the part inside quotes that your users will see and can usually be translated. It is shown in _ITALIC_.
 
@@ -37,7 +37,7 @@ To solidify, here are some tips to follow when editing a language file:
 
 If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
 
-### Formatting
+## Formatting
 
 You may put any of the following formatting tokens into your language files.
 
@@ -67,7 +67,7 @@ You may put any of the following formatting tokens into your language files.
 * %darkred% - Dark red chat color
 * %yellow% - Yellow chat color
 
-#### PlaceholderAPI
+### PlaceholderAPI
 
 Starting with Quests 3.2.4, [PlaceholderAPI](https://www.spigotmc.org/wiki/placeholderapi/) tokens (called "[placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)") can be used in strings which your players typically encounter. Admin strings, like those for the Quests and Event editors will not accept placeholders. The following is an example of how to customize a string with a player's name.
 
