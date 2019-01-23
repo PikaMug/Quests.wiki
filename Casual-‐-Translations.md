@@ -76,7 +76,3 @@ Before: `journalPutAway: "You put away your Quest Journal."`
 After: `journalPutAway: "You put away %player_name%'s Quest Journal."`
 
 Be advised that the "journalTitle" string will not accept placeholders, as allowing tokens there would break the book's metadata. If you're skeptical as to whether a string will accept a placeholder, best practice is to just try it!
-
-### Parsing
-
-If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
