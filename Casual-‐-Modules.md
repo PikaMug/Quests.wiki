@@ -1,14 +1,34 @@
 **Notice:** This information is intended for intermediate users. Read carefully!
 
-For plugins which do not integrate directly with Quests, you will need a module. This is a jar file which acts as a middleman between Quests and the plugin which you desire integration with. The module must be placed in the _Quests/modules_ folder, while the target plugin goes in the _/plugins_ folder as usual.
+Plugins which integrate with Quests to provide Custom Objectives, Rewards and Requirements, use what are known as _modules_. A module is a jar file created by developers using the [Quests API](https://github.com/FlyingPikachu/Quests/wiki/Master-%E2%80%90-Quests-API), which acts as a middleman between Quests and the integrating plugin. This is in contrast to a [dependency](https://github.com/FlyingPikachu/Quests/wiki/Beginner-%E2%80%90-Dependencies), which you typically do not need a module for.
 
-Below is a list of every plugin for which a module is currently available, along with a description of how it links. Note that each module is entirely optional and can be removed at any time.
+Module jars must be placed in the _Quests/modules_ folder, while the target plugin goes in the _/plugins_ folder as usual.  Note that all modules are entirely optional and you may add or remove them as seen fit. Below is an incomplete list of popular plugins for which a module is known to exist, along with a description of how it links.
 
-| Plugin | Module | Description |
-|--------------|-------------|-------------|
-| MythicMobs | [Link](https://www.spigotmc.org/resources/mythicmobs-%E2%9A%94-quests-add-on-%E2%9A%94.7261/) | Kill MythicMobs objective |
-| CustomMobs | [Link](https://www.spigotmc.org/resources/custommobs-quests-module.56686/) | Kill CustomMobs objective for Quests 3.2.7 and _above_ |
-| CustomMobs(Legacy) | [Link](https://www.spigotmc.org/resources/custommobs-quests.25679/) | Kill CustomMobs objective for Quests 3.2.6 and _below_ |
-| Magic | [Link](http://jenkins.elmakers.com/job/MagicQuests/) | Link with various Magic spells and tasks |
+## MythicMobs
 
-**Pro-tip:** Modules are created by developers using the [Quests API](https://github.com/FlyingPikachu/Quests/wiki/Master-%E2%80%90-Quests-API), whereas [dependencies](https://github.com/FlyingPikachu/Quests/wiki/Beginner-%E2%80%90-Dependencies) do not require a module.
+![MythicMobs](https://proxy.spigotmc.org/6a78b6919b49e5f3e4d2cd4cf82527c3b65a5e44?url=http%3A%2F%2Fi.imgur.com%2Fzlwo10L.png)
+
+Adds a "Kill MythicMobs" objective, "MythicItem" reward, "MythicItem" requirement, and "MythicItem NPC Deliver" objective.
+
+* Quests 3.6.0 and above: Link coming soon
+* Quests 3.5.9 and below: [Link](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/a346d24545e874587c0895b30b369492978f6f81/MythicMobsQuests.jar)
+
+## CustomMobs
+
+![CustomMobs](https://proxy.spigotmc.org/7ba25a8c6df8c1b8445db8938320df45239fff3d?url=http%3A%2F%2Fi.imgur.com%2FyDn2pLc.png)
+
+Adds a "Kill CustomMobs" objective.
+
+* Quests 3.6.0 and above: Link coming soon
+* Quests 3.2.7 to 3.5.9: [Click here](https://www.spigotmc.org/resources/custommobs-quests-module.56686/download?version=232903)
+* Quests 3.2.6 and below: [Click here](https://www.spigotmc.org/resources/custommobs-quests.25679/)
+
+## Magic
+
+![Magic](https://proxy.spigotmc.org/ecb256b27ede265d37ea824cd7eb825f2b9d3a0c?url=http%3A%2F%2Fi.imgur.com%2FE1U4CaR.png)
+
+Link with various Magic spells and tasks.
+
+* Quests 3.6.0 and above: Link coming soon
+* Quests 3.2.7 to 3.5.9: [Click here](http://jenkins.elmakers.com/job/MagicQuests/90/)
+* Quests 3.2.6 and below: [Click here](http://jenkins.elmakers.com/job/MagicQuests/88/)
