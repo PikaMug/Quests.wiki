@@ -2,7 +2,7 @@
 
 When you create and save a quest, Quests remembers this in one of two ways: as a List or as an ItemStack. Although it is not recommended to edit quests.yml manually, this information may be useful for rare situations fixing a broken file or [updating from older versions of Quests](https://github.com/FlyingPikachu/Quests/wiki/Updating-from-2.0.0).
 
-### List
+## List
 
 Here is an example of Quests saving the data from a quest Stage in a list.
 
@@ -21,7 +21,7 @@ The amount simply refers to the number of blocks and the durability determines w
 
 Such lists are also used for mob and location data, among other things.
 
-### ItemStack
+## ItemStack
 
 Here is an example of Quests saving the data from a quest Reward in an ItemStack.
 
