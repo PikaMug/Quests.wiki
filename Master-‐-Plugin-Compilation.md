@@ -1,6 +1,6 @@
 **Alert:** This information is intended for developers. Learn how to use Java first!
 
-### Set up an IDE
+## Set up an IDE
 
 If you would like to [submit a Pull request (PR)](https://github.com/FlyingPikachu/Quests/pulls) without the use of Github's online tools, or would just like to change some aspects of the plugin for yourself, the best way to do so is to compile the plugin locally on your own machine.
 
@@ -16,7 +16,7 @@ Lastly, there's one more thing you'll need. In order to download the Quests sour
 
 [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](http://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1336 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
-### Download the source code
+## Download the source code
 
 With your machine raring to go, let's download the Quests source. If you intend on submitting a Pull request, we recommend [forking the Quests repository](guides.github.com) so that you have your own copy to edit, which you can then request to be merged into the original. Otherwise, if you only want to compile a copy with your own edits, copy this link:
 
@@ -51,7 +51,7 @@ The last step is to resolve errors by linking to required libraries. For the mos
 
 As of Quests 3.5.8, you will need the GPSAPI library jar for compiling against the premium GPS plugin (or you can just buy GPS). Download the free library [here](https://github.com/FlyingPikachu/Quests/blob/master/lib/GPSAPI.jar).
 
-### Sharing edits
+## Sharing edits
 
 Once you've made the changes you desire, you're ready to either package it or upload it to your forked repository.
 
