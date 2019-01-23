@@ -62,6 +62,6 @@ You may put any of the following formatting tokens into your language files.
 * %darkred% - Dark red chat color
 * %yellow% - Yellow chat color
 
-#### Parsing
+### Parsing
 
 If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
