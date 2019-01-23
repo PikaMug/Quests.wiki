@@ -2,6 +2,8 @@
 
 When you create and save a quest, Quests remembers this in one of two ways: as a List or as an ItemStack. Although it is not recommended to edit quests.yml manually, this information may be useful for rare situations fixing a broken file or [updating from older versions of Quests](https://github.com/FlyingPikachu/Quests/wiki/Updating-from-2.0.0).
 
+If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your quests file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
+
 ## List
 
 Here is an example of Quests saving the data from a quest Stage in a list.
@@ -40,7 +42,3 @@ You may also see a "data-" key on some items. This is also known as the damage o
 items:
   - name-DIRT:amount-3:data-2:displayname-Spectacular Dirt:lore-Top notch topsoil!
 ````
-
-### Parsing
-
-If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your quests file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
