@@ -31,37 +31,3 @@ Here are some tips to follow when editing the language file:
 * All of the Quests command translations are prefixed with COMMAND_ and are in all caps. You can change the specific Quests commands like list, take and quit, but you cannot change the /quests, /quest and /questadmin commands to anything else. Make sure to change the help displays for each of them if you change them.
 * If you change the 'cmdCancel', 'cmdClear' etc. translations, make sure to change the translations that have things like "or enter 'cancel' to return" to match your new cancel command.
 * Things that are lowercase are meant to be that way for formatting purposes. You can change it to uppercase if you want but it won't look pretty afterwards.
-
-### Formatting
-
-You may put any of the following formatting tokens into your language files.
-
-* %br% - Line break
-* %tab% - Tab character
-* %rtr% - Return carriage character
-* %bold% - Bold chat color
-* %italic% - Italic chat color
-* %underline% - Underline chat color
-* %strikethrough% - Strike-through chat color
-* %magic% - Magic (end text) chat color
-* %reset% - Reset formatting
-* %white% - White chat color
-* %black% - Black chat color
-* %aqua% - Aqua chat color
-* %darkaqua% - Dark aqua chat color
-* %blue% - Blue chat color
-* %darkblue% - Dark blue chat color
-* %gold% - Gold chat color
-* %gray% - Gray chat color
-* %darkgray% - Dark gray chat color
-* %pink% - Pink (light purple) chat color
-* %purple% - Purple (dark purple) chat color
-* %green% - Green chat color
-* %darkgreen% - Dark green chat color
-* %red% - Red chat color
-* %darkred% - Dark red chat color
-* %yellow% - Yellow chat color
-
-### Parsing
-
-If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your language file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
