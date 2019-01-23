@@ -1,7 +1,7 @@
 Quests's three main commands are **/quests**, **/quest**, and **/questadmin**. The first two are enabled for all users by default, while the last one is reserved for server ops. To change this behavior, such as giving **/questadmin** to non-op administrators, you must set up [permissions](https://bukkit.gamepedia.com/Understanding_Permissions).
 
 
-### Player Commands
+## Player Commands
 
 Below is a chart which describes each command and its associated permission. Please note that the subcommands can change if you [select another plugin language](https://github.com/FlyingPikachu/Quests/wiki/Translations), but permissions will remain the same.
 
@@ -25,7 +25,7 @@ Below is a chart which describes each command and its associated permission. Ple
 ![quests](https://i.imgur.com/90t9p16.png)
 </details>
 
-### Administrator Commands
+## Administrator Commands
 
 Administrator commands, which should only be granted to those you trust not to misuse them, are outlined below.
 
@@ -64,6 +64,6 @@ Administrator commands, which should only be granted to those you trust not to m
 ![questadmin](https://i.imgur.com/qxP03y9.png)
 </details>
 
-### Legacy Permissions
+## Legacy Permissions
 
 Those using Quests 3.4.7 or older must instead use the old permissions for the Events Editor, [as shown here](https://pastebin.com/tcYBebK5).
