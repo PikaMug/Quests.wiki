@@ -2,7 +2,7 @@ When Quests is first run, configuration files will be created in the /plugins/Qu
 
 **Pro-tip:** Opening a .yml file that contains non-English characters on an English computer may not display those characters correctly. In the case of Windows, this is because Windows in English uses the ANSI character set, while the preferred format is UTF-8. Unfortunately, Windows makes this difficult to change, so we recommend an editing program that supports UTF-8. [Notepad++](https://notepad-plus-plus.org/) is a free and popular choice.
 
-### config.yml
+## config.yml
 
 This file contains all settings relating to how Quests should perform once loaded. As such, changes made to this file must be configured and saved _before_ the server is started.
 
@@ -27,11 +27,11 @@ This file contains all settings relating to how Quests should perform once loade
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
 | use-compass | true/false | Let compass to point to stage objectives like NPC location.
 
-### data.yml
+## data.yml
 
 This file stores which NPCs are to display GUIs to players and will be empty if no GUIs have been set. Don't edit this file unless you know what you're doing.
 
-### events.yml
+## events.yml
 
 This file holds custom events which execute certain tasks and effects. Except for the included examples, events are created prior to use in a Quest. This is best accomplished with the _/quests events_ command.
 
@@ -52,7 +52,7 @@ This file holds custom events which execute certain tasks and effects. Except fo
 | cancel-timer | true/false| Whether completing the event cancels the timer.
 </details>
 
-### quests.yml
+## quests.yml
 
 This file consists of every single quest available. Although this file can be edited manually, it is recommended to use the _/quests editor_ command. Regardless, changes will not appear on the server until a _/questadmin reload_ is input.
 
@@ -76,7 +76,7 @@ This file consists of every single quest available. Although this file can be ed
 | stages | ordered list | Data for each stage including items to deliver, string messages, et al. See "Stages" below.
 | rewards | list | Money, items, quest points, and other prizes to give the player upon completing the quest. See "Rewards" below.
 
-##### Requirements
+### Requirements
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
@@ -93,7 +93,7 @@ This file consists of every single quest available. Although this file can be ed
 | heroes-secondary-class | string | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/). Secondary Heroes class needed to accept the quest. |
 | fail-requirement-message | string | Message to send to the player if the requirements are not met. This is necessary if a quest has any requirements. |
 
-##### Stages
+### Stages
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
@@ -150,7 +150,7 @@ This file consists of every single quest available. Although this file can be ed
 | start-message | string | Message displayed at start of a Stage. |
 | finish-message | string | Message displayed at the completion of a Stage. |
 
-##### Rewards
+### Rewards
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
@@ -164,4 +164,3 @@ This file consists of every single quest available. Although this file can be ed
 | mcmmo-skills | list | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to level up. For example, "Acrobatics", "Mining", or "All" to level all skills. |
 | mcmmo-levels | number | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). Amount of levels to level up. |
 </details>
-
