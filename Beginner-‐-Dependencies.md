@@ -12,6 +12,8 @@ Version 2.0.10 or higher for NPCs: [Click here](https://www.spigotmc.org/resourc
 
 ## CitizensBooks
 
+![CitizensBooks](https://www.spigotmc.org/data/resource_icons/37/37465.jpg?1489066819)
+
 Open books from NPCs: [Click here](https://www.spigotmc.org/resources/citizensbooks.37465/)
 
 ## Denizen
@@ -65,3 +67,9 @@ Replace string variables via language files: [Click here](https://www.spigotmc.o
 ![Vault](https://proxy.spigotmc.org/a6eb08946db6994b10ec583919fef2143def1a79?url=https%3A%2F%2Fmedia-elerium.cursecdn.com%2Favatars%2F72%2F593%2F636163410991638825.png)
 
 Economy rewards when used with a plugin like [Fé](https://www.spigotmc.org/resources/fe.723/): [Click here](https://www.spigotmc.org/resources/vault.34315/)
+
+## WorldGuard
+
+![WorldGuard](http://www.enginehub.org/img/worldguard-icon.png)
+
+Set regions for use with Quests: [Click here](https://dev.bukkit.org/projects/worldguard/files/2610618)
