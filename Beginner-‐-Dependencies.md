@@ -1,6 +1,10 @@
 Quests can link with many other plugins available on [Spigot](https://www.spigotmc.org/). Below is a list of every plugin that can be used, along with a description of how it links. Note that each plugin is entirely optional and may be added or removed at any time.
 
-## Citizens
+![(Recommended)](https://gold-star-services.com/images/layout01/favicon.ico) = Recommended for optimal user experience
+
+![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif) = May require purchase of premium resource
+
+## Citizens ![(Recommended)](https://gold-star-services.com/images/layout01/favicon.ico)
 
 ![Citizens](https://proxy.spigotmc.org/cd43924aef16d886bcb2341738d3f9b3e6388d41?url=http%3A%2F%2Fwiki.citizensnpcs.co%2Fimages%2F1%2F1b%2FWordmark.png)
 
@@ -20,7 +24,7 @@ Run scripts during quests: [Click here](https://www.spigotmc.org/resources/deniz
 
 Allows Denizen to perform Quests tasks: [Click here](http://ci.citizensnpcs.co/job/Depenizen/426/)
 
-## GPS (Premium)
+## GPS ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
 
 ![GPS](https://proxy.spigotmc.org/cdd7d1e500d946a7036a40a5fcbabfc3458b2442?url=https%3A%2F%2Fi.imgur.com%2FHJYyHzM.png)
 
@@ -37,6 +41,12 @@ Give experience rewards or require class: [Click here](https://www.spigotmc.org/
 ![mcMMO](https://proxy.spigotmc.org/b8a68c1883bd3f07623693634c2ef6837ebfac5e?url=http%3A%2F%2Fi.imgur.com%2F1tX0i.png)
 
 Reward or require skill levels: [Click here](https://www.spigotmc.org/resources/official-mcmmo-classic.2445/)
+
+## Parties ![(Recommended)](https://gold-star-services.com/images/layout01/favicon.ico)
+
+![Parties](https://proxy.spigotmc.org/4ef9eeec8f47d793121bd1d316e51526b9eef9e5?url=https%3A%2F%2Fraw.githubusercontent.com%2FAlessioDP%2FParties%2Fmaster%2Flogo.png)
+
+As of Quests 3.6.0, players may create and join parties to complete quests en masse: [https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/](Click here)
 
 ## PhatLoots
 
