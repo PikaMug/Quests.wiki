@@ -20,7 +20,7 @@ Adds a "Kill MythicMobs" objective, "MythicItem" reward, "MythicItem" requiremen
 
 Adds a "Kill CustomMobs" objective.
 
-* Quests 3.6.0 and above: Link coming soon
+* Quests 3.6.0 and above: [Click here](https://www.spigotmc.org/resources/custommobs-quests-module.56686/)
 * Quests 3.2.7 to 3.5.9: [Click here](https://www.spigotmc.org/resources/custommobs-quests-module.56686/download?version=232903)
 * Quests 3.2.6 and below: [Click here](https://www.spigotmc.org/resources/custommobs-quests.25679/)
 
