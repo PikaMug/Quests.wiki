@@ -4,16 +4,6 @@ Plugins which integrate with Quests to provide Custom Objectives, Rewards and Re
 
 Module jars must be placed in the _Quests/modules_ folder, while the target plugin goes in the _/plugins_ folder as usual.  Note that all modules are entirely optional and you may add or remove them as seen fit. Below is an incomplete list of popular plugins for which a module is known to exist, along with a description of how it links.
 
-## MythicMobs
-
-![MythicMobs](https://proxy.spigotmc.org/6a78b6919b49e5f3e4d2cd4cf82527c3b65a5e44?url=http%3A%2F%2Fi.imgur.com%2Fzlwo10L.png)
-
-Adds a "Kill MythicMobs" objective, "MythicItem" reward, "MythicItem" requirement, and "MythicItem NPC Deliver" objective.
-
-* Quests 3.6.0 and above: Link coming soon
-* Quests 3.2.7 to 3.5.9: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/a346d24545e874587c0895b30b369492978f6f81/MythicMobsQuests.jar)
-* Quests 3.2.6 and below: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/edd5df5968628c06e5670c0e2a1c19ca41a86467/MythicMobsQuests285.jar)
-
 ## CustomMobs
 
 ![CustomMobs](https://proxy.spigotmc.org/7ba25a8c6df8c1b8445db8938320df45239fff3d?url=http%3A%2F%2Fi.imgur.com%2FyDn2pLc.png)
@@ -33,3 +23,13 @@ Link with various Magic spells and tasks.
 * Quests 3.6.0 and above: Link coming soon
 * Quests 3.2.7 to 3.5.9: [Click here](http://jenkins.elmakers.com/job/MagicQuests/90/)
 * Quests 3.2.6 and below: [Click here](http://jenkins.elmakers.com/job/MagicQuests/88/)
+
+## MythicMobs
+
+![MythicMobs](https://proxy.spigotmc.org/6a78b6919b49e5f3e4d2cd4cf82527c3b65a5e44?url=http%3A%2F%2Fi.imgur.com%2Fzlwo10L.png)
+
+Adds a "Kill MythicMobs" objective, "MythicItem" reward, "MythicItem" requirement, and "MythicItem NPC Deliver" objective.
+
+* Quests 3.6.0 and above: Link coming soon
+* Quests 3.2.7 to 3.5.9: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/a346d24545e874587c0895b30b369492978f6f81/MythicMobsQuests.jar)
+* Quests 3.2.6 and below: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/edd5df5968628c06e5670c0e2a1c19ca41a86467/MythicMobsQuests285.jar)
