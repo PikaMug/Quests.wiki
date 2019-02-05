@@ -20,7 +20,7 @@ Adds a "Kill CustomMobs" objective.
 
 Link with various Magic spells and tasks.
 
-* Quests 3.6.0 and above: Link coming soon
+* Quests 3.6.0 and above: [Click here](http://jenkins.elmakers.com/job/MagicQuests/)
 * Quests 3.2.7 to 3.5.9: [Click here](http://jenkins.elmakers.com/job/MagicQuests/90/)
 * Quests 3.2.6 and below: [Click here](http://jenkins.elmakers.com/job/MagicQuests/88/)
 
