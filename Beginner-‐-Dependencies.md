@@ -38,7 +38,7 @@ Version 2.3.6 or higher for arrow guides: [Click here](https://www.spigotmc.org/
 
 Give experience rewards or require class: [Click here](https://www.spigotmc.org/resources/%E2%9A%94-heroes-the-most-powerful-class-race-and-skill-rpg-plugin.24734/)
 
-## mcMMO
+## mcMMO Classic
 
 ![mcMMO](https://proxy.spigotmc.org/b8a68c1883bd3f07623693634c2ef6837ebfac5e?url=http%3A%2F%2Fi.imgur.com%2F1tX0i.png)
 
