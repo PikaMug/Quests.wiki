@@ -44,15 +44,6 @@ Right-click the project name in the Package Explorer perspective and click `Prop
 
 In the left pane, select `Java Build Path` and then the `Libraries` tab. Highlight `JRE System Library` and click the `Edit...` button. Ensure that the `Execution environment` is using JavaSE-1.8. If you don't see that option, you will need to [download JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and restart Eclipse. Older versions of Java will not suffice. Select `Finish` once done.
 
-The last step is to resolve errors by linking to required libraries. For the most part, these are other plugins that link with Quests.  Select `Add External JARs` and find all the appropriate plugin JARs that Quests needs, which you must download if needed. This includes (but is not limited to) the latest versions of:
-
-* CraftBukkit
-* CitizensBooks
-* mcMMO
-* PhatLoots
-
-As of Quests 3.5.8, you will need the GPSAPI library jar for compiling against the premium GPS plugin (or you can just buy GPS). Download the free library [here](https://github.com/FlyingPikachu/Quests/blob/master/lib/GPSAPI.jar).
-
 ## Sharing edits
 
 Once you've made the changes you desire, you're ready to either package it or upload it to your forked repository.
