@@ -10,11 +10,9 @@ Although this can be accomplished in several programs, this guide will proceed u
 
 Once you've got Eclipse up and running, you'll need to install the EGit plugin in order to download the Quests source from Github. The easiest way to install it is to **drag** this Install link into Eclipse:
 
-[![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](http://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1336 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
+[![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://i.imgur.com/3SiKwCc.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=1336 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client")
 
-Alternatively, you can follow [these instructions](http://help.eclipse.org/2018-09/index.jsp?topic=/org.eclipse.platform.doc.user/tasks/tasks-127.htm) which will guide you through several windows for installation. The "preference page" that the instructions tell you to go to should look something like this:
-
-![SoftwarePic](http://download.eclipse.org/errors/content/eclipse-software-install-win10-v1.png)
+Alternatively, you can follow [these instructions](http://help.eclipse.org/2018-09/index.jsp?topic=/org.eclipse.platform.doc.user/tasks/tasks-127.htm) which will guide you through several windows for installation. 
 
 This project also requires the use of Maven _by Apache_. The included Maven integration that comes with Eclipse should be sufficient, but alternatively you could install a plugin like [M2Eclipse](https://www.eclipse.org/m2e/).
 
