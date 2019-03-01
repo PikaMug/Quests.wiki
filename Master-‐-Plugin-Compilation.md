@@ -46,7 +46,7 @@ Once you've made the changes you desire, you're ready to either package it or up
 
 ![config](https://i.imgur.com/dRsLU9g.png)
 
-Name the configuration something familiar like "compile quests" and click `Browse Workspace...` to select the base directory for Quests. For `Goals:` simply type "clean package" _without_ the quotes. Finally, click `Run`. Any remaining dependencies will be downloaded and (on Windows) you will end up with a finished JAR file in `C:\Users\YourAccount\git\Quests\target`.
+Name the configuration something familiar like "compile quests" and click `Browse Workspace...` to select "quests-parent". For `Goals:` simply type "clean package" _without_ the quotes. Finally, click `Run`. Any remaining dependencies will be downloaded and (on Windows) you will end up with a finished JAR file in `C:\Users\YourAccount\git\Quests\target`.
 
 **To upload the changes** for future use in a Pull request, right-click the project in the Git Repositories perspective, and select `Commit...`. Drag any items in the Unstaged Changes window down into the Staged Changes window, then enter a brief description of the changes you made in the Commit Message window. Once you're completely sure you're ready to share your changes with the world, select the `Commit and Push...` button. No turning back now!
 
