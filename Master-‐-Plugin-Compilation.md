@@ -16,11 +16,11 @@ This project also requires the use of Maven _by Apache_. The included Maven inte
 
 ## Download the source code
 
-With your machine raring to go, let's download the Quests source. If you intend on submitting a Pull request, we recommend [forking the Quests repository](https://guides.github.com/activities/forking/) so that you have your own copy to edit, which you can then request to be merged into the original. Otherwise, if you only want to compile a copy with your own edits, copy this link:
+With your machine raring to go, let's download the Quests source. If you intend on submitting a Pull request, we recommend [creating a fork](https://guides.github.com/activities/forking/) so that you can request that your changes be merged into this repository. Otherwise, if you only want to compile locally with your own edits, copy this link:
 
 `git@github.com:FlyingPikachu/Quests.git`
 
-In Eclipse, click the Clone a Git Repository button. You're looking for it in this perspective added by EGit:
+In Eclipse, click the Clone a Git Repository button. Look for it in this perspective added by EGit:
 
 ![clone](https://i.imgur.com/3WO7i8O.png)
 
