@@ -72,4 +72,4 @@ Economy rewards when used with a plugin like [Fé](https://www.spigotmc.org/reso
 
 ![WorldGuard](http://www.enginehub.org/img/worldguard-icon.png)
 
-Set regions for use with Quests: [Click here](https://dev.bukkit.org/projects/worldguard/files/2610618)
+Set regions for use with Quests: [Click here](https://dev.bukkit.org/projects/worldguard/files)
