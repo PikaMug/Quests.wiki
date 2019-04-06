@@ -22,7 +22,7 @@ This is because all quests contain at least one stage. So, let's create one! Ent
 
 ![AddStage](https://i.imgur.com/wFWktnt.png)
 
-This screen will show all stages for you quest. Enter '1' to proceed.
+This screen will show all stages for your quest. Enter '1' to proceed.
 
 ![StageEditor](https://i.imgur.com/rTOEUgq.png)
 
