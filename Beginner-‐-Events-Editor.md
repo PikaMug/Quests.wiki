@@ -24,5 +24,12 @@ Enter all the appropriate prompt numbers for 'Done' until you've saved your even
 
 ![Save](https://i.imgur.com/RJb5Bab.png)
 
-Nice job! Unlike the Quests Editor, there is no need to reload the plugin. Exit the Event Editor and follow these steps if you'd like to link your event to a quest:
+Nice job! Unlike the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), there is no need to reload the plugin. Exit the Event Editor and consider linking your event to a quest in order to use it. To run your event the moment a player takes your quest, see option 7 in the Quests Editor:
 
+![CreateQuest](https://i.imgur.com/kraWByt.png)
+
+Alternatively, go to the 'Edit Stages' menu and select option 9 to run the event before, during, or after an objective:
+
+![StageEvents](https://i.imgur.com/HbTmIFE.png)
+
+Chat and command events are run when the player enters a specific keyword or command in-game, respectively.
