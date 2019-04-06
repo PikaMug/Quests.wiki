@@ -12,7 +12,7 @@ After you've chosen a valid name, this screen will appear:
 
 That's a lot of options! For now, let's address those in RED. These are required for each and every quest you make. Enter '2' and the input the first thing you'd like the player to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
 
-**Pro-tip:** If you have [Citizens](https://www.spigotmc.org/resources/citizens.13811/) installed for NPCs, you may enter '4' to select an NPC that you'd like to hand out the quest.
+**Pro-tip:** If you have [Citizens 2](https://www.spigotmc.org/resources/citizens.13811/) installed for NPCs, you may enter '4' to select an NPC that you'd like to hand out the quest.
 
 Great job! Now, if you go to save your quest, you'll get the following error:
 
