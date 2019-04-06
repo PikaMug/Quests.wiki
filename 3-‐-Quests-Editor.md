@@ -10,7 +10,7 @@ After you've chosen a valid name, this screen will appear:
 
 ![CreateQuest](https://i.imgur.com/kraWByt.png)
 
-That's a lot of options! For now, let's address those in RED. These are required for each and every quest you make. Enter '2' and the input the first thing you'd like the play to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
+That's a lot of options! For now, let's address those in RED. These are required for each and every quest you make. Enter '2' and the input the first thing you'd like the player to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
 
 **Pro-tip:** If you have [Citizens](https://www.spigotmc.org/resources/citizens.13811/) installed for NPCs, you may enter '4' to select an NPC that you'd like to hand out the quest.
 
@@ -24,9 +24,9 @@ This is because all quests contain at least one stage. So, let's create one! Ent
 
 This screen will show all stages for you quest. Enter '1' to proceed.
 
-![StageEditor](https://i.imgur.com/wr2X4gf.png)
+![StageEditor](https://i.imgur.com/rTOEUgq.png)
 
-Behold the glory of Quests! There are so many customizable objectives that you may need to scroll the chat up in-game to see them all! Although the possibilities seem endless, let's try a basic quest to break some blocks. Enter '1' to continue.
+Behold the magic of Quests! There are so many different objectives to choose from that the possibilities seem endless! Let's try a basic quest to break some blocks. Enter '1' to continue to the Blocks menu, then '1' again to select Break blocks.
 
 **Pro-tip:** Custom objectives come from special add-ons which often link with other plugins, such as [MythicMobsQuestsModule](https://www.spigotmc.org/resources/mythicmobs-%E2%9A%94-quests-add-on-%E2%9A%94.7261/). To use one, it must be installed in your /Quests/modules folder at startup.
 
@@ -34,7 +34,7 @@ Behold the glory of Quests! There are so many customizable objectives that you m
 
 Here, you can enter whichever block you would like the player to break. Dirt makes for an easy challenge, so let's have the player break five of them. If you're using a Minecraft version _older_ than 1.13, you can also set durability to use block variants (for example, a value of '3' would equate to Podzol rather than Dirt).
 
-**Pro-tip:** Players may break blocks without affecting the quest using a pickaxe with the Silk Touch enchantment. This feature cannot be disabled.
+**Pro-tip:** Players may break blocks without affecting the quest by using a pickaxe with the Silk Touch enchantment. This feature cannot be disabled.
 
 Enter all the appropriate prompt numbers for 'Done' until you're back at the ask/finish message screen. You're nearly finished! Enter '13' and then '1' to save your quest! You should be greeted with this message:
 
