@@ -18,7 +18,7 @@ Great job! Now, if you go to save your quest, you'll get the following error:
 
 ![NoStages](https://i.imgur.com/5S0oPN4.png)
 
-This is because all quests contain must at least one stage. So, let's create one! Enter '11' to begin.
+This is because all quests must contain at least one stage. So, let's create one! Enter '11' to begin.
 
 ![AddStage](https://i.imgur.com/wFWktnt.png)
 
