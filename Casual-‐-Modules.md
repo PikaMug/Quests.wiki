@@ -45,7 +45,7 @@ Link with various Magic spells and tasks.
 
 ![MythicMobs](https://proxy.spigotmc.org/6a78b6919b49e5f3e4d2cd4cf82527c3b65a5e44?url=http%3A%2F%2Fi.imgur.com%2Fzlwo10L.png)
 
-Adds a "Kill MythicMobs" objective, "MythicItem" reward, "MythicItem" requirement, and "MythicItem NPC Deliver" objective.
+Adds a "Kill MythicMobs" and "MythicItem NPC Deliver" objectives, "MythicItem" reward, and "MythicItem" requirement.
 
 * Quests 3.6.0 and above: [Click here](http://mc.hackerzlair.org:8080/job/MythicMobsQuests/)
 * Quests 3.2.7 to 3.5.9: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/a346d24545e874587c0895b30b369492978f6f81/MythicMobsQuests.jar)
