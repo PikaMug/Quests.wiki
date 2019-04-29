@@ -4,6 +4,15 @@ Plugins which integrate with Quests to provide Custom Objectives, Rewards and Re
 
 Module jars must be placed in the _Quests/modules_ folder, while the target plugin goes in the _/plugins_ folder as usual.  Note that all modules are entirely optional and you may add or remove them as seen fit. Below is an incomplete list of popular plugins for which a module is known to exist, along with a description of how it links.
 
+![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif) = May require purchase of premium resource
+
+## Boss ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
+![Boss](https://i.imgur.com/hy6SuK9.png)
+
+Adds a "Kill Boss" objective. Requires Boss 3.1.0 or greater.
+
+*Quests 3.6.0 and above: [Click here](https://www.spigotmc.org/resources/boss-quests-module.66973/)
+
 ## CustomMobs
 
 ![CustomMobs](https://proxy.spigotmc.org/7ba25a8c6df8c1b8445db8938320df45239fff3d?url=http%3A%2F%2Fi.imgur.com%2FyDn2pLc.png)
@@ -13,6 +22,14 @@ Adds a "Kill CustomMobs" objective.
 * Quests 3.6.0 and above: [Click here](https://www.spigotmc.org/resources/custommobs-quests-module.56686/)
 * Quests 3.2.7 to 3.5.9: [Click here](https://www.spigotmc.org/resources/custommobs-quests-module.56686/download?version=232903)
 * Quests 3.2.6 and below: [Click here](https://www.spigotmc.org/resources/custommobs-quests.25679/)
+
+## DungeonsXL
+
+![DungeonsXL](https://proxy.spigotmc.org/4a5d1482d13460b92eb86b286607e4b7fa7aab1d?url=http%3A%2F%2Ferethon.de%2Fresources%2Flogos%2FDungeonsXL.png)
+
+Adds "Finish dungeon", "Get reward item", "Get reward level", "Get reward money", and "Kill dungeon mob" objectives.
+
+* Quests 3.6.0 and above: [Click here](www.spigotmc.org)
 
 ## Magic
 
