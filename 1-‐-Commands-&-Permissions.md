@@ -19,6 +19,8 @@ Below is a chart which describes each command and its associated permission. Ple
 | /quest | quests.quest | View current quest objectives |
 | /quest [quest] | quests.questinfo | View information about a quest |
 
+**Pro-tip:** By default, you can use /qs and /q in place of /quests and /quest, respectively!
+
 <details>
  <summary>Click here to see what happens when you run /quests</summary>
 
@@ -51,12 +53,12 @@ Administrator commands, which should only be granted to those you trust not to m
 | N/A | quests.editor.create | Ability to create new quests |
 | N/A | quests.editor.edit | Ability to edit existing quests |
 | N/A | quests.editor.delete | Ability to delete existing quests |
-| N/A | quests.events.editor | Ability to open Events Editor |
-| N/A | quests.events.create | Ability to create new events |
-| N/A | quests.events.edit | Ability to edit existing events |
-| N/A | quests.events.delete | Ability to delete existing events |
+| N/A | quests.actions.editor | Ability to open Action Editor |
+| N/A | quests.actions.create | Ability to create new actions |
+| N/A | quests.actions.edit | Ability to edit existing actions |
+| N/A | quests.actions.delete | Ability to delete existing actions |
 
-**Pro-tip:** The _quests.admin.*_, _quests.editor.*_ and _quests.events.* can be used to encompass all admin, Quests Editor, and Event Editor permissions, respectively!
+**Pro-tip:** The _quests.admin.*_, _quests.editor.*_ and _quests.actions.* can be used to encompass all admin, Quests Editor, and Action Editor permissions, respectively! You can also use /qa instead of /questadmin!
 
 <details>
  <summary>Click here to see what happens when you run /questadmin</summary>
