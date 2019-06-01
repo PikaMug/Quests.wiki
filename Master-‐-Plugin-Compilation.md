@@ -22,13 +22,13 @@ With your machine raring to go, let's download the Quests source. If you intend 
 
 In Eclipse, click the Clone a Git Repository button. Look for it in this perspective added by EGit:
 
-![clone](https://i.imgur.com/3WO7i8O.png)
+![clone](https://i.imgur.com/lF7OpSU.png)
 
 **Pro-tip:** If you don't see the Git Repositories perspective, go to `Window -> Open Perspective -> Other... -> Git`
 
 Now, you should see a window like this appear:
 
-![git](https://i.imgur.com/uYqn92k.png)
+![git](https://i.imgur.com/AbB3pm0.png)
 
 If you copied the link from earlier, all the necessary fields should populate. Otherwise, enter all the text manually. When you're done click `Next >` and then `Finish`.
 
