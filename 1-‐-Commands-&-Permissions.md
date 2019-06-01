@@ -68,4 +68,4 @@ Administrator commands, which should only be granted to those you trust not to m
 
 ## Legacy Permissions
 
-Those using Quests 3.4.7 or older must instead use the old permissions for the Events Editor, [as shown here](https://pastebin.com/tcYBebK5).
+Those using Quests 3.4.7 or older must instead use the "Old" permissions for the Events Editor, [as shown here](https://pastebin.com/tcYBebK5). Anyone using Quests 3.4.8 to 3.6.9 should use the "New" permission from that same link.
