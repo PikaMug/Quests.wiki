@@ -23,3 +23,7 @@ All delays and durations will now only accept seconds as a unit of time. Quests 
 ## Updating to Quests 3.2.4
 
 Updating requires that you regenerate your preferred language file in _/lang/****/strings.yml_ after backing up your old one. Failing to do so will, at the very least, break the Quests Editor for that locale.
+
+## Updating to Quests 3.7.1
+
+The "allow-quitting" config setting has been replaced with a per-quest option available under "Edit Options" in the Quests Editor. The plugin will continue to use the config.yml setting as default until you specify the per-quest option.
