@@ -13,7 +13,6 @@ This file contains all settings relating to how Quests should perform once loade
 | accept-timeout | number | How long (in seconds) a player should be able to accept/deny a quest before the prompt cancels automatically. |
 | allow-command-questing | true/false | Whether or not players are allowed to accept and manage quests via command (e.g. /quests take SomeQuest). |
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command (e.g. /quests take SomeQuest). |
-| allow-quitting | true/false | If players are permitted to quit quests after taking them. |
 | ask-confirmation | true/false | Whether or not players must type Yes/No to accept/deny a quest. | 
 | generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
