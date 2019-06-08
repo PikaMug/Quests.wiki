@@ -24,7 +24,7 @@ Run scripts during quests: [Click here](https://www.spigotmc.org/resources/deniz
 
 ## Depenizen
 
-Allows Denizen to perform Quests tasks: [Click here](http://ci.citizensnpcs.co/job/Depenizen/426/)
+Allows Denizen to perform Quests tasks: [Click here](http://ci.citizensnpcs.co/job/Depenizen/)
 
 ## GPS ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
 
@@ -70,6 +70,6 @@ Economy rewards when used with a plugin like [Fé](https://www.spigotmc.org/reso
 
 ## WorldGuard
 
-![WorldGuard](http://www.enginehub.org/img/worldguard-icon.png)
+![WorldGuard](http://enginehub.org/static/e61b1185b7936f42b4b6558b15ff736a/7e625/worldguard-icon.png)
 
 Set regions for use with Quests: [Click here](https://dev.bukkit.org/projects/worldguard/files)
