@@ -45,7 +45,7 @@ Administrator commands, which should only be granted to those you trust not to m
 | /questadmin nextstage [player] [quest] | quests.admin.nextstage | Force a player to complete current stage |
 | /questadmin setstage [player] [quest] [stage] | quests.admin.setstage | Set the current stage for a player |
 | /questadmin reset [player] | quests.admin.reset | Clear all Quests data of a player |
-| /questadmin remove [player[ [quest] | quests.admin.remove | Remove a completed quest from a player |
+| /questadmin remove [player] [quest] | quests.admin.remove | Remove a completed quest from a player |
 | /questadmin togglegui [npc id] | quests.admin.togglegui | Toggle GUI Quest Display on an NPC |
 | /questadmin reload | quests.admin.reload | Safely reload the plugin |
 | N/A | quests.admin.drop | Ability to drop the Quests Journal |
