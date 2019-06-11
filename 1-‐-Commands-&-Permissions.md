@@ -37,16 +37,16 @@ Administrator commands, which should only be granted to those you trust not to m
 | /questadmin stats [player] | quests.admin.stats | View quest statistics of a player |
 | /questadmin give [player] [quest] | quests.admin.give | Force a player to take a quest |
 | /questadmin quit [player] [quest] | quests.admin.quit | Force a player to quit a quest |
-| /questadmin points [player] | quests.admin.points | Set a player's Quest Points |
-| /questadmin takepoints [player] | quests.admin.takepoints | Take away a player's Quest Points |
-| /questadmin givepoints | quests.admin.givepoints | Add to a player's Quest Points |
-| /questadmin pointsall | quests.admin.pointsall | Set ALL players' Quest Points |
-| /questadmin finish | quests.admin.finish | Force a player to complete a quest |
-| /questadmin nextstage | quests.admin.nextstage | Force a player to complete current stage |
-| /questadmin setstage | quests.admin.setstage | Set the current stage for a player |
-| /questadmin reset | quests.admin.reset | Clear all Quests data of a player |
-| /questadmin remove | quests.admin.remove | Remove a completed quest from a player |
-| /questadmin togglegui | quests.admin.togglegui | Toggle GUI Quest Display on an NPC |
+| /questadmin points [player] [amount] | quests.admin.points | Set a player's Quest Points |
+| /questadmin takepoints [player] [amount] | quests.admin.takepoints | Take away a player's Quest Points |
+| /questadmin givepoints [player] [amount] | quests.admin.givepoints | Add to a player's Quest Points |
+| /questadmin pointsall [player] [amount] | quests.admin.pointsall | Set ALL players' Quest Points |
+| /questadmin finish [player] [quest] | quests.admin.finish | Force a player to complete a quest |
+| /questadmin nextstage [player] [quest] | quests.admin.nextstage | Force a player to complete current stage |
+| /questadmin setstage [player] [quest] [stage] | quests.admin.setstage | Set the current stage for a player |
+| /questadmin reset [player] | quests.admin.reset | Clear all Quests data of a player |
+| /questadmin remove [player[ [quest] | quests.admin.remove | Remove a completed quest from a player |
+| /questadmin togglegui [npc id] | quests.admin.togglegui | Toggle GUI Quest Display on an NPC |
 | /questadmin reload | quests.admin.reload | Safely reload the plugin |
 | N/A | quests.admin.drop | Ability to drop the Quests Journal |
 | N/A | quests.editor.editor | Ability to open Quests Editor |
