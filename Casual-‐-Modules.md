@@ -29,7 +29,7 @@ Adds a "Kill CustomMobs" objective.
 
 Adds "Finish dungeon", "Get reward item", "Get reward level", "Get reward money", and "Kill dungeon mob" objectives.
 
-* Quests 3.6.0 and above: [Click here](www.spigotmc.org)
+* Quests 3.6.0 and above: [Click here](https://www.spigotmc.org/resources/dungeonsxl-quests-module.66703/)
 
 ## Magic
 
