@@ -22,9 +22,13 @@ Open books from NPCs: [Click here](https://www.spigotmc.org/resources/citizensbo
 
 Run scripts during quests: [Click here](https://www.spigotmc.org/resources/denizen.21039/)
 
-## Depenizen
+Also, try using Depenizen to perform Quests tasks: [Click here](http://ci.citizensnpcs.co/job/Depenizen/)
 
-Allows Denizen to perform Quests tasks: [Click here](http://ci.citizensnpcs.co/job/Depenizen/)
+## DungeonsXL
+
+![DungeonsXL](https://proxy.spigotmc.org/4a5d1482d13460b92eb86b286607e4b7fa7aab1d?url=http%3A%2F%2Ferethon.de%2Fresources%2Flogos%2FDungeonsXL.png)
+
+As of Quests 3.6.6, players may create and join groups to complete quests en masse: [Click here](https://www.spigotmc.org/resources/dungeonsxl.9488/)
 
 ## GPS ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
 
