@@ -1,8 +1,11 @@
 **Alert:** This information is intended for developers. Learn how to use Java first!
 
-Quests provide a simple API to create custom requirements, rewards, and objectives. To begin, make sure you are compiling against version 3.6.0 or above.
+Quests provides a simple API to create custom requirements, rewards, and objectives. To begin, make sure you are compiling against version 3.6.0 or above. Once you've finished following this guide, use the /Quests/modules folder as the home for your finished and compiled jar. If distributing your module, make sure to inform the end user of the correct folder location.
 
-For older versions of Quests, you must first choose one of the libraries specific to the custom module you wish to create. There are 3 **legacy** libraries available for download:
+<details>
+ <summary>Click here for legacy information</summary>
+
+For older versions of Quests, you must compile against a separate library specific to the custom module you wish to create. There are 3 **legacy** libraries available for download:
 
 * [Custom Requirements](https://www.dropbox.com/s/ilxsdchsznsj4iq/CustomRequirement.jar?dl=0) [3.5.9 and below]
 * [Custom Rewards](https://www.dropbox.com/s/q7b0cuxqix7erzs/CustomReward.jar?dl=0) [3.5.9 and below]
@@ -10,7 +13,8 @@ For older versions of Quests, you must first choose one of the libraries specifi
   * [Custom Objectives 2](https://www.dropbox.com/s/m08kwsoh1wu9hqs/CustomObjective2.jar?dl=0) [Quests 2.0.0 to 3.2.6]
   * [Custom Objectives](https://www.dropbox.com/s/kfpa11ogz8rsajw/CustomObjective.jar?dl=0) [Quests 1.9.0 and below]
 
-Once you've finished following this guide, use the /Quests/modules folder as the home for your finished and compiled jar. If you're building against one the legacy libraries, proceed to view the legacy documentation [here](http://web.archive.org/web/20140908183254/http://blackvein.net/api.html).
+Click here to view the legacy documentation [here](http://web.archive.org/web/20140908183254/http://blackvein.net/api.html).
+</details>
 
 ### Requirements API
 
