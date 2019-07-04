@@ -88,8 +88,8 @@ This file consists of every single quest available. Although this file can be ed
 | permissions | list | Permissions needed to be able to begin the quest. May not work with SuperPerms. |
 | quests | list | Quests that must have been already completed to take the quest. |
 | quest-blocks | list | Quests that, once completed, disable the player's ability to take the quest. |
-| mcmmo-skills | list | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to check in order to launch the quest.
-| mcmmo-amounts | number | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). Amount of levels required.
+| mcmmo-skills | list | Requires [mcMMO Classic](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to check in order to launch the quest.
+| mcmmo-amounts | number | Requires [mcMMO Classic](http://www.spigotmc.org/resources/mcmmo.2445/). Amount of levels required.
 | heroes-primary-class | string | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/). Primary Heroes class needed to accept the quest. |
 | heroes-secondary-class | string | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/). Secondary Heroes class needed to accept the quest. |
 | fail-requirement-message | string | Message to send to the player if the requirements are not met. This is necessary if a quest has any requirements. |
@@ -162,6 +162,6 @@ This file consists of every single quest available. Although this file can be ed
 | commands | list | List of commands to be executed by the server (You may use "\<player\>" to refer to the player who completed the quest; e.g. "money give \<player\> 20") |
 | permissions | list | List of permissions to be given to the player. The server must have a permissions plugin installed - SuperPerms will NOT work. |
 | phat-loots | list | Requires [PhatLoots](http://dev.bukkit.org/bukkit-plugins/phatloots/). Names of PhatLoots that the quester must loot. |
-| mcmmo-skills | list | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to level up. For example, "Acrobatics", "Mining", or "All" to level all skills. |
-| mcmmo-levels | number | Requires [mcMMO](http://www.spigotmc.org/resources/mcmmo.2445/). Amount of levels to level up. |
+| mcmmo-skills | list | Requires [mcMMO Classic](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to level up. For example, "Acrobatics", "Mining", or "All" to level all skills. |
+| mcmmo-levels | number | Requires [mcMMO Classic](http://www.spigotmc.org/resources/mcmmo.2445/). Amount of levels to level up. |
 </details>
