@@ -56,15 +56,17 @@ As of Quests 3.6.0, players may create and join parties to complete quests en ma
 
 ## PhatLoots
 
-![PhatLoots](http://codisimus.com/images/plugin-banner-phatloots.jpg)
+![PhatLoots](https://proxy.spigotmc.org/c4dbb6f3c27954aab42857d6ec2228fa0aa8b1fe?url=https%3A%2F%2Fi.imgur.com%2FyHiPJFh.png)
 
-Loot chest rewards: [Click here](http://codisimus.com/phatloots)
-
+Loot chest rewards:
+* MC 1.12 or older: [Click here](http://codisimus.com/phatloots)
+* MC 1.13 or newer: [Click here](https://www.spigotmc.org/resources/phatloots-official-continuation-loot-tables-conditions-mob-drops-1-13-1-14.68925/)
+ 
 ## PlaceholderAPI
 
 ![PAPI](https://www.spigotmc.org/attachments/logo2-png.323867/)
 
-Replace string variables via language files: [Click here](https://www.spigotmc.org/resources/placeholderapi.6245/)
+Use PAPI string variables in Quests language files: [Click here](https://www.spigotmc.org/resources/placeholderapi.6245/)
 
 ## Vault
 
