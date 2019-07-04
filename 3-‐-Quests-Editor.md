@@ -22,9 +22,14 @@ After you've chosen a valid name, this screen will appear:
 | 5 | - | Set Block start | Must step on this block to start quest |
 | 6 | - | Set Region | Must enter this WorldGuard region to start quest |
 | 7 | - | Set initial Action | Quests action to run at start of quest |
-| 8 | - | S
 | 8 | - | Set GUI Item display | Use NPC GUI to start quest instead of chat |
-| 8 | - | Set GUI Item display | Use NPC GUI to start quest instead of chat |et GUI Item display | Use NPC GUI to start quest instead of chat |
+| 9 | - | Edit Requirements | Change what a player needs to take your quest |
+| 10 | - | Edit Planner | Change the time(s) that your quest is available |
+| 11 | - | Edit Stages | Change what objectives your quest consists of |
+| 12 | - | Edit Rewards | Change what a player gets for taking your quest |
+| 13 | - | Edit Options | Change settings purely specific to your quest |
+| 14 | - | Save | Finish working on your quest |
+| 15 | - | Exit | Discard all work on your quest |
 </details>
 
 That's a lot of choices! For now, let's address those in RED. These are required for each and every quest you make. Enter '2' and then input the first thing you'd like the player to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
@@ -42,6 +47,30 @@ This is because all quests must contain at least one stage. So, let's create one
 This screen will show all stages for your quest. Enter '1' to proceed.
 
 ![StageEditor](https://i.imgur.com/aUeb4JQ.png)
+
+<details>
+ <summary>Click here to see the breakdown.</summary>
+
+| # | - | Choice | Description |
+|---|---|--------|-------------|
+| 1 | - | Blocks | Includes objectives to break, place, damage, cut (with shears), or use blocks |
+| 2 | - | Items | Includes objectives to craft, smelt, or enchant items |
+| 3 | - | NPCs | Includes objectives to deliver items to, talk to, or kill NPCs |
+| 4 | - | Mobs | Includes objectives to kill or tame mobs, catch fish, or shear sheep |
+| 5 | - | Kill players | Objective to kill an amount of players |
+| 6 | - | Reach objectives | Objective to travel to a specific radius of world coordinates |
+| 7 | - | Password | Objective to enter a specific string in chat |
+| 8 | - | Set GUI Item display | Objective from an installed [custom module](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Modules) |
+| 9 | - | Actions | After setting at least one objective, run an [action](https://github.com/PikaMug/Quests/wiki/Beginner-%E2%80%90-Action-Editor) at the start, end, or during the stage |
+| 10 | - | Delay | Number of seconds before the stage may begin |
+| 11 | - | Delay message | After setting a delay, show a message to the player once the delay starts |
+| 12 | - | Denizen script | Run a script if Denizen is installed |
+| 13 | - | Start message | Show a message to the player once the stage begins |
+| 14 | - | Complete message | Show a message to the player once the stage ends |
+| 15 | - | Objective display override | Override the message shown to the player about what their objective is |
+| 16 | - | Delete Stage | Discard all work on your stage |
+| 17 | - | Done | Finish working on your stage |
+</details>
 
 Behold the magic of Quests! There are so many different objectives to choose from that the possibilities seem endless! Let's try a basic quest to break some blocks. Enter '1' to continue to the Blocks menu, then '1' again to select Break blocks.
 
