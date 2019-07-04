@@ -10,7 +10,24 @@ After you've chosen a valid name, this screen will appear:
 
 ![CreateQuest](https://i.imgur.com/HeG9w9K.png)
 
-That's a lot of choices! For now, let's address those in RED. These are required for each and every quest you make. Enter '2' and the input the first thing you'd like the player to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
+<details>
+ <summary>Click here to see the breakdown.</summary>
+
+| # | - | Choice | Description |
+|---|---|--------|-------------|
+| 1 | - | Set name | Change the name of your quest |
+| 2 | - | Set ask message | Shown to player when accepting quest |
+| 3 | - | Set finish message | Shown to player after completing quest |
+| 4 | - | Set NPC start | Must speak to this Citizens NPC to start quest |
+| 5 | - | Set Block start | Must step on this block to start quest |
+| 6 | - | Set Region | Must enter this WorldGuard region to start quest |
+| 7 | - | Set initial Action | Quests action to run at start of quest |
+| 8 | - | S
+| 8 | - | Set GUI Item display | Use NPC GUI to start quest instead of chat |
+| 8 | - | Set GUI Item display | Use NPC GUI to start quest instead of chat |et GUI Item display | Use NPC GUI to start quest instead of chat |
+</details>
+
+That's a lot of choices! For now, let's address those in RED. These are required for each and every quest you make. Enter '2' and then input the first thing you'd like the player to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
 
 **Pro-tip:** If you have [Citizens 2](https://www.spigotmc.org/resources/citizens.13811/) installed for NPCs, you may enter '4' to select an NPC that you'd like to hand out the quest.
 
