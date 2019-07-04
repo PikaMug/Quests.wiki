@@ -3,7 +3,7 @@ Quests's three main commands are **/quests**, **/quest**, and **/questadmin**. T
 
 ## Player Commands
 
-Below is a chart which describes each command and its associated permission. Please note that the subcommands can change if you [select another plugin language](https://github.com/FlyingPikachu/Quests/wiki/Translations), but permissions will remain the same.
+Below is a chart which describes each command and its associated permission. Note that the subcommands can change if you [select another plugin language](https://github.com/FlyingPikachu/Quests/wiki/Translations), but permissions will remain the same.
 
 | Command | Permission | Description |
 |--------------|-------------|-------------|
@@ -19,7 +19,7 @@ Below is a chart which describes each command and its associated permission. Ple
 | /quest | quests.quest | View current quest objectives |
 | /quest [quest] | quests.questinfo | View information about a quest |
 
-**Pro-tip:** By default, you can use **/qs** and **/q** in place of **/quests** and **/quest**, respectively!
+**Pro-tip:** By default, you can also use **/qs** and **/q** in place of **/quests** and **/quest**, respectively!
 
 <details>
  <summary>Click here to see what happens when you run /quests</summary>
@@ -58,7 +58,7 @@ Administrator commands, which should only be granted to those you trust not to m
 | N/A | quests.actions.edit | Ability to edit existing actions |
 | N/A | quests.actions.delete | Ability to delete existing actions |
 
-**Pro-tip:** The _quests.admin.*_, _quests.editor.*_ and _quests.actions.* can be used to encompass all admin, Quests Editor, and Action Editor permissions, respectively! You can also use **/qa** instead of **/questadmin**!
+**Pro-tip:** The _quests.admin.*_, _quests.editor.*_ and _quests.actions.*_ can be used to encompass all admin, Quests Editor, and Action Editor permissions, respectively! By default, you can also use **/qa** instead of **/questadmin**!
 
 <details>
  <summary>Click here to see what happens when you run /questadmin</summary>
