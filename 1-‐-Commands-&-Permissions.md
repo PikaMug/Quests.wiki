@@ -24,7 +24,7 @@ Below is a chart which describes each command and its associated permission. Ple
 <details>
  <summary>Click here to see what happens when you run /quests</summary>
 
-![quests](https://i.imgur.com/90t9p16.png)
+![quests](https://i.imgur.com/Y0b098w.png)
 </details>
 
 ## Administrator Commands
@@ -63,7 +63,7 @@ Administrator commands, which should only be granted to those you trust not to m
 <details>
  <summary>Click here to see what happens when you run /questadmin</summary>
 
-![questadmin](https://i.imgur.com/qxP03y9.png)
+![questadmin](https://i.imgur.com/iQko2bG.png)
 </details>
 
 ## Legacy Permissions
