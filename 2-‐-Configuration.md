@@ -19,12 +19,12 @@ This file contains all settings relating to how Quests should perform once loade
 | kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
 | language | string | Which file from the /lang/ folder will be used. For example, a value of "FR-fr" will result in "/lang/FR-fr/strings.yml" being loaded. |
 | max-quests | number | Maximum number of quests a given player can have at any time. |
-| npc-effects | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
-| npc-effects | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
-| npc-effects | string | The particle effect to be played (ex. note, enchant, crit, spell, portal). |
+| npc-effects.enabled | true/false | Whether to enable particle effts. Note that the client must have particles enabled. |
+| npc-effects.new-quest | string | The particle effect to be played for a new quest (ex. note, enchant, crit, spell, portal). |
+| npc-effects.redo-quest | string | The particle effect to be played for a repeatable quest (ex. note, enchant, crit, spell, portal). |
 | show-requirements | true/false | Allow players to see requirements for quests. |
 | show-titles | true/false | Display titles to players when accepting and completing quests. |
-| translate-items | true/false | Translate item name to client's game language. |
+| translate-names | true/false | Translate item name to client's game language. |
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
 | use-compass | true/false | Let compass to point to stage objectives like NPC location.
 
