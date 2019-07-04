@@ -1,5 +1,3 @@
-**NOTE:** Quests 3.7.0 has renamed the Event Editor to "Action Editor" and images contained within this article have not yet been updated.
-
 Similar to how all quests have stages, they can also optionally have actions. An action is something that happens during a quest, but is typically cosmetic and doesn't inherently progress the quest. For example, causing a player to lose hunger or get struck by lightning are considered actions.
 
 To make an action, run **/quests actions** in-game (it is not currently accessible from the console). You will be greeted with the following:
