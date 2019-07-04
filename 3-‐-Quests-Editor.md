@@ -68,7 +68,7 @@ This screen will show all stages for your quest. Enter '1' to proceed.
 | 13 | - | Start message | Show a message to the player once the stage begins |
 | 14 | - | Complete message | Show a message to the player once the stage ends |
 | 15 | - | Objective display override | Override the message shown to the player about what their objective is |
-| 16 | - | Delete Stage | Discard all work on your stage |
+| 16 | - | Delete Stage | Permanently remove this stage |
 | 17 | - | Done | Finish working on your stage |
 </details>
 
