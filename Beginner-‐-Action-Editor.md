@@ -12,7 +12,7 @@ After you've chosen a valid name, this screen will appear:
 
 ![CreateAction](https://i.imgur.com/urumjiq.png)
 
-That's a lot of options! So many, in fact, you'll have to scroll up/down to see them all. For now, enter '9' to setup an action which will force thunder across a world for a while.
+For now, enter '5' for the Weather menu, then '2' to set up an action which will force thunder across a world for a while.
 
 ![ThunderPrompt](https://i.imgur.com/aTSSeRT.png)
 
