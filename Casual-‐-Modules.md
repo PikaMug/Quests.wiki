@@ -11,7 +11,7 @@ Module jars must be placed in the _Quests/modules_ folder, while the target plug
 
 Adds a "Kill Boss" objective. Requires Boss 3.1.0 or greater.
 
-*Quests 3.6.0 and above: [Click here](https://www.spigotmc.org/resources/boss-quests-module.66973/)
+* Quests 3.6.0 and above: [Click here](https://www.spigotmc.org/resources/boss-quests-module.66973/)
 
 ## CustomMobs
 
