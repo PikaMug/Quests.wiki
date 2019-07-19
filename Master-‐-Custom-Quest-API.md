@@ -219,7 +219,7 @@ public class DropItemObjective extends CustomObjective {
     Quests qp = (Quests)Bukkit.getServer().getPluginManager().getPlugin("Quests");
 
     // Construct the objective
-	public DropItemObjective() {
+    public DropItemObjective() {
         this.setName("Drop Item Objective");
         this.setAuthor("Jane Doe");
         this.setShowCount(true);
