@@ -45,7 +45,9 @@ Link with various Magic spells and tasks.
 
 ![mcMMO Overhaul](https://i.imgur.com/eUuBrGR.png)
 
-Adds "Skill" reward and requirement. For the free mcMMO Classic, use [this dependency](https://github.com/PikaMug/Quests/wiki/Beginner-%E2%80%90-Dependencies#mcmmo-classic) instead.
+Adds "Skill" reward and requirement.
+
+**NOTE:** For the free mcMMO Classic, use [this dependency](https://github.com/PikaMug/Quests/wiki/Beginner-%E2%80%90-Dependencies#mcmmo-classic) instead.
 
 * Quests 2.1.0 and above: [Click here](https://www.spigotmc.org/resources/mcmmo-overhaul-quests-module.69548/)
 
