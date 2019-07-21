@@ -48,7 +48,7 @@ Give experience rewards or require class: [Click here](https://www.spigotmc.org/
 
 Reward or require skill levels: [Click here](https://www.spigotmc.org/resources/official-mcmmo-classic.2445/)
 
-**NOTE:** For the premium mcMMO Overhaul, use this module instead.
+**NOTE:** For the premium mcMMO Overhaul, use [this module](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Modules#mcmmo-overhaul) instead.
 
 ## Parties ![(Recommended)](https://gold-star-services.com/images/layout01/favicon.ico)
 
