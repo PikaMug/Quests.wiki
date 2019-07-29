@@ -1,6 +1,6 @@
 **Warning:** This information is intended for advanced users. Proceed with caution!
 
-When you create and save a quest, Quests remembers this in one of two ways: as a List or as an ItemStack. Although it is not recommended to edit quests.yml manually, this information may be useful for rare situations such as fixing a broken file or [updating from older versions of Quests](https://github.com/FlyingPikachu/Quests/wiki/Ye-Ol'-Legacy-Documentation).
+When you create and save a quest, Quests remembers this in one of two ways: as a List or as an ItemStack. Although it is not recommended to edit quests.yml manually, this information may be useful for rare situations such as fixing a broken file or [updating from older versions of Quests](https://github.com/PikaMug/Quests/wiki/Ye-Ol'-Legacy-Documentation).
 
 If you are ever unsure about whether or not your edits are correct, or you receive errors on startup, try using an online YAML parser to check your quests file. One such parser can be found [here](http://yaml-online-parser.appspot.com/).
 
