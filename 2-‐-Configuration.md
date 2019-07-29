@@ -6,7 +6,7 @@ When Quests is first run, configuration files will be created in the /plugins/Qu
 
 This file contains all settings relating to how Quests should perform once loaded. As such, changes made to this file must be configured and saved _before_ the server is started.
 
-[Click here to view the default config.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/config.yml)
+[Click here to view the default config.yml file.](https://github.com/PikaMug/Quests/blob/master/src/main/resources/config.yml)
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
@@ -32,11 +32,11 @@ This file contains all settings relating to how Quests should perform once loade
 
 This file stores which NPCs are to display GUIs to players and will be empty if no GUIs have been set. Don't edit this file unless you know what you're doing.
 
-## events.yml
+## actions.yml
 
-This file holds custom events which execute certain tasks and effects. Except for the included examples, events are created prior to use in a Quest. This is best accomplished with the _/quests events_ command.
+This file holds custom actions which execute certain tasks and effects. Except for the included examples, actions are created prior to use in a Quest. This is best accomplished with the _/quests actions_ command.
 
-[Click here to view the default events.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/events.yml)
+[Click here to view the default actions.yml file.](https://github.com/PikaMug/Quests/blob/master/src/main/resources/events.yml)
 
 <details>
  <summary>Click here to see the advanced breakdown.</summary>
@@ -57,7 +57,7 @@ This file holds custom events which execute certain tasks and effects. Except fo
 
 This file consists of every single quest available. Although this file can be edited manually, it is recommended to use the _/quests editor_ command. Regardless, changes will not appear on the server until a _/questadmin reload_ is input.
 
-[Click here to view the default quests.yml file.](https://github.com/FlyingPikachu/Quests/blob/master/src/main/resources/quests.yml)
+[Click here to view the default quests.yml file.](https://github.com/PikaMug/Quests/blob/master/src/main/resources/quests.yml)
 
 <details>
  <summary>Click here to see the advanced breakdown.</summary>
