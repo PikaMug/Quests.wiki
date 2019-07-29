@@ -2,7 +2,7 @@
 
 ## Set up an IDE
 
-If you would like to [submit a Pull request (PR)](https://github.com/FlyingPikachu/Quests/pulls) without the use of Github's online tools, or would just like to change some aspects of the plugin for yourself, the best way to do so is to compile the plugin locally on your own machine.
+If you would like to [submit a Pull request (PR)](https://github.com/PikaMug/Quests/pulls) without the use of Github's online tools, or would just like to change some aspects of the plugin for yourself, the best way to do so is to compile the plugin locally on your own machine.
 
 Although this can be accomplished in several programs, this guide will proceed using the popular Eclipse IDE _for Java Developers_. Get it from their official website at [https://www.eclipse.org/downloads/packages/](https://www.eclipse.org/downloads/packages/)
 
