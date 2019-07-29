@@ -14,7 +14,7 @@ Finally, you may also wish to update Quests/lang/en.yml with the new phrases whi
 
 New language strings will now sometimes be added to a new file in the same folder as your language file when you update Quests. This file will be named similarly to your current file, but with "_new" appended at the end of the name (for example, "en_new.yml" or "fr_new.yml"). Simply copy the strings from this new file into your current one.
 
-**Pro-tip:** For more information on editing your language file, [view the guide](https://github.com/FlyingPikachu/Quests/wiki/Casual-%E2%80%90-Translations).
+**Pro-tip:** For more information on editing your language file, [view the guide](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Translations).
 
 ## Updating to Quests 2.3.4
 
