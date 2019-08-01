@@ -19,7 +19,7 @@ break-block-durability:
 
 The name can be nearly any Material name from [this page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html), except for a select few. For example, prior to MC 1.13, WOOD_DOOR would not work as it refers to the item, not the block (use WOOD**EN**_DOOR for this). Note that using a quests.yml made during MC 1.12 or earlier may require updating item names. For example, WOOD_DOOR was changed to OAK_DOOR for MC 1.13. You can see the full list of name changes [here](https://minecraft.gamepedia.com/1.13/Flattening#Block_and_Item_IDs).
 
-The amount simply refers to the number of blocks and the durability determines which variation of the block is affected (in this case, a data value of '1' indicates Granite rather than Stone, which would be '0').
+The amount simply refers to the number of blocks and the durability determines which variation of the block is affected (in this case, a data value of '1' indicates Granite rather than Stone, which would be '0'). Durability is unused on MC 1.13 and above.
 
 Such lists are also used for mob and location data, among other things.
 
