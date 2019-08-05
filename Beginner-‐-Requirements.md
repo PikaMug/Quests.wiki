@@ -1,6 +1,6 @@
-Once you've familiarized yourself with the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), you may be wondering about the 'Edit Requirements' selection. This sub-menu contains prizes your player would receive upon completing the quest:
+Once you've familiarized yourself with the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), you may be wondering about the 'Edit Requirements' selection. This sub-menu contains prerequisites your player would need to have before accepting the quest:
 
-![Rewards](https://i.imgur.com/ROQfn8q.png)
+![Requirements](https://i.imgur.com/ROQfn8q.png)
 
 <details>
  <summary>Click here to see the breakdown.</summary>
