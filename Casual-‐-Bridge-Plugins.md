@@ -1,3 +1,5 @@
+**Notice:** This information is intended for intermediate users. Read carefully!
+
 Plenty of other plugins available on [Spigot](https://www.spigotmc.org/) natively depend on Quests. However, sometimes it is easier or more beneficial for a developer to make a third, "in-between" plugin to link something else to Quests. Below is a list of dedicated bridge plugins which do just that.
 
 ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif) = May require purchase of premium resource (whether that be a dependency or the bridge plugin itself)
