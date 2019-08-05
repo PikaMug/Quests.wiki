@@ -6,19 +6,19 @@ Quests can link with many other plugins available on [Spigot](https://www.spigot
 
 ## Citizens ![(Recommended)](https://gold-star-services.com/images/layout01/favicon.ico)
 
-![Citizens](https://proxy.spigotmc.org/cd43924aef16d886bcb2341738d3f9b3e6388d41?url=http%3A%2F%2Fwiki.citizensnpcs.co%2Fimages%2F1%2F1b%2FWordmark.png)
+![Citizens](https://wiki.citizensnpcs.co/images/1/1b/Wordmark.png)
 
 Version 2.0.10 or higher for NPCs: [Click here](https://www.spigotmc.org/resources/citizens.13811/)
 
 ## CitizensBooks
 
-![CitizensBooks](https://www.spigotmc.org/data/resource_icons/37/37465.jpg?1489066819)
+![CitizensBooks](https://www.spigotmc.org/data/resource_icons/37/37465.jpg)
 
 Open books from NPCs: [Click here](https://www.spigotmc.org/resources/citizensbooks.37465/)
 
 ## Denizen
 
-![Denizen](https://proxy.spigotmc.org/7d8aa87ed02bef63b36bc22a189dd6ddc120f544?url=https%3A%2F%2Fi.alexgoodwin.media%2Fi%2Fmisc%2Fe539a9.png)
+![Denizen](https://i.alexgoodwin.media/i/misc/e539a9.png)
 
 Run scripts during quests: [Click here](https://www.spigotmc.org/resources/denizen.21039/)
 
