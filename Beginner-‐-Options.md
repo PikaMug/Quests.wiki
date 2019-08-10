@@ -12,7 +12,7 @@ Once you've familiarized yourself with the [Quests Editor](https://github.com/Pi
 | 3 | - | Done | Finish working on your quest options |
 </details>
 
-These options apply _per-quest_, and are different than the settings in config.yml which apply to _all_ quests. Quest options are relatively new and may see further expansion in the future.
+These options apply _per-quest_, and are different than the settings in [config.yml](https://github.com/PikaMug/Quests/wiki/2-%E2%80%90-Configuration#configyml) which apply to _all_ quests. Quest options are relatively new and may see further expansion in the future.
 
 For **Multiplayer** progress sharing, the different levels perform as follows:
 1. Everything (default): constantly share progress. If one player breaks a block, all players break a block.
