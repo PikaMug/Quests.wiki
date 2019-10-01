@@ -198,8 +198,8 @@ public class ExperienceObjective extends CustomObjective implements Listener {
     }
 }
 ```
-
-Here is a second example which requires the player to drop a certain number of a certain type of item:
+<details>
+ <summary>Click for Example 2 - Require the player to drop a certain number of a certain type of item.</summary>
 
 ```java
 package xyz.janedoe;
@@ -251,6 +251,47 @@ public class DropItemObjective extends CustomObjective {
     }
 }
 ```
+</details>
+
+<details>
+ <summary>Click for Example 3 - Allow player to break ANY block rather than a specific one.</summary>
+
+```java
+package xyz.janedoe;
+
+import org.bukkit.Bukkit;
+import org.bukkit.entity.Player;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.EventPriority;
+import org.bukkit.event.block.BlockBreakEvent;
+
+import me.blackvein.quests.CustomObjective;
+import me.blackvein.quests.Quest;
+import me.blackvein.quests.Quests;
+
+public class AnyBreakBlockObjective extends CustomObjective {
+	private static Quests quests = (Quests) Bukkit.getServer().getPluginManager().getPlugin("Quests");
+	
+	public AnyBreakBlockObjective() {
+		setName("Break Blocks Objective");
+		setAuthor("Jane Doe");
+		setShowCount(true);
+		addStringPrompt("Obj Name", "Set a name for the objective", "Break ANY block");
+		setCountPrompt("Set the amount of blocks to break");
+		setDisplay("%Obj Name%: %count%");
+	}
+	
+	@EventHandler(priority = EventPriority.LOW)
+	public void onBlockBreak(BlockBreakEvent event) {
+		Player player = event.getPlayer();
+		for (Quest q : quests.getQuester(player.getUniqueId()).getCurrentQuests().keySet()) {
+			incrementObjective(player, this, 1, q);
+			return;
+		}
+	}
+}
+```
+</details>
 
 In the constructor of your class, you may use any of the following methods:
 
