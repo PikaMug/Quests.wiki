@@ -48,11 +48,11 @@ Administrator commands, which should only be granted to those you trust not to m
 | /questadmin remove [player] [quest] | quests.admin.remove | Remove a completed quest from a player |
 | /questadmin reload | quests.admin.reload | Safely reload the plugin |
 | N/A | quests.admin.drop | Ability to drop the Quests Journal |
-| N/A | quests.editor.editor | Ability to open Quests Editor |
+| /quests editor | quests.editor.editor | Ability to open Quests Editor |
 | N/A | quests.editor.create | Ability to create new quests |
 | N/A | quests.editor.edit | Ability to edit existing quests |
 | N/A | quests.editor.delete | Ability to delete existing quests |
-| N/A | quests.actions.editor | Ability to open Action Editor |
+| /quests actions | quests.actions.editor | Ability to open Action Editor |
 | N/A | quests.actions.create | Ability to create new actions |
 | N/A | quests.actions.edit | Ability to edit existing actions |
 | N/A | quests.actions.delete | Ability to delete existing actions |
