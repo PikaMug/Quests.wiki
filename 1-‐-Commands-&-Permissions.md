@@ -46,7 +46,6 @@ Administrator commands, which should only be granted to those you trust not to m
 | /questadmin setstage [player] [quest] [stage] | quests.admin.setstage | Set the current stage for a player |
 | /questadmin reset [player] | quests.admin.reset | Clear all Quests data of a player |
 | /questadmin remove [player] [quest] | quests.admin.remove | Remove a completed quest from a player |
-| /questadmin togglegui [npc id] | quests.admin.togglegui | _(Removed in Quests 3.8.0)_ Toggle GUI Quest Display on an NPC |
 | /questadmin reload | quests.admin.reload | Safely reload the plugin |
 | N/A | quests.admin.drop | Ability to drop the Quests Journal |
 | N/A | quests.editor.editor | Ability to open Quests Editor |
@@ -65,6 +64,14 @@ Administrator commands, which should only be granted to those you trust not to m
 
 ![questadmin](https://i.imgur.com/iQko2bG.png)
 </details>
+
+## Legacy Commands
+
+The following commands have either been removed from or altered within Quests:
+
+| Command | Permission | Description |
+|--------------|-------------|-------------|
+| /questadmin togglegui [npc id] | quests.admin.togglegui | Toggle GUI Quest Display on an NPC _(Removed in Quests 3.8.0)_ |
 
 ## Legacy Permissions
 
