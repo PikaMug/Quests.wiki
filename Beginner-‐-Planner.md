@@ -9,7 +9,7 @@ Once you've familiarized yourself with the [Quests Editor](https://github.com/Pi
 |---|---|--------|-------------|
 | 1 | - | Set start date | Time the quest should become available |
 | 2 | - | Set end date | Time the quest should cease to be available |
-| 3 | - | Set repeat cycle | Lnegth until quest is available again |
+| 3 | - | Set repeat cycle | Length until quest is available again |
 | 4 | - | Set player cooldown | Length to wait after completing quest |
 | 5 | - | Done | Finish working on your quest planner |
 </details>
