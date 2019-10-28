@@ -49,6 +49,14 @@ Adds "Skill" reward and requirement. For the free mcMMO Classic, use [this depen
 
 * Quests 2.1.0 and above: [Click here](https://www.spigotmc.org/resources/mcmmo-overhaul-quests-module.69548/)
 
+## MobArena
+
+![MobArena](https://www.spigotmc.org/attachments/banner-png.199082/)
+
+Adds "Kill mobs", "Finish wave", and "Complete arena" objectives.
+
+* Quests 3.6.0 and above: [Click here](https://www.spigotmc.org/resources/mobarena-quests-module.72355/)
+
 ## MythicMobs
 
 ![MythicMobs](https://proxy.spigotmc.org/6a78b6919b49e5f3e4d2cd4cf82527c3b65a5e44?url=http%3A%2F%2Fi.imgur.com%2Fzlwo10L.png)
