@@ -14,16 +14,16 @@ This file contains all settings relating to how Quests should perform once loade
 | allow-command-questing | true/false | Whether or not players are allowed to accept and manage quests via command (e.g. /quests take SomeQuest). |
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command (e.g. /quests take SomeQuest). |
 | ask-confirmation | true/false | Whether or not players must type Yes/No to accept/deny a quest. | 
-| generate-files-on-join | true/false | Generate a player data files when that player first joins the server or only when they he/she first uses Quests. |
+| generate-files-on-join | true/false | Either generate a player data file when that player first joins the server or only when they first use Quests. |
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
 | kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
 | language | string | Which file from the /lang/ folder will be used. For example, a value of "FR-fr" will result in "/lang/FR-fr/strings.yml" being loaded. |
 | max-quests | number | Maximum number of quests a given player can have at any time. |
-| npc-effects.enabled | true/false | Whether to enable particle effts. Note that the client must have particles enabled. |
+| npc-effects.enabled | true/false | Whether to enable particle effects. Note that the client must have particles enabled. |
 | npc-effects.new-quest | string | The particle effect to be played for a new quest (ex. note, enchant, crit, spell, portal). |
 | npc-effects.redo-quest | string | The particle effect to be played for a repeatable quest (ex. note, enchant, crit, spell, portal). |
 | show-requirements | true/false | Allow players to see requirements for quests. |
-| show-titles | true/false | Display titles to players when accepting and completing quests. |
+| show-titles | true/false | Display titles to players when accepting/completing quests. |
 | translate-names | true/false | Translate item name to client's game language. |
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
 | use-compass | true/false | Let compass to point to stage objectives like NPC location.
