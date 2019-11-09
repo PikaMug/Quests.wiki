@@ -22,7 +22,7 @@ This file contains all settings relating to how Quests should perform once loade
 | npc-effects.enabled | true/false | Whether to enable particle effects. Note that the client must have particles enabled. |
 | npc-effects.new-quest | string | The particle effect to be played for a new quest (ex. note, enchant, crit, spell, portal). |
 | npc-effects.redo-quest | string | The particle effect to be played for a repeatable quest (ex. note, enchant, crit, spell, portal). |
-| show-requirements | true/false | Allow players to see requirements for quests. |
+| show-requirements | true/false | Allow players to see requirements in /quest [quest] |
 | show-titles | true/false | Display titles to players when accepting/completing quests. |
 | translate-names | true/false | Translate item name to client's game language. |
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
