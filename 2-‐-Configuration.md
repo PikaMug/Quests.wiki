@@ -24,6 +24,7 @@ This file contains all settings relating to how Quests should perform once loade
 | npc-effects.redo-quest | string | The particle effect to be played for a repeatable quest (ex. note, enchant, crit, spell, portal). |
 | show-requirements | true/false | Allow players to see requirements in /quest [quest] |
 | show-titles | true/false | Display titles to players when accepting/completing quests. |
+| strict-player-movement | number | Seconds between advanced player movement tracking. |
 | translate-names | true/false | Translate item name to client's game language. |
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
 | use-compass | true/false | Let compass to point to stage objectives like NPC location.
