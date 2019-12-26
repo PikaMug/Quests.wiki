@@ -29,10 +29,6 @@ This file contains all settings relating to how Quests should perform once loade
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
 | use-compass | true/false | Let compass to point to stage objectives like NPC location.
 
-## data.yml
-
-This file stores which NPCs are to display GUIs to players and will be empty if no GUIs have been set. Don't edit this file unless you know what you're doing.
-
 ## actions.yml
 
 This file holds custom actions which execute certain tasks and effects. Except for the included examples, actions are created prior to use in a Quest. This is best accomplished with the _/quests actions_ command.
