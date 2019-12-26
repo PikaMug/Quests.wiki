@@ -80,3 +80,5 @@ items:
   - name-DIRT:amount-3:data-2:displayname-Spectacular Dirt:lore-Top notch topsoil!
 ````
 </details>
+
+Additionally, the data.yml file present in previous versions was removed as it was found to be redundant. This file stored which NPCs were to display GUIs to players and was empty if no GUIs had been set. Updating does not require action and the file can be safely deleted.
