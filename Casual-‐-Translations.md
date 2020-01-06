@@ -39,31 +39,33 @@ If you are ever unsure about whether or not your edits are correct, or you recei
 
 You may put any of the following formatting tokens into your language files.
 
-* %br% - Line break
-* %tab% - Tab character
-* %rtr% - Return carriage character
-* %bold% - Bold chat color
-* %italic% - Italic chat color
-* %underline% - Underline chat color
-* %strikethrough% - Strike-through chat color
-* %magic% - Magic (end text) chat color
-* %reset% - Reset formatting
-* %white% - White chat color
-* %black% - Black chat color
-* %aqua% - Aqua chat color
-* %darkaqua% - Dark aqua chat color
-* %blue% - Blue chat color
-* %darkblue% - Dark blue chat color
-* %gold% - Gold chat color
-* %gray% - Gray chat color
-* %darkgray% - Dark gray chat color
-* %pink% - Pink (light purple) chat color
-* %purple% - Purple (dark purple) chat color
-* %green% - Green chat color
-* %darkgreen% - Dark green chat color
-* %red% - Red chat color
-* %darkred% - Dark red chat color
-* %yellow% - Yellow chat color
+| Token | Equivalent | Description |
+|--------------|-------------|-------------|
+| %black% | §0 | Black color |
+| %darkblue% | §1 | Dark blue color |
+| %darkgreen% | §2 | Dark green color |
+| %darkaqua% | §3 | Dark aqua color |
+| %darkred% | §4 | Dark red color |
+| %purple% | §5 | Dark purple color |
+| %gold% | §6 | Gold color |
+| %gray% | §7 | Gray (silver) color |
+| %darkgray% | §8 | Dark gray color |
+| %blue% | §9 | Blue color |
+| %green% | §a | Green color
+| %aqua% | §b | Aqua color |
+| %red% | §c | Red color |
+| %pink% | §d | Light purple (pink) color |
+| %yellow% | §e | Yellow color |
+| %white% | §f | White color |
+| %magic% | §k | Obfuscated formatting |
+| %bold% | §l | **Bold** formatting |
+| %strikethrough% | §m | ~~Strikethrough~~ formatting |
+| %underline% | §n | Underline formatting |
+| %italic% | §o | _Italic_ formatting |
+| %reset% | §r | Reset to default |
+| %br% | N/A | Line break character |
+| %tab% | N/A | Tab character |
+| %rtr% | N/A | Return carriage character |
 
 ### PlaceholderAPI
 
