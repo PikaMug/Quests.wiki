@@ -51,8 +51,8 @@ custom1:
       cooldown: 3600
 ```
 
-The **start date** is set to December 31, 2019 at 11:00 PM EST. The **end date** is set to January 1, 2020 at midnight. This means that the quest will only be available for one hour.
+The **start date** is set to December 31, 2020 at 11:00 PM EST. The **end date** is set to January 1, 2021 at midnight. This means that the quest will only be available for one hour.
 
-Since we want to celebrate _every year_, the **repeat cycle** is set to 31536000 seconds (one calendar year). This wait time is based on the start date, so the quest will next become available on December 31, 2020, then again on the 31st of 2021, and so on. It will only be available for one hour, just like the original duration.
+Since we want to celebrate _every year_, the **repeat cycle** is set to 31536000 seconds (one calendar year). This wait time is based on the start date, so the quest will next become available on December 31, 2021, then again on the 31st of 2022, and so on. It will only be available for one hour, just like the original duration.
 
 Lastly, we set a **player cooldown** of 3600 seconds (one hour) because we do not want the player to take our quest a second time if they complete it within one hour. This ensures even the quickest players won't be able to take the quest again until next year.
