@@ -69,7 +69,7 @@ You may put any of the following formatting tokens into your language files.
 
 ### PlaceholderAPI
 
-Starting with Quests 3.2.4, [PlaceholderAPI](https://www.spigotmc.org/wiki/placeholderapi/) tokens (called "[placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)") can be used in strings which your players typically encounter. Admin strings, like those for the Quests and Event editors will not accept placeholders. The following is an example of how to customize a string with a player's name.
+Starting with Quests 3.2.4, [PlaceholderAPI](https://www.spigotmc.org/wiki/placeholderapi/) tokens (called "[placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)") can be used in strings which your players typically encounter. Admin strings, like those for the Quests and Actions editors will not accept placeholders. The following is an example of how to customize a string with a player's name.
 
 Before: `journalPutAway: "You put away your Quest Journal."`
 
