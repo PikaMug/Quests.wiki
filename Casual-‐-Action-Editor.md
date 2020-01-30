@@ -42,11 +42,7 @@ Enter all the appropriate prompt numbers for 'Done' until you've saved your acti
 
 ![Save](https://i.imgur.com/YIoIarQ.png)
 
-Nice job! Unlike the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), there is no need to reload the plugin. Exit the Action Editor and consider linking your event to a quest in order to use it. To run your event the moment a player takes your quest, see option 7 in the Quests Editor:
-
-![CreateQuest](https://i.imgur.com/D2cYtCU.png)
-
-Alternatively, go to the 'Edit Stages' menu and, after setting at least one objective, select option 9 to run the action before, during, or after the stage:
+Nice job! Unlike the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), there is no need to reload the plugin. Exit the Action Editor and then create or edit a quest in the Quests Editor. Go to the 'Edit Stages' menu and, after setting at least one objective, select option 9 to run the action before, during, or after the stage:
 
 ![StageActions](https://i.imgur.com/NjHGiy5.png)
 
