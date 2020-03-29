@@ -36,7 +36,7 @@ Players may create and join groups to complete quests en masse: [Click here](htt
 
 Version 2.3.6 or higher for arrow guides: [Click here](https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/)
 
-## Heroes
+## Heroes ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
 
 ![Heroes](https://proxy.spigotmc.org/179bc1e95ba3ae8bd03958485e5f14b67ab9e349?url=http%3A%2F%2Fi.imgur.com%2F8jFcFVY.png)
 
