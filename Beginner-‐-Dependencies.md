@@ -1,4 +1,4 @@
-Quests can link with many other plugins available on [Spigot](https://www.spigotmc.org/). Below is a list of every plugin that can be used, along with a description of how it links. Note that each plugin is entirely optional and may be added or removed at any time.
+Quests can link with many other plugins available on [Spigot](https://www.spigotmc.org/). Below is a list of every plugin that can be used, along with a description of how it links. Note that each plugin is entirely optional and are in no way required to use Quests.
 
 ![(Recommended)](https://gold-star-services.com/images/layout01/favicon.ico) = Recommended for optimal user experience
 
