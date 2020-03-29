@@ -58,7 +58,7 @@ Administrator commands, which should only be granted to those you trust not to m
 | N/A | quests.actions.edit | Ability to edit existing actions |
 | N/A | quests.actions.delete | Ability to delete existing actions |
 
-**Pro-tip:** The _quests.admin.*_, _quests.editor.*_ and _quests.actions.*_ can be used to encompass all admin, Quests Editor, and Action Editor permissions, respectively! By default, you can also use **/qa** instead of **/questadmin**!
+**Pro-tip:** Use _quests.admin.*_, _quests.editor.*_ and _quests.actions.*_ to encompass all admin, Quests Editor, and Action Editor permissions, respectively! By default, you can also use **/qa** instead of **/questadmin**!
 
 <details>
  <summary>Click here to see what happens when you run /questadmin</summary>
