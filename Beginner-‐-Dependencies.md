@@ -28,7 +28,7 @@ Also, try using Depenizen to perform Quests tasks: [Click here](http://ci.citize
 
 ![DungeonsXL](https://proxy.spigotmc.org/4a5d1482d13460b92eb86b286607e4b7fa7aab1d?url=http%3A%2F%2Ferethon.de%2Fresources%2Flogos%2FDungeonsXL.png)
 
-As of Quests 3.6.6, players may create and join groups to complete quests en masse: [Click here](https://www.spigotmc.org/resources/dungeonsxl.9488/)
+Players may create and join groups to complete quests en masse: [Click here](https://www.spigotmc.org/resources/dungeonsxl.9488/)
 
 ## GPS ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
 
@@ -54,7 +54,7 @@ Reward or require skill levels: [Click here](https://www.spigotmc.org/resources/
 
 ![Parties](https://proxy.spigotmc.org/4ef9eeec8f47d793121bd1d316e51526b9eef9e5?url=https%3A%2F%2Fraw.githubusercontent.com%2FAlessioDP%2FParties%2Fmaster%2Flogo.png)
 
-As of Quests 3.6.0, players may create and join parties to complete quests en masse: [Click here](https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/)
+Players may create and join parties to complete quests en masse: [Click here](https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/)
 
 ## PhatLoots
 
