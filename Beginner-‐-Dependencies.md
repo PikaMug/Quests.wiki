@@ -42,8 +42,8 @@ Version 2.3.6 or higher for arrow guides: [Click here](https://www.spigotmc.org/
 
 Give experience rewards or require class: 
 
-* Free, only supports MC 1.12 or older: [Click here](https://www.spigotmc.org/resources/heroes-legacy.305/) 
-* Premium, also supports MC 1.13 or newer: [Click here](https://www.spigotmc.org/resources/%E2%9A%94-heroes-premium-%E2%9A%94.24734/)
+* Free, only officially supports MC 1.12 or older: [Click here](https://www.spigotmc.org/resources/heroes-legacy.305/) 
+* Premium, also officially supports MC 1.13 or newer: [Click here](https://www.spigotmc.org/resources/%E2%9A%94-heroes-premium-%E2%9A%94.24734/)
 
 ## mcMMO Classic
 
