@@ -40,7 +40,10 @@ Version 2.3.6 or higher for arrow guides: [Click here](https://www.spigotmc.org/
 
 ![Heroes](https://proxy.spigotmc.org/179bc1e95ba3ae8bd03958485e5f14b67ab9e349?url=http%3A%2F%2Fi.imgur.com%2F8jFcFVY.png)
 
-Give experience rewards or require class: [Click here](https://www.spigotmc.org/resources/%E2%9A%94-heroes-the-most-powerful-class-race-and-skill-rpg-plugin.24734/)
+Give experience rewards or require class: 
+
+* MC 1.12 or older: [Click here](https://www.spigotmc.org/resources/heroes-legacy.305/)
+* MC 1.13 or newer: [Click here](https://www.spigotmc.org/resources/%E2%9A%94-heroes-premium-%E2%9A%94.24734/)
 
 ## mcMMO Classic
 
