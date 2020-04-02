@@ -13,7 +13,7 @@ This file contains all settings relating to how Quests should perform once loade
 | accept-timeout | number | How long (in seconds) a player should be able to accept/deny a quest before the prompt cancels automatically. |
 | allow-command-questing | true/false | Whether or not players are allowed to accept and manage quests via command (e.g. /quests take SomeQuest). |
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command (e.g. /quests take SomeQuest). |
-| allow-pranks | true/false | Whether or not to permit [right-clicking Quests Journal on Portals](https://pastebin.com/raw/4bBqku4g).
+| allow-pranks | true/false | Whether or not to permit [clicking on Portals the Quests Journal](https://pastebin.com/raw/4bBqku4g).
 | ask-confirmation | true/false | Whether or not players must type Yes/No to accept/deny a quest. | 
 | generate-files-on-join | true/false | Either generate a player data file when that player first joins the server or only when they first use Quests. |
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
