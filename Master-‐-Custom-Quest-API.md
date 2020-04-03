@@ -34,7 +34,7 @@ public class NameRequirement extends CustomRequirement {
 	this.setAuthor("Jane Doe");
 	this.addStringPrompt("Name", "Enter value that player's name must contain in order to take the Quest", null);
 	this.addStringPrompt("Case-Sensitive", "Should the check be case-sensitive or not? (Enter \'true\' or \'false\'", null);
-	}
+    }
     
     // Test whether a player has met the requirement
     @Override
