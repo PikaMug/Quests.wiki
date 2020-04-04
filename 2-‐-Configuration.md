@@ -28,7 +28,6 @@ This file contains all settings relating to how Quests should perform once loade
 | strict-player-movement | number | Seconds between advanced player movement tracking. |
 | translate-names | true/false | Translate item name to client's game language. |
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
-| use-compass | true/false | Let compass to point to stage objectives like NPC location.
 
 ## actions.yml
 
