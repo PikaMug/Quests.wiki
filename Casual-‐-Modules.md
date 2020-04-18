@@ -66,3 +66,9 @@ Adds "Kill MythicMobs" and "MythicItem NPC Deliver" objectives, a "MythicItem" r
 * Quests 3.6.0 and above: [Click here](http://mc.hackerzlair.org:8080/job/MythicMobsQuests/)
 * Quests 3.2.7 to 3.5.9: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/a346d24545e874587c0895b30b369492978f6f81/MythicMobsQuests.jar)
 * Quests 3.2.6 and below: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/edd5df5968628c06e5670c0e2a1c19ca41a86467/MythicMobsQuests285.jar)
+
+## Didn't find what you're looking for?
+
+If you can't find a module for a particular plugin, consider [hiring a developer on SpigotMC](https://www.spigotmc.org/forums/hiring-developers.55/), or elsewhere. Just provide them a link to this page! The author of Quests is not accepting requests to create modules at this time.
+
+Quest is not sponsored by SpigotMC and has no affiliation with their hiring forum(s). Neither Quests nor its contributors hold any responsibility for the quality and/or functionality of third-party modules, regardless of origin.
