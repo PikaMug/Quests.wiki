@@ -1,6 +1,6 @@
 **Alert:** This information is intended for developers. Learn how to use Java first!
 
-Quests provides a simple API to create custom requirements, rewards, and objectives. To begin, make sure you are compiling against version 3.6.0 or above. Once you've finished following this guide, use the /Quests/modules folder as the home for your finished and compiled jar. If distributing your module, make sure to inform the end user of the correct folder location.
+Quests provides a simple API to create custom requirements, rewards, and objectives. To begin, make sure you are compiling against version 3.6.0 or above. Once you've finished following this guide, use the /Quests/modules folder as the destination for your finished and compiled jar. If distributing your module, make sure to inform the end user of the correct folder location.
 
 <details>
  <summary>Click here for legacy information</summary>
@@ -13,7 +13,7 @@ For older versions of Quests, you must compile against a separate library specif
   * [Custom Objectives 2](https://www.dropbox.com/s/m08kwsoh1wu9hqs/CustomObjective2.jar?dl=0) [Quests 2.0.0 to 3.2.6]
   * [Custom Objectives](https://www.dropbox.com/s/kfpa11ogz8rsajw/CustomObjective.jar?dl=0) [Quests 1.9.0 and below]
 
-Click here to view the legacy documentation [here](http://web.archive.org/web/20140908183254/http://blackvein.net/api.html).
+View the legacy documentation [here](http://web.archive.org/web/20140908183254/http://blackvein.net/api.html).
 </details>
 
 ### Requirements API
