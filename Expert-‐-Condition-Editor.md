@@ -1,4 +1,6 @@
-**This editor is currently UNDER DEVELOPMENT. If you would like to try it, use [the latest Jenkins build](https://ci.codemc.io/job/PikaMug/job/Quests/) at your own risk.**
+**This editor is currently UNDER DEVELOPMENT. If you would like to try it, use [the latest Jenkins build](https://ci.codemc.io/job/PikaMug/job/Quests/) at your own risk. Follow progress at https://github.com/PikaMug/Quests/projects/2**
+
+
 
 When a player is carrying out a stage of a quest, it may be desirable to force them to meet a certain criteria. For example, holding a specific item while completing objectives. To do this, a condition must be created and applied.
 
