@@ -57,6 +57,12 @@ Administrator commands, which should only be granted to those you trust not to m
 | N/A | quests.actions.create | Ability to create new actions |
 | N/A | quests.actions.edit | Ability to edit existing actions |
 | N/A | quests.actions.delete | Ability to delete existing actions |
+| /quests conditions | quests.conditions.editor | Ability to open Condition Editor |
+| N/A | quests.conditions.create | Ability to create new conditions |
+| N/A | quests.conditions.edit | Ability to edit existing conditions |
+| N/A | quests.conditions.delete | Ability to delete existing conditions |
+
+**Conditions are UNDER DEVELOPMENT!** See https://github.com/PikaMug/Quests/wiki/Expert-%E2%80%90-Conditions-Editor
 
 **Pro-tip:** Use _quests.admin.*_, _quests.editor.*_ and _quests.actions.*_ to encompass all admin, Quests Editor, and Action Editor permissions, respectively! By default, you can also use **/qa** instead of **/questadmin**!
 
