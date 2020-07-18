@@ -11,8 +11,8 @@ Once you've familiarized yourself with the [Quests Editor](https://github.com/Pi
 | 2 | - | Set Quest Points reward | Points for use as a quest Requirement |
 | 3 | - | Set item rewards | Material prize such as Emeralds or Diamonds |
 | 4 | - | Set experience reward | Vanilla experience levels prize |
-| 5 | - | Set command rewards | Run a command from the console |
-| 6 | - | Set permission rewards | Give player permission from the console |
+| 5 | - | Set command rewards | Run command from the console (`<player>` substitutes name) |
+| 6 | - | Set permission rewards | Give player permission from the console through Vault |
 | 7 | - | Set mcMMO Classic skill rewards | mcMMO experience levels prize |
 | 8 | - | Set Heroes experience rewards | Heroes experience levels prize |
 | 9 | - | Set PhatLoots rewards | PhatLoots loot inventory prize |
