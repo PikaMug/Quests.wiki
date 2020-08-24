@@ -35,6 +35,4 @@ Enter all the appropriate prompt numbers for 'Done' until you've saved your cond
 
 ![SaveCondition](https://i.imgur.com/leqwykg.png)
 
-Nice job! Unlike the Quests Editor, there is no need to reload the plugin. Exit the Condition Editor and then create or edit a quest in the Quests Editor. Go to the 'Edit Stages' menu and, after setting at least one objective, select option 10 to apply the condition:
-
-* To-do: add image
+Nice job! Unlike the Quests Editor, there is no need to reload the plugin. Exit the Condition Editor and then create or edit a quest in the Quests Editor. Go to the 'Edit Stages' menu and, after setting at least one objective, select option 11 to apply the condition.
