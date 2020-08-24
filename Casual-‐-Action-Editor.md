@@ -23,11 +23,11 @@ After you've chosen a valid name, this screen will appear:
 | 2 | - | Player | Includes actions to send message, clear inventory, give items, apply potion effects, set hunger level, set saturation level, teleport to location, or execute commands |
 | 3 | - | Timer | Set time to fail quest and whether to cancel the quest timer |
 | 4 | - | Effect | Includes actions to set effects or set explosion locations |
-| 4 | - | Weather | Includes actions to set storm or thunder in a particular world, or set lightning strike locations |
-| 5 | - | Set mob spawns | Action to spawn mobs |
-| 6 | - | Fail the quest | Action to fail the quest |
-| 7 | - | Save | Finish working on your action |
-| 8 | - | Exit | Discard all work on your action |
+| 5 | - | Weather | Includes actions to set storm or thunder in a particular world, or set lightning strike locations |
+| 6 | - | Set mob spawns | Action to spawn mobs |
+| 7 | - | Fail the quest | Action to fail the quest |
+| 8 | - | Save | Finish working on your action |
+| 9 | - | Exit | Discard all work on your action |
 </details>
 
 For now, enter '5' for the Weather menu, then '2' to set up an action which will force thunder across a world for a while.
@@ -40,7 +40,7 @@ Once that's done, enter '2' to set a duration of time in seconds. This is how lo
 
 Enter all the appropriate prompt numbers for 'Done' until you've saved your action! You should be greeted with this message:
 
-![Save](https://i.imgur.com/YIoIarQ.png)
+![SaveAction](https://i.imgur.com/YIoIarQ.png)
 
 Nice job! Unlike the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), there is no need to reload the plugin. Exit the Action Editor and then create or edit a quest in the Quests Editor. Go to the 'Edit Stages' menu and, after setting at least one objective, select option 9 to run the action before, during, or after the stage:
 
