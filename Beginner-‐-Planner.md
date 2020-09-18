@@ -11,7 +11,8 @@ Once you've familiarized yourself with the [Quests Editor](https://github.com/Pi
 | 2 | - | Set end date | Time the quest should cease to be available |
 | 3 | - | Set repeat cycle | Length until quest is available again |
 | 4 | - | Set player cooldown | Length to wait after completing quest |
-| 5 | - | Done | Finish working on your quest planner |
+| 5 | - | Ignore cooldown after repeat | If true, players can take quest immediately after repeat cycle ends |
+| 6 | - | Done | Finish working on your quest planner |
 </details>
 
 To better understand these selections, examples are provided below.
@@ -29,12 +30,13 @@ custom1:
       end: 11:1:2020:17:0:0:SystemV/EST5
       repeat: 86400
       cooldown: 32400
+      override: true
 ```
 The **start date** is set to January 11, 2020 at 9:00 AM EST. The **end date** is set to January 11, 2020 at 5:00 PM EST. This means that the quest will only be available for eight hours.
 
 Since we want players to be able to take the quest every day, the **repeat cycle** is set to 86400 seconds (24 hours). This wait time is based on the start date, so the quest will next become available on January 12, 2020, then again on the 13th, and so on. Just like the original duration, it will still only be available between 9:00 AM and 5:00 PM daily.
 
-Lastly, we set a **player cooldown** of 32400 seconds (9 hours) because we do not want the player to take our quest a second time if they complete it before 5:00 PM. This ensures even the fastest players won't be able to take the quest again until the next day.
+Lastly, we set a **player cooldown** of 32400 seconds (9 hours) because we do not want the player to take our quest a second time if they complete it before 5:00 PM. This ensures even the fastest players won't be able to take the quest again until the next day. If you want players to be able to take the quest at 9:00 AM the next day regardless of whether their cooldown has expired, you may set the **ignore cooldown after repeat** override to _true_.
 
 #### New Years' Celebration
 
@@ -49,6 +51,7 @@ custom1:
       end: 1:1:2021:0:0:0:SystemV/EST5
       repeat: 31536000
       cooldown: 3600
+      override: false
 ```
 
 The **start date** is set to December 31, 2020 at 11:00 PM EST. The **end date** is set to January 1, 2021 at midnight. This means that the quest will only be available for one hour.
