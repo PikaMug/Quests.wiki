@@ -67,6 +67,8 @@ You may put any of the following formatting tokens into your language files.
 | %tab% | N/A | Tab character |
 | %rtr% | N/A | Return carriage character |
 
+Example of hex color format is `<#c89664>` on compatible versions.
+
 ### PlaceholderAPI
 
 Starting with Quests 3.2.4, [PlaceholderAPI](https://www.spigotmc.org/wiki/placeholderapi/) tokens (called "[placeholders](https://www.spigotmc.org/wiki/placeholderapi-placeholders/)") can be used in strings which your players typically encounter. Admin strings, like those for the Quests and Actions editors will not accept placeholders. The following is an example of how to customize a string with a player's name.
