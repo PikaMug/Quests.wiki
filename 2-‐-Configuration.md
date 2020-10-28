@@ -115,6 +115,11 @@ This file consists of every single quest available. Although this file can be ed
 | heroes-secondary-class | string | Requires [Heroes](http://www.spigotmc.org/resources/heroes-rpg.305/). Secondary Heroes class needed to accept the quest. |
 | fail-requirement-message | string | Message to send to the player if the requirements are not met. This is necessary if a quest has any requirements. |
 
+
+### Planner
+
+TODO
+
 ### Stages
 
 | Key | Data Type | Description |
@@ -185,4 +190,8 @@ This file consists of every single quest available. Although this file can be ed
 | phat-loots | list | Requires [PhatLoots](http://dev.bukkit.org/bukkit-plugins/phatloots/). Names of PhatLoots that the quester must loot. |
 | mcmmo-skills | list | Requires [mcMMO Classic](http://www.spigotmc.org/resources/mcmmo.2445/). List of mcMMO skills to level up. For example, "Acrobatics", "Mining", or "All" to level all skills. |
 | mcmmo-levels | number | Requires [mcMMO Classic](http://www.spigotmc.org/resources/mcmmo.2445/). Amount of levels to level up. |
+
+### Options
+
+TODO
 </details>
