@@ -15,6 +15,8 @@ This file contains all settings relating to how Quests should perform once loade
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command (e.g. /quests take SomeQuest). |
 | allow-pranks | true/false | Whether or not to permit clicking Portals with the Quests Journal.
 | ask-confirmation | true/false | Whether or not players must type Yes/No to accept/deny a quest. | 
+| console-logging | number | 0 = disabled; 1= track editing, 2 = and start/quit quest, 3 = and rewards, 4 = and debug information. |
+| disable-command-feedback | true/false | Whether or not to disable Minecraft's sendCommandFeedback gamerule at startup. |
 | generate-files-on-join | true/false | Either generate a player data file when that player first joins the server or only when they first use Quests. |
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
 | kill-delay | number | How long (in seconds) a player should have to wait after they kill a player for a quest before they can kill that player again. |
@@ -26,6 +28,7 @@ This file contains all settings relating to how Quests should perform once loade
 | show-requirements | true/false | Allow players to see requirements in /quest [quest] |
 | show-titles | true/false | Display titles to players when accepting/completing quests. |
 | strict-player-movement | number | Seconds between advanced player movement tracking. |
+| top-limit | number | Maximum number of quests that can be displayed by /quests top [number] |
 | translate-names | true/false | Translate item name to client's game language. |
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
 
@@ -40,14 +43,35 @@ This file holds custom actions which execute certain tasks and effects. Except f
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
-| message | string | Chat message that a player will receive during the event. |
+| message | string | Chat message that a player will receive during the action. |
 | potion-effect-types | list | Type of Potion that will be applied. |
 | potion-effect-durations | list | How long each potion will last in seconds. |
 | potion-effect-amplifiers | list | Level at which each potion will be amplified. |
-| fail-quest | true/false | Whether this event forces the player to quit the quest. |
-| items | list | Items which the event will give to the player. |
-| timer | number | Number of seconds until the event expires. |
-| cancel-timer | true/false| Whether completing the event cancels the timer.
+| fail-quest | true/false | Whether this action forces the player to quit the quest. |
+| items | list | Items which the action will give to the player. |
+| timer | number | Number of seconds until the action expires. |
+| cancel-timer | true/false | Whether completing the action cancels the timer.
+</details>
+
+## conditions.yml
+
+This file holds custom conditions which are checked during gameplay. Except for the included examples, conditions are created prior to use in a Quest. This is best accomplished with the _/quests conditions_ command.
+
+[Click here to view the default conditions.yml file.](https://github.com/PikaMug/Quests/blob/master/main/src/main/resources/conditions.yml)
+
+<details>
+ <summary>Click here to see the advanced breakdown.</summary>
+
+| Key | Data Type | Description |
+|--------------|-------------|-------------|
+| hold-main-hand | itemstack | Must play while holding item in main hand. |
+| stay-within-biome | list | Must remain within the listed biomes. |
+| stay-within-world | list | Must remain within the listed worlds. |
+| stay-within-region | list | Must remain within the listed WorldGuard regions. |
+| fail-quest | true/false | Whether failing condition forces the player to quit the quest. |
+| check-placeholder-id | list | Checked against its corresponding PlaceholderAPI value. |
+| check-placeholder-value | list | Checked against its corresponding PlaceholderAPI identifier. |
+| permission | string | Permission that player must own during gameplay. |
 </details>
 
 ## quests.yml
