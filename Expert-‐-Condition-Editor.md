@@ -1,5 +1,3 @@
-**This editor is currently UNDER DEVELOPMENT. Follow progress at https://github.com/PikaMug/Quests/projects/2**
-
 When a player is carrying out a stage of a quest, it may be desirable to force them to meet a certain criteria. For example, holding a specific item while completing objectives. To do this, a condition must be created and applied.
 
 To make a condition, run **/quests conditions** in-game (it is not currently accessible from the console). You will be greeted with the following:
@@ -20,11 +18,13 @@ After you've chosen a valid name, this screen will appear:
 | # | - | Choice | Description |
 |---|---|--------|-------------|
 | 1 | - | Set name | Change the name of your action |
-| 2 | - | Player | To-do |
-| 3 | - | World | To-do |
-| 4 | - | Fail the quest | Whether or not to fail quest if condition not met |
-| 5 | - | Save | Finish working on your condition |
-| 6 | - | Exit | Discard all work on your condition |
+| 2 | - | Entity | Ride entity |
+| 2 | - | Player | Own permission, hold in main hand |
+| 3 | - | World | Stay within world, stay within biome, stay within region |
+| 4 | - | Check placeholder | Whether or not placeholder value is true |
+| 5 | - | Fail the quest | Whether or not to fail quest if condition not met |
+| 6 | - | Save | Finish working on your condition |
+| 7 | - | Exit | Discard all work on your condition |
 </details>
 
 Select a condition type and decide whether the player should fail the quest if said condition is not met.
