@@ -10,7 +10,7 @@ Enter '1' in chat so the plugin may prompt you to enter a name for your conditio
 
 After you've chosen a valid name, this screen will appear:
 
-![CreateCondition](https://i.imgur.com/crBLOSF.png)
+![CreateCondition](https://i.imgur.com/ESy68rI.png)
 
 <details>
  <summary>Click here to see the breakdown.</summary>
@@ -19,8 +19,8 @@ After you've chosen a valid name, this screen will appear:
 |---|---|--------|-------------|
 | 1 | - | Set name | Change the name of your action |
 | 2 | - | Entity | Ride entity |
-| 2 | - | Player | Own permission, hold in main hand |
-| 3 | - | World | Stay within world, stay within biome, stay within region |
+| 2 | - | Player | Own permission or hold in main hand |
+| 3 | - | World | Stay within world, stay within biome, or stay within region |
 | 4 | - | Check placeholder | Whether or not placeholder value is true |
 | 5 | - | Fail the quest | Whether or not to fail quest if condition not met |
 | 6 | - | Save | Finish working on your condition |
