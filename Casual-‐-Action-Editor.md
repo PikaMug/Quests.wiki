@@ -20,10 +20,10 @@ After you've chosen a valid name, this screen will appear:
 | # | - | Choice | Description |
 |---|---|--------|-------------|
 | 1 | - | Set name | Change the name of your action |
-| 2 | - | Player | Includes actions to send message, clear inventory, give items, apply potion effects, set hunger level, set saturation level, teleport to location, or execute commands |
+| 2 | - | Player | Send message, clear inventory, give items, apply potion effects, set hunger level, set saturation level, teleport to location, or execute commands |
 | 3 | - | Timer | Set time to fail quest and whether to cancel the quest timer |
-| 4 | - | Effect | Includes actions to set effects or set explosion locations |
-| 5 | - | Weather | Includes actions to set storm or thunder in a particular world, or set lightning strike locations |
+| 4 | - | Effect | Set effects or set explosion locations |
+| 5 | - | Weather | Set storm or thunder in a particular world, or set lightning strike locations |
 | 6 | - | Set mob spawns | Action to spawn mobs |
 | 7 | - | Fail the quest | Action to fail the quest |
 | 8 | - | Save | Finish working on your action |
