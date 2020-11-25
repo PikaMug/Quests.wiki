@@ -1,3 +1,5 @@
+Warning: This information is intended for advanced users. Proceed with caution!
+
 When a player is carrying out a stage of a quest, it may be desirable to force them to meet a certain criteria. For example, holding a specific item while completing objectives. To do this, a condition must be created and applied.
 
 To make a condition, run **/quests conditions** in-game (it is not currently accessible from the console). You will be greeted with the following:
