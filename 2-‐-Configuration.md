@@ -29,7 +29,6 @@ This file contains all settings relating to how Quests should perform once loade
 | show-requirements | true/false | Allow players to see requirements in /quest [quest] |
 | show-titles | true/false | Display titles to players when accepting/completing quests. |
 | strict-player-movement | number | Seconds between advanced player movement tracking. |
-
 | storage-data.address | string | The IP address for optional storage |
 | storage-data.database | string | The table name for optional storage |
 | storage-data.username | string | The login username for optional storage |
