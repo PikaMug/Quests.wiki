@@ -14,8 +14,9 @@ This file contains all settings relating to how Quests should perform once loade
 | allow-command-questing | true/false | Whether or not players are allowed to accept and manage quests via command (e.g. /quests take SomeQuest). |
 | allow-command-quests-with-npcs | true/false | Whether players can accept/manage NPC quests via command (e.g. /quests take SomeQuest). |
 | allow-pranks | true/false | Whether or not to permit clicking Portals with the Quests Journal.
+| allow-quitting | true/false | Whether or not to permit quitting of taken quests |
 | ask-confirmation | true/false | Whether or not players must type Yes/No to accept/deny a quest. | 
-| console-logging | number | 0 = disabled; 1 = track editing, 2 = and start/quit quests, 3 = and rewards, 4 = and debug information. |
+| console-logging | number | 0 = disabled, 1 = track editing, 2 = and start/quit quests, 3 = and rewards, 4 = and debug information. |
 | disable-command-feedback | true/false | Whether or not to disable Minecraft's sendCommandFeedback gamerule at startup. |
 | generate-files-on-join | true/false | Either generate a player data file when that player first joins the server or only when they first use Quests. |
 | ignore-locked-quests | true/false | Ignore locked quests when checking if a player has a quest. |
@@ -28,6 +29,16 @@ This file contains all settings relating to how Quests should perform once loade
 | show-requirements | true/false | Allow players to see requirements in /quest [quest] |
 | show-titles | true/false | Display titles to players when accepting/completing quests. |
 | strict-player-movement | number | Seconds between advanced player movement tracking. |
+
+| storage-data.address | string | The IP address for optional storage |
+| storage-data.database | string | The table name for optional storage |
+| storage-data.username | string | The login username for optional storage |
+| storage-data.password | string | The login password for optional storage |
+| storage-data.pool-settings.max-pool-size | number | Advanced HikariCP setting |
+| storage-data.pool-settings.min-idle | number | Advanced HikariCP setting |
+| storage-data.pool-settings.max-lifetime | number | Advanced HikariCP setting |
+| storage-data.pool-settings.connection-timeout | number | Advanced HikariCP setting |
+| storage-method.player-data | string| yaml = file storage, mysql = remote storage, custom = developer storage |
 | top-limit | number | Maximum number of quests that can be displayed by /quests top [number] |
 | translate-names | true/false | Translate item name to client's game language. |
 | translate-subcommands | true/false | Translate subcommands to server's plugin language. |
@@ -118,7 +129,13 @@ This file consists of every single quest available. Although this file can be ed
 
 ### Planner
 
-TODO
+| Key | Data Type | Description |
+|--------------|-------------|-------------|
+| start | date/time | Begin time formatted DD:MM:YYYY:HH:mm:SS:TimeZone |
+| end | date/time | Finish time formatted DD:MM:YYYY:HH:mm:SS:TimeZone |
+| repeat | number | Seconds since start time to for quest to become available again |
+| cooldown | number | Seconds player must wait after completion to retake quest |
+| override | true/false | Whether to ignore player cooldown upon quest repeat |
 
 ### Stages
 
