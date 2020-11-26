@@ -178,7 +178,6 @@ public class ExperienceObjective extends CustomObjective implements Listener {
     public ExperienceObjective() {
         this.setName("Experience Objective");
         this.setAuthor("Jane Doe");
-        this.setEnableCount(true);
         this.setShowCount(true);
         this.setCountPrompt("Enter the experience points that the player must acquire:");
         this.setDisplay("Acquire experience points: %count%");
