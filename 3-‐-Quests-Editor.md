@@ -60,7 +60,7 @@ This screen will show all stages for your quest. Enter '1' to proceed.
 | 5 | - | Kill players | Objective to kill an amount of players |
 | 6 | - | Reach objectives | Objective to travel to a specific radius of world coordinates |
 | 7 | - | Password | Objective to enter a specific string in chat |
-| 8 | - | Set GUI Item display | Objective from an installed [custom module](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Modules) |
+| 8 | - | Custom objectives | Objective from an installed [custom module](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Modules) |
 | 9 | - | Actions | After setting at least one objective, run an [action](https://github.com/PikaMug/Quests/wiki/Beginner-%E2%80%90-Action-Editor) at the start, end, or during the stage |
 | 10 | - | Delay | Number of seconds before the stage may begin |
 | 11 | - | Delay message | After setting a delay, show a message to the player once the delay starts |
