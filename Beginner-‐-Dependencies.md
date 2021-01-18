@@ -26,19 +26,19 @@ Also, try using Depenizen to perform Quests tasks: [Click here](http://ci.citize
 
 ## DungeonsXL
 
-![DungeonsXL](https://proxy.spigotmc.org/4a5d1482d13460b92eb86b286607e4b7fa7aab1d?url=http%3A%2F%2Ferethon.de%2Fresources%2Flogos%2FDungeonsXL.png)
+![DungeonsXL](https://erethon.de/resources/logos/DungeonsXL.png)
 
 Players may create and join groups to complete quests en masse: [Click here](https://www.spigotmc.org/resources/dungeonsxl.9488/)
 
 ## GPS ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
 
-![GPS](https://proxy.spigotmc.org/cdd7d1e500d946a7036a40a5fcbabfc3458b2442?url=https%3A%2F%2Fi.imgur.com%2FHJYyHzM.png)
+![GPS](https://i.imgur.com/HJYyHzM.png)
 
 Version 2.3.6 or higher for arrow guides: [Click here](https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/)
 
 ## Heroes ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
 
-![Heroes](https://proxy.spigotmc.org/179bc1e95ba3ae8bd03958485e5f14b67ab9e349?url=http%3A%2F%2Fi.imgur.com%2F8jFcFVY.png)
+![Heroes](http://i.imgur.com/8jFcFVY.png)
 
 Give experience rewards or require class: 
 
@@ -55,7 +55,7 @@ Reward or require skill levels: [Click here](https://www.spigotmc.org/resources/
 
 ## Parties ![(Recommended)](https://gold-star-services.com/images/layout01/favicon.ico)
 
-![Parties](https://proxy.spigotmc.org/4ef9eeec8f47d793121bd1d316e51526b9eef9e5?url=https%3A%2F%2Fraw.githubusercontent.com%2FAlessioDP%2FParties%2Fmaster%2Flogo.png)
+![Parties](https://raw.githubusercontent.com/AlessioDP/Parties/master/logo.png)
 
 Players may create and join parties to complete quests en masse: [Click here](https://www.spigotmc.org/resources/parties-an-advanced-parties-manager.3709/)
 
@@ -69,13 +69,13 @@ Loot chest rewards:
  
 ## PlaceholderAPI
 
-![PAPI](https://www.spigotmc.org/attachments/logo2-png.323867/)
+![PAPI](https://i.imgur.com/6kk8r7N.png)
 
 Use PAPI string variables in Quests language files: [Click here](https://www.spigotmc.org/resources/placeholderapi.6245/)
 
 ## Vault
 
-![Vault](https://proxy.spigotmc.org/a6eb08946db6994b10ec583919fef2143def1a79?url=https%3A%2F%2Fmedia-elerium.cursecdn.com%2Favatars%2F72%2F593%2F636163410991638825.png)
+![Vault](https://media.forgecdn.net/attachments/134/361/vault.png)
 
 Economy rewards when used with a plugin like [Fé](https://www.spigotmc.org/resources/fe.723/): [Click here](https://www.spigotmc.org/resources/vault.34315/)
 
