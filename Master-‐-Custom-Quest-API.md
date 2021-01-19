@@ -86,7 +86,7 @@ public class LootReward extends CustomReward {
     // Construct the reward
     public LootReward() {
         this.setName("Loot Reward");
-        this.setAuthor("Blackvein");
+        this.setAuthor("Jane Doe");
         this.setRewardName("Loot Chest: %Title%");
         this.addStringPrompt("Title", "Title of the loot inventory interface.", null);
         this.addStringPrompt("NumIron", "Enter the number of iron ingots to give in the loot chest.", null);
