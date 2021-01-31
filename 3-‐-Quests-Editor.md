@@ -62,7 +62,7 @@ This screen will show all stages for your quest. Enter '1' to proceed.
 | 7 | - | Password | Objective to enter a specific string in chat |
 | 8 | - | Custom objectives | Objective from an installed [custom module](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Modules) |
 | 9 | - | Actions | After setting at least one objective, run an [action](https://github.com/PikaMug/Quests/wiki/Beginner-%E2%80%90-Action-Editor) at the start, end, or during the stage |
-| 10 | - | Delay | Number of seconds before the stage may begin |
+| 10 | - | Delay | Number of seconds to wait before the next stage may begin |
 | 11 | - | Delay message | After setting a delay, show a message to the player once the delay starts |
 | 12 | - | Denizen script | Run a script if Denizen is installed |
 | 13 | - | Start message | Show a message to the player once the stage begins |
