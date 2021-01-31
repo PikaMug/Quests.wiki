@@ -47,7 +47,7 @@ Give experience rewards or require class:
 
 ## mcMMO Classic
 
-![mcMMO](https://proxy.spigotmc.org/b8a68c1883bd3f07623693634c2ef6837ebfac5e?url=http%3A%2F%2Fi.imgur.com%2F1tX0i.png)
+![mcMMO](https://i.imgur.com/1tX0i.png)
 
 Reward or require skill levels: [Click here](https://www.spigotmc.org/resources/official-mcmmo-classic.2445/)
 
@@ -61,7 +61,7 @@ Players may create and join parties to complete quests en masse: [Click here](ht
 
 ## PhatLoots
 
-![PhatLoots](https://proxy.spigotmc.org/c4dbb6f3c27954aab42857d6ec2228fa0aa8b1fe?url=https%3A%2F%2Fi.imgur.com%2FyHiPJFh.png)
+![PhatLoots](https://i.imgur.com/yHiPJFh.png)
 
 Loot chest rewards:
 * MC 1.12 or older: [Click here](http://codisimus.com/phatloots)
