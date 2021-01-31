@@ -15,7 +15,7 @@ Adds a "Kill Boss" objective. Requires Boss 3.1.0 or greater.
 
 ## CustomMobs
 
-![CustomMobs](https://proxy.spigotmc.org/7ba25a8c6df8c1b8445db8938320df45239fff3d?url=http%3A%2F%2Fi.imgur.com%2FyDn2pLc.png)
+![CustomMobs](https://i.imgur.com/yDn2pLc.png)
 
 Adds a "Kill CustomMobs" objective.
 
@@ -25,7 +25,7 @@ Adds a "Kill CustomMobs" objective.
 
 ## DungeonsXL
 
-![DungeonsXL](https://proxy.spigotmc.org/4a5d1482d13460b92eb86b286607e4b7fa7aab1d?url=http%3A%2F%2Ferethon.de%2Fresources%2Flogos%2FDungeonsXL.png)
+![DungeonsXL](http://erethon.de/resources/logos/DungeonsXL.png)
 
 Adds "Finish dungeon", "Get reward item", "Get reward level", "Get reward money", and "Kill dungeon mob" objectives.
 
@@ -33,7 +33,7 @@ Adds "Finish dungeon", "Get reward item", "Get reward level", "Get reward money"
 
 ## Magic
 
-![Magic](https://proxy.spigotmc.org/ecb256b27ede265d37ea824cd7eb825f2b9d3a0c?url=http%3A%2F%2Fi.imgur.com%2FE1U4CaR.png)
+![Magic](https://i.imgur.com/E1U4CaR.png)
 
 Link with various Magic spells and tasks.
 
@@ -51,7 +51,7 @@ Adds "Skill" reward and requirement. For the free mcMMO Classic, use [this depen
 
 ## MobArena
 
-![MobArena](https://www.spigotmc.org/attachments/banner-png.199082/)
+![MobArena](https://i.imgur.com/s8tqYDp.png)
 
 Adds "Kill mobs", "Finish wave", and "Complete arena" objectives.
 
@@ -59,7 +59,7 @@ Adds "Kill mobs", "Finish wave", and "Complete arena" objectives.
 
 ## MythicMobs
 
-![MythicMobs](https://proxy.spigotmc.org/6a78b6919b49e5f3e4d2cd4cf82527c3b65a5e44?url=http%3A%2F%2Fi.imgur.com%2Fzlwo10L.png)
+![MythicMobs](https://i.imgur.com/zlwo10L.png)
 
 Adds "Kill MythicMobs" and "MythicItem NPC Deliver" objectives, a "MythicItem" reward, and a "MythicItem" requirement.
 
