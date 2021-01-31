@@ -20,4 +20,4 @@ Guides players to objectives with huge arrows using [GPS](https://www.spigotmc.o
 
 ![QuestsGUI](https://i.imgur.com/KQG6Cl3.png)
 
-Displays clickable interfaces over select administrative menus and commands within Quests version 3.8.0 or higher: [Click here](https://www.spigotmc.org/resources/questsgui.71666/)
+Displays clickable interfaces over select administrative menus and commands within Quests: [Click here](https://www.spigotmc.org/resources/questsgui.71666/)
