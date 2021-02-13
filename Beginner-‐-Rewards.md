@@ -17,7 +17,8 @@ Once you've familiarized yourself with the [Quests Editor](https://github.com/Pi
 | 8 | - | Set Heroes experience rewards | Heroes experience levels prize |
 | 9 | - | Set PhatLoots rewards | PhatLoots loot inventory prize |
 | 10 | - | Set custom rewards | Rewards from a [Quests module](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Modules) |
-| 11 | - | Done | Finish working on your quest reward |
+| 11 | - | Set details list override | Override the message shown to the player about what their rewards are |
+| 12 | - | Done | Finish working on your quest reward |
 </details>
 
 Note that the free mcMMO Classic is different than the paid mcMMO Overhaul, which is not natively supported. To use Quests with mcMMO Overhaul, you'll need [the module](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Modules#mcmmo-overhaul) which loads under custom rewards.
