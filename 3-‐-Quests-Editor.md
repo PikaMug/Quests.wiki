@@ -67,7 +67,7 @@ This screen will show all stages for your quest. Enter '1' to proceed.
 | 12 | - | Denizen script | Run a script if Denizen is installed |
 | 13 | - | Start message | Show a message to the player once the stage begins |
 | 14 | - | Complete message | Show a message to the player once the stage ends |
-| 15 | - | Objective display override | Override the message shown to the player about what their objective is |
+| 15 | - | Set details list override | Override the message shown to the player about what their objectives are |
 | 16 | - | Delete Stage | Permanently remove this stage |
 | 17 | - | Done | Finish working on your stage |
 </details>
