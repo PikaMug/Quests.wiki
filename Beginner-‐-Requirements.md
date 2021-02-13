@@ -16,7 +16,7 @@ Once you've familiarized yourself with the [Quests Editor](https://github.com/Pi
 | 7 | - | Set mcMMO Classic requirements | mcMMO experience levels needed |
 | 8 | - | Set Heroes requirements | Heroes experience levels needed |
 | 9 | - | Set custom requirements | Requirements from a [Quests module](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Modules) |
-| 10 | - | Set fail requirements message | Sent to the player if requirements not met |
+| 10 | - | Set details list override | Override the message shown to the player about what their requirements are |
 | 11 | - | Done | Finish working on your quest reward |
 </details>
 
