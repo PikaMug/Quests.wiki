@@ -36,6 +36,8 @@ Players may create and join groups to complete quests en masse: [Click here](htt
 
 Version 2.3.6 or higher for arrow guides: [Click here](https://www.spigotmc.org/resources/gps-1-9-1-13-2-the-first-ever-minecraft-global-positioning-system.53672/)
 
+Requires the use of [GPS-Quests](https://github.com/PikaMug/Quests/wiki/Casual-%E2%80%90-Bridge-Plugins#gps-quests-)
+
 ## Heroes ![Premium](https://samizdatt.net/templates/BlueSkin/dleimages/plus_fav.gif)
 
 ![Heroes](http://i.imgur.com/8jFcFVY.png)
@@ -77,7 +79,7 @@ Use PAPI string variables in Quests language files: [Click here](https://www.spi
 
 ![Vault](https://media.forgecdn.net/attachments/134/361/vault.png)
 
-Economy rewards when used with a plugin like [Fé](https://www.spigotmc.org/resources/fe.723/): [Click here](https://www.spigotmc.org/resources/vault.34315/)
+Economy reward or requirement when used with a plugin like [Fé](https://www.spigotmc.org/resources/fe.723/): [Click here](https://www.spigotmc.org/resources/vault.34315/)
 
 ## WorldGuard
 
