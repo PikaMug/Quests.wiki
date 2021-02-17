@@ -32,6 +32,7 @@ public class NameRequirement extends CustomRequirement {
     public NameRequirement() {
 	this.setName("Name Requirement");
 	this.setAuthor("Jane Doe");
+        this.addItem("NAME_TAG", 0); // Quests 4.0.0+ only
 	this.addStringPrompt("Name", "Enter value that player's name must contain in order to take the Quest", null);
 	this.addStringPrompt("Case-Sensitive", "Should the check be case-sensitive or not? (Enter \'true\' or \'false\'", null);
     }
@@ -59,6 +60,7 @@ In the constructor of your class, you may use any of the following methods:
 |--------------|-------------|
 | setName() | Sets the name of the Custom Objective. |
 | setAuthor() | Sets the author of the Custom Objective (you!). |
+| addItem() | Add an item which might appear in overlay plugins like QuestsGUI. |
 | addStringPrompt() | Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse. |
 
 Inside testRequirement() is where you perform your logic to determine whether the player passes the requirement, returning true if they do, and false if they do not. 
@@ -87,6 +89,7 @@ public class LootReward extends CustomReward {
     public LootReward() {
         this.setName("Loot Reward");
         this.setAuthor("Jane Doe");
+        this.addItem("CHEST", 0); // Quests 4.0.0+ only
         this.setRewardName("Loot Chest: %Title%");
         this.addStringPrompt("Title", "Title of the loot inventory interface.", null);
         this.addStringPrompt("NumIron", "Enter the number of iron ingots to give in the loot chest.", null);
@@ -149,6 +152,7 @@ In the constructor of your class, you may use any of the following methods:
 |--------------|-------------|
 | setName() | Sets the name of the Custom Objective. |
 | setAuthor() | Sets the author of the Custom Objective (you!). |
+| addItem() | Add an item which might appear in overlay plugins like QuestsGUI. |
 | setRewardName() | Sets the reward name (text that will appear when the player completes the Quest) of the Custom Reward. |
 | addStringPrompt() | Adds a new editor prompt with the specified title, description, and default value for your Custom Objective. Quest editors may input a string which is up to you to parse. |
 
@@ -178,6 +182,7 @@ public class ExperienceObjective extends CustomObjective implements Listener {
     public ExperienceObjective() {
         this.setName("Experience Objective");
         this.setAuthor("Jane Doe");
+        this.addItem("BOOK", 0); // Quests 4.0.0+ only
         this.setShowCount(true);
         this.setCountPrompt("Enter the experience points that the player must acquire:");
         this.setDisplay("Acquire experience points: %count%");
@@ -221,6 +226,7 @@ public class DropItemObjective extends CustomObjective {
     public DropItemObjective() {
         this.setName("Drop Item Objective");
         this.setAuthor("Jane Doe");
+        this.addItem("ANVIL", 0); // Quests 4.0.0+ only
         this.setShowCount(true);
         this.setCountPrompt("Enter the amount that the player must drop:");
         this.setDisplay("Drop %Item Name%: %count%");
@@ -274,6 +280,7 @@ public class AnyBreakBlockObjective extends CustomObjective {
 	public AnyBreakBlockObjective() {
 		setName("Break Blocks Objective");
 		setAuthor("Jane Doe");
+                this.addItem("DIRT", 0); // Quests 4.0.0+ only
 		setShowCount(true);
 		addStringPrompt("Obj Name", "Set a name for the objective", "Break ANY block");
 		setCountPrompt("Set the amount of blocks to break");
@@ -298,6 +305,7 @@ In the constructor of your class, you may use any of the following methods:
 |--------------|-------------|
 | setName() | Sets the name of the Custom Objective. |
 | setAuthor() | Sets the author of the Custom Objective (you!). |
+| addItem() | Add an item which might appear in overlay plugins like QuestsGUI. |
 | setShowCount() | Sets whether the quest editor may set the count (number of times player must repeat task). Default is "true". _This will apply to all prompts added with addStringPrompt() unless disabled._ |
 | setCountPrompt() | Sets the prompt description for the user to enter the count for the objective. Default is "Enter number". |
 | setDisplay() | Sets how the objective is displayed in /quests list and the Quest Journal. For placeholders, use `%count%` to get the value of setShowCount(), and addStringPrompt() titles for user input (such as `%Item Name%` in the second example). Default is "Progress: %count%". |
