@@ -8,8 +8,6 @@ This is the default selection which will save player data to separated .yml file
 
 ## MySQL
 
-_NOTE: THIS FUNCTIONALITY IS EXPERIMENTAL AND ONLY APPLIES TO PLAYER DATA AT THIS TIME._
-
 This will save player data to a local or remote MySQL database that you have configured ahead of time. Table and login settings may be specified via the `storage-data` settings. An example of such configuration might look like:
 
 ```yaml
