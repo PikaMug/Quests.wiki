@@ -69,7 +69,7 @@ Adds "Kill MythicMobs" and "MythicItem NPC Deliver" objectives, a "MythicItem" r
 
 ## Need support for other plugins?
 
-If you can't find a module for a particular plugin here or via Internet search, consider hiring a developer at one of the following sites:
+If you can't find a module for a particular plugin here or via Internet search, consider hiring a developer at one of these sites:
 
 * [Quests Community](https://discordapp.com/invite/QdJAv2G7qg)
 * [SpigotMC](https://www.spigotmc.org/forums/hiring-developers.55/)
