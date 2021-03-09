@@ -55,17 +55,17 @@ This file holds custom actions which execute certain tasks and effects. Except f
 |--------------|-------------|-------------|
 | message | string | Chat message to send to the player. |
 | items | itemstack | Give item to player. |
-| hunger | Set player hunger to specified level. |
-| saturation | Set player hunger saturation to specified level. |
-| health | Set player health to specified level. |
-| teleport-location | Teleport player to specified location. |
+| hunger | number | Set player hunger to specified level. |
+| saturation | number | Set player hunger saturation to specified level. |
+| health | number | Set player health to specified level. |
+| teleport-location | string | Teleport player to specified location. |
 | potion-effect-types | list | Type of Potion that will be applied. |
 | potion-effect-durations | list | How long each potion will last in seconds. |
 | potion-effect-amplifiers | list | Level at which each potion will be amplified. |
 | commands | list | Run commands for the player. |
 | timer | number | Number of seconds until quest is failed. |
 | cancel-timer | true/false | Whether completing quest cancels the timer. |
-| effects | Play a (sound) effect at listed locations. |
+| effects | string | Play a (sound) effect at listed locations. |
 | explosions | list | Cause an explosion at listed locations. |
 | storm-world | string | World to cause a rainstorm in. |
 | storm-duration | number | How many seconds the rainstorm should last. |
