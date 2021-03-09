@@ -53,14 +53,27 @@ This file holds custom actions which execute certain tasks and effects. Except f
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
-| message | string | Chat message that a player will receive during the action. |
+| message | string | Chat message to send to the player. |
+| items | itemstack | Give item to player. |
+| hunger | Set player hunger to specified level. |
+| saturation | Set player hunger saturation to specified level. |
+| health | Set player health to specified level. |
+| teleport-location | Teleport player to specified location. |
 | potion-effect-types | list | Type of Potion that will be applied. |
 | potion-effect-durations | list | How long each potion will last in seconds. |
 | potion-effect-amplifiers | list | Level at which each potion will be amplified. |
+| commands | list | Run commands for the player. |
+| timer | number | Number of seconds until quest is failed. |
+| cancel-timer | true/false | Whether completing quest cancels the timer. |
+| effects | Play a (sound) effect at listed locations. |
+| explosions | list | Cause an explosion at listed locations. |
+| storm-world | string | World to cause a rainstorm in. |
+| storm-duration | number | How many seconds the rainstorm should last. |
+| thunder-world | list | World to cause a thunderstorm in. |
+| thunder-duration | number | How many seconds the thunderstorm should last. |
+| lightning-strikes | list | Locations to cause lightning at.
+| denizen-script | string| Denizens script to run. |
 | fail-quest | true/false | Whether this action forces the player to quit the quest. |
-| items | list | Items which the action will give to the player. |
-| timer | number | Number of seconds until the action expires. |
-| cancel-timer | true/false | Whether completing the action cancels the timer.
 </details>
 
 ## conditions.yml
@@ -74,14 +87,16 @@ This file holds custom conditions which are checked during gameplay. Except for 
 
 | Key | Data Type | Description |
 |--------------|-------------|-------------|
+| ride-entity |  list | Must continue riding a listed entity. |
+| ride-npc | list |  Must continue riding a listed Citizens NPC. |
+| permission | list | Permission that player must own during gameplay. |
 | hold-main-hand | itemstack | Must play while holding item in main hand. |
 | stay-within-biome | list | Must remain within the listed biomes. |
 | stay-within-world | list | Must remain within the listed worlds. |
 | stay-within-region | list | Must remain within the listed WorldGuard regions. |
-| fail-quest | true/false | Whether failing condition forces the player to quit the quest. |
 | check-placeholder-id | list | Checked against its corresponding PlaceholderAPI value. |
 | check-placeholder-value | list | Checked against its corresponding PlaceholderAPI identifier. |
-| permission | string | Permission that player must own during gameplay. |
+| fail-quest | true/false | Whether failing condition forces the player to quit the quest. |
 </details>
 
 ## quests.yml
@@ -103,7 +118,6 @@ This file consists of every single quest available. Although this file can be ed
 | gui-display | itemstack | Item to be displayed as the quest's GUI item. Will show the ask-message as lore if no lore is set.
 | block-start | location | A block that the player can right-click on to take the quest. Format is "worldName x y z".
 | region | string | Name of a WorldGuard region that a player must be inside in order to accept the quest (via command).
-| event | list | The initial event to run when the player starts the quest.
 | requirements | list | Items and such required to being the quest. See "Requirements" below.
 | stages | ordered list | Data for each stage including items to deliver, string messages, et al. See "Stages" below.
 | rewards | list | Money, items, quest points, and other prizes to give the player upon completing the quest. See "Rewards" below.
