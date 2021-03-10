@@ -77,7 +77,7 @@ Adds NPC location requirement and reward.
 
 * Quests 3.9.5 and above: [Click here](https://www.spigotmc.org/resources/npcdestinations-create-living-npcs.13863/)
 
-## Want support for other plugins?
+## Want support for other plugins or features?
 
 If you can't find a module for a particular purpose here or via Internet search, consider hiring a developer at one of these sites:
 
