@@ -63,7 +63,7 @@ Adds "Kill mobs", "Finish wave", and "Complete arena" objectives.
 
 Adds "Kill MythicMobs" and "MythicItem NPC Deliver" objectives, a "MythicItem" reward, and a "MythicItem" requirement.
 
-* Quests 3.6.0 and above: [Click here](http://mc.hackerzlair.org:8080/job/MythicMobsQuests/)
+* Quests 3.6.0 and above: [Click here](https://mc.hackerzlair.org/jenkins/job/MythicMobsQuests/)
 * Quests 3.2.7 to 3.5.9: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/a346d24545e874587c0895b30b369492978f6f81/MythicMobsQuests.jar)
 * Quests 3.2.6 and below: [Click here](https://github.com/BerndiVader/MythicMobsQuestsModule/blob/edd5df5968628c06e5670c0e2a1c19ca41a86467/MythicMobsQuests285.jar)
 
