@@ -32,7 +32,7 @@ After you've chosen a valid name, this screen will appear:
 | 15 | - | Exit | Discard all work on your quest |
 </details>
 
-That's a lot of choices! For now, let's address those in RED. These are required for each and every quest you make. Enter '2' and then input the first thing you'd like the player to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
+That's a lot of choices! Enter '2' and then input the first thing you'd like the player to hear for your quest. Once you're done, enter '3' to input the final message to come from your quest.
 
 **Pro-tip:** If you have [Citizens 2](https://www.spigotmc.org/resources/citizens.13811/) installed for NPCs, you may enter '4' to select an NPC that you'd like to hand out the quest.
 
