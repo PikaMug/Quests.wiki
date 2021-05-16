@@ -31,6 +31,14 @@ Adds "Finish dungeon", "Get reward item", "Get reward level", "Get reward money"
 
 * Quests 3.6.0 and above: [Click here](https://www.spigotmc.org/resources/dungeonsxl-quests-module.66703/)
 
+## Interactions
+
+![Interactions](https://i.imgur.com/nDrkijf.png)
+
+Adds "Start conversation" and "End conversation" objectives.
+
+* Quests 4.0.1 and above: [Click here](https://www.spigotmc.org/resources/interactions-quests-module.92421/)
+
 ## Magic
 
 ![Magic](https://i.imgur.com/E1U4CaR.png)
