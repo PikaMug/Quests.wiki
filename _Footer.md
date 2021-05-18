@@ -1,1 +1,1 @@
-[![Lectern](https://i.imgur.com/BFyl9t1.jpg)](https://lectern.namelesshosting.com/)
+[![Lectern](https://i.imgur.com/BFyl9t1.jpg)](https://lectern.namelesshosting.com/resources/)
