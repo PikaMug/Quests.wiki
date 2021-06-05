@@ -1,1 +1,1 @@
-[![Lectern](https://i.imgur.com/BFyl9t1.jpg)](https://browsit.org/index.php?route=/resources/)
+[![Lectern](https://i.imgur.com/BFyl9t1.jpg)](https://browsit.org/resources/)
