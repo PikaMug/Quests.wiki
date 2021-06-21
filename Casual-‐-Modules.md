@@ -1,3 +1,5 @@
+# **This documentation is deprecated.** Please visit https://pikamug.gitbook.io/quests/
+
 **Notice:** This information is intended for intermediate users. Read carefully!
 
 Plugins which integrate with Quests to provide Custom Objectives, Rewards and Requirements, use what are known as _modules_. A module is a jar file created by developers using the [Quests API](https://github.com/PikaMug/Quests/wiki/Master-%E2%80%90-Custom-Quest-API), which acts as a middleman between Quests and the integrating plugin. This is in contrast to a [dependency](https://github.com/PikaMug/Quests/wiki/Beginner-%E2%80%90-Dependencies), which you typically do not need a module for.
