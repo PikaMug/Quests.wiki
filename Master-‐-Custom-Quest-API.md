@@ -1,3 +1,5 @@
+# **This documentation is deprecated.** Please visit https://pikamug.gitbook.io/quests/
+
 **Alert:** This information is intended for developers. Learn how to use Java first!
 
 Quests provides a simple API to create custom requirements, rewards, and objectives. To begin, make sure you are compiling against version 3.6.0 or above. Once you've finished following this guide, use the /Quests/modules folder as the destination for your finished and compiled jar. If distributing your module, make sure to inform the end user of the correct folder location.
