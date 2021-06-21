@@ -1,3 +1,5 @@
+# **This documentation is deprecated.** Please visit https://pikamug.gitbook.io/quests/
+
 **Warning:** This information is intended for advanced users. Proceed with caution!
 
 As of Quests 4.0.0-rc.3, you may elect to change your storage option through the `storage-method` setting of [the Quests configuration file](https://github.com/PikaMug/Quests/wiki/2-%E2%80%90-Configuration#configyml). The available choices are described below.
