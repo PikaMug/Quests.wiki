@@ -1,3 +1,5 @@
+# **This documentation is deprecated.** Please visit https://pikamug.gitbook.io/quests/
+
 **Notice:** This information is intended for intermediate users. Read carefully!
 
 Should you wish to change the plugin's language, Quests has many localization files which are located at /plugins/Quests/lang/**ISO**/strings.yml by default, where "**ISO**" represents your preferred [language code](https://support.crowdin.com/api/language-codes/). Translations are provided [via Crowdin](https://crowdin.com/project/translate-quests), a platform where anyone can contribute, with English(en-US) being the source language.
