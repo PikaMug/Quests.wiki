@@ -1,3 +1,5 @@
+# **This documentation is deprecated.** Please visit https://pikamug.gitbook.io/quests/
+
 Once you've familiarized yourself with the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), you may be wondering about the 'Edit Requirements' selection. This sub-menu contains prerequisites your player would need to have before accepting the quest:
 
 ![Requirements](https://i.imgur.com/ROQfn8q.png)
