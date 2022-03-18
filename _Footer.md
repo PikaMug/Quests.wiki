@@ -1,1 +1,1 @@
-[![Lectern](https://lectern.browsit.org/adv_header.jpg)](https://lectern.browsit.org/resources/?sort=downloads&)
+[![Lectern](https://lectern.browsit.org/img/demo_banner.jpg)](https://lectern.browsit.org/resources/?sort=downloads&)
