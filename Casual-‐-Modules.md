@@ -93,6 +93,6 @@ If you can't find a module for a particular purpose here or via Internet search,
 
 * [Quests Community](https://discordapp.com/invite/QdJAv2G7qg)
 * [SpigotMC](https://www.spigotmc.org/forums/hiring-developers.55/)
-* [Lectern](https://lectern.namelesshosting.com/forum/view/14-requesting/)
+* [Lectern](https://lectern.browsit.org/forum/view/8-requesting/)
 
 Quests is not sponsored by any of the sites above. Neither Quests nor its contributors hold any responsibility for the quality and/or functionality of third-party modules, implied or otherwise, regardless of origin.
