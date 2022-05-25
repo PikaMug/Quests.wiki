@@ -1,4 +1,4 @@
-# **This documentation is deprecated.** Please visit https://pikamug.gitbook.io/quests/
+# **This documentation is no longer updated.** Please visit https://pikamug.gitbook.io/quests/
 
 When Quests is first run, configuration files will be created in the /plugins/Quests directory. If this is your first time using Quests, just make sure the settings in **config.yml** are to your liking. Don't worry about any of the other files or folders for the time being.
 
