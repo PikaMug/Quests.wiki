@@ -1,4 +1,4 @@
-# **This documentation is deprecated.** Please visit https://pikamug.gitbook.io/quests/
+# **This documentation is no longer updated.** Please visit https://pikamug.gitbook.io/quests/
 
 Let's make a quest! By default, the Quests Editor is available only to server ops. However, with the [correct permissions](https://github.com/PikaMug/Quests/wiki/1-%E2%80%90-Commands-&-Permissions) in place, it's as simple as running **/quests editor** in-game (it is not currently accessible from the console). You will be greeted with the following:
 
