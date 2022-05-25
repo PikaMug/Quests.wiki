@@ -1,4 +1,4 @@
-# **This documentation is deprecated.** Please visit https://pikamug.gitbook.io/quests/
+# **This documentation is no longer updated.** Please visit https://pikamug.gitbook.io/quests/
 
 **Alert:** This information is intended for developers. Learn how to use Java first!
 
