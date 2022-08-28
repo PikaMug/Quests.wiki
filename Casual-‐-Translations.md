@@ -69,7 +69,7 @@ You may put any of the following formatting tokens into your language files.
 | %tab% | N/A | Tab character |
 | %rtr% | N/A | Return carriage character |
 
-Example of hex color format is `<#c89664>` on compatible versions.
+Example of hex color format is `%#c89664%` on compatible versions.
 
 ### PlaceholderAPI
 
