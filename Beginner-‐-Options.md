@@ -1,6 +1,6 @@
 # **This documentation is no longer updated.** Please visit https://pikamug.gitbook.io/quests/
 
-Once you've familiarized yourself with the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), you may be wondering about the 'Edit Options' selection. These are controls which apply _per-quest_, and are different than the settings in [config.yml](https://github.com/PikaMug/Quests/wiki/2-%E2%80%90-Configuration#configyml) which apply to _all_ quests.
+Once you've familiarized yourself with the [Quest Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quest-Editor), you may be wondering about the 'Edit Options' selection. These are controls which apply _per-quest_, and are different than the settings in [config.yml](https://github.com/PikaMug/Quests/wiki/2-%E2%80%90-Configuration#configyml) which apply to _all_ quests.
 
 ![Options](https://i.imgur.com/stHZPOu.png)
 
