@@ -37,4 +37,4 @@ Enter all the appropriate prompt numbers for 'Done' until you've saved your cond
 
 ![SaveCondition](https://i.imgur.com/leqwykg.png)
 
-Nice job! Unlike the [Quest Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quest-Editor), there is no need to reload the plugin. Exit the Condition Editor and then create or edit a quest in the Quests Editor. Go to the 'Edit Stages' menu and, after setting at least one objective, select option 11 to apply the condition.
+Nice job! Unlike the [Quest Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quest-Editor), there is no need to reload the plugin. Exit the Condition Editor and then create or edit a quest in the Quest Editor. Go to the 'Edit Stages' menu and, after setting at least one objective, select option 11 to apply the condition.
