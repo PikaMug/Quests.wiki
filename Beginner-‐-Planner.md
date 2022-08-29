@@ -1,6 +1,6 @@
 # **This documentation is no longer updated.** Please visit https://pikamug.gitbook.io/quests/
 
-Once you've familiarized yourself with the [Quests Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quests-Editor), you may be wondering about the 'Edit Planner' selection. This sub-menu contains controls for when your quest should be available, based on real time:
+Once you've familiarized yourself with the [Quest Editor](https://github.com/PikaMug/Quests/wiki/3-%E2%80%90-Quest-Editor), you may be wondering about the 'Edit Planner' selection. This sub-menu contains controls for when your quest should be available, based on real time:
 
 ![Planner](https://i.imgur.com/wC7A49j.png)
 
