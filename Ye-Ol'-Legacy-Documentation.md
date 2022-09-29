@@ -79,7 +79,7 @@ items:
 ````
 </details>
 
-Additionally, the data.yml file present in previous versions was removed as it was found to be redundant. This file stored which NPCs were to display GUIs to players and was empty if no GUIs had been set. Updating does not require action and the file can be safely deleted.
+Additionally, the data.yml file present in previous versions was removed as it was found to be redundant. This file stored which NPCs were to display GUIs to players and was empty if no GUIs had been set. Updating does not require action and the file can be safely deleted. However, the _/questadmin togglegui [npc id]_ command and associated `quests.admin.togglegui` permission node were removed as a result of this change.
 
 ## Updating to Quests 3.9.0
 
