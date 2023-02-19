@@ -21,12 +21,12 @@ After you've chosen a valid name, this screen will appear:
 
 | # | - | Choice | Description |
 |---|---|--------|-------------|
-| 1 | - | Set name | Change the name of your action |
+| 1 | - | Set name | Change the name of your condition |
 | 2 | - | Entity | Ride entity |
 | 2 | - | Player | Own permission or hold in main hand |
 | 3 | - | World | Stay within world, stay within biome, or stay within region |
-| 4 | - | Check placeholder | Whether or not placeholder value is true |
-| 5 | - | Fail the quest | Whether or not to fail quest if condition not met |
+| 4 | - | Check placeholder | Whether placeholder value is true |
+| 5 | - | Fail the quest | Whether to fail quest if condition not met |
 | 6 | - | Save | Finish working on your condition |
 | 7 | - | Exit | Discard all work on your condition |
 </details>
