@@ -92,3 +92,7 @@ The `ask-confirmation` config setting was split into `confirm-accept` (same beha
 ## Updating to Quests 4.4.0
 
 Deliver to NPC objectives used to save items as String instead of ItemStack. While recent versions up until 4.3.1 would convert these for you automatically at startup, Quests 4.4.0 no longer handles this. 
+
+## Updating to Quests 4.8.0
+
+Requirements which specify another quest (for blocking or prerequisite) were saved by name in much older versions of Quests. They must now be saved by ID, and while Quests would correct this for you when editing a quest on more recent versions, this must now be done manually.
